@@ -1,0 +1,416 @@
+{
+  "by_kind": {
+    "interior": {
+      "cases": 47,
+      "cases_with_original_failure": 42,
+      "mechanisms": 17,
+      "mechanisms_with_original_failure": [
+        "axis_fusion",
+        "bilinear_state",
+        "clipped_shift",
+        "detach_repeated_angle",
+        "mapped_order",
+        "mapped_scale",
+        "mapped_sign",
+        "occurrence_cache",
+        "pennylane#10172",
+        "pennylane#10533",
+        "pennylane#10535",
+        "shared_shift",
+        "target_phase_motion",
+        "two_stage_cotangent_order"
+      ],
+      "original_failing_points": 336,
+      "original_labels": {
+        "agreement": 40,
+        "forward_mismatch": 24,
+        "silent_gradient_mismatch": 312
+      },
+      "patched_labels": {
+        "agreement": 376
+      },
+      "points": 376
+    },
+    "near_witness": {
+      "cases": 47,
+      "cases_with_original_failure": 45,
+      "mechanisms": 17,
+      "mechanisms_with_original_failure": [
+        "axis_fusion",
+        "bilinear_state",
+        "clipped_shift",
+        "constant_synthesis",
+        "detach_repeated_angle",
+        "mapped_order",
+        "mapped_scale",
+        "mapped_sign",
+        "occurrence_cache",
+        "pennylane#10172",
+        "pennylane#10533",
+        "pennylane#10535",
+        "shared_shift",
+        "snap_zero_rx",
+        "target_phase_motion",
+        "two_stage_cotangent_order"
+      ],
+      "original_failing_points": 90,
+      "original_labels": {
+        "agreement": 4,
+        "forward_mismatch": 6,
+        "silent_gradient_mismatch": 84
+      },
+      "patched_labels": {
+        "agreement": 94
+      },
+      "points": 94
+    },
+    "rule_probe": {
+      "cases": 47,
+      "cases_with_original_failure": 44,
+      "mechanisms": 17,
+      "mechanisms_with_original_failure": [
+        "axis_fusion",
+        "bilinear_state",
+        "clipped_shift",
+        "constant_synthesis",
+        "detach_repeated_angle",
+        "mapped_order",
+        "mapped_scale",
+        "mapped_sign",
+        "occurrence_cache",
+        "pennylane#10172",
+        "pennylane#10533",
+        "pennylane#10535",
+        "shared_shift",
+        "snap_zero_rx",
+        "target_phase_motion",
+        "two_stage_cotangent_order"
+      ],
+      "original_failing_points": 234,
+      "original_labels": {
+        "agreement": 48,
+        "forward_mismatch": 18,
+        "silent_gradient_mismatch": 216
+      },
+      "patched_labels": {
+        "agreement": 282
+      },
+      "points": 282
+    }
+  },
+  "by_mechanism": {
+    "angle_interning": {
+      "cases": 1,
+      "cases_with_original_failure": 0,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [],
+      "original_failing_points": 0,
+      "original_labels": {
+        "agreement": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "axis_fusion": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "axis_fusion"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "forward_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "bilinear_state": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "bilinear_state"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "silent_gradient_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "clipped_shift": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "clipped_shift"
+      ],
+      "original_failing_points": 14,
+      "original_labels": {
+        "agreement": 2,
+        "silent_gradient_mismatch": 14
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "constant_synthesis": {
+      "cases": 2,
+      "cases_with_original_failure": 2,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "constant_synthesis"
+      ],
+      "original_failing_points": 14,
+      "original_labels": {
+        "agreement": 18,
+        "silent_gradient_mismatch": 14
+      },
+      "patched_labels": {
+        "agreement": 32
+      },
+      "points": 32
+    },
+    "detach_repeated_angle": {
+      "cases": 2,
+      "cases_with_original_failure": 2,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "detach_repeated_angle"
+      ],
+      "original_failing_points": 26,
+      "original_labels": {
+        "agreement": 6,
+        "silent_gradient_mismatch": 26
+      },
+      "patched_labels": {
+        "agreement": 32
+      },
+      "points": 32
+    },
+    "mapped_order": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "mapped_order"
+      ],
+      "original_failing_points": 14,
+      "original_labels": {
+        "agreement": 2,
+        "silent_gradient_mismatch": 14
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "mapped_scale": {
+      "cases": 17,
+      "cases_with_original_failure": 17,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "mapped_scale"
+      ],
+      "original_failing_points": 261,
+      "original_labels": {
+        "agreement": 11,
+        "silent_gradient_mismatch": 261
+      },
+      "patched_labels": {
+        "agreement": 272
+      },
+      "points": 272
+    },
+    "mapped_sign": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "mapped_sign"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "silent_gradient_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "occurrence_cache": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "occurrence_cache"
+      ],
+      "original_failing_points": 12,
+      "original_labels": {
+        "agreement": 4,
+        "silent_gradient_mismatch": 12
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "pennylane#10172": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "pennylane#10172"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "forward_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "pennylane#10533": {
+      "cases": 9,
+      "cases_with_original_failure": 9,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "pennylane#10533"
+      ],
+      "original_failing_points": 141,
+      "original_labels": {
+        "agreement": 3,
+        "silent_gradient_mismatch": 141
+      },
+      "patched_labels": {
+        "agreement": 144
+      },
+      "points": 144
+    },
+    "pennylane#10535": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "pennylane#10535"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "silent_gradient_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "shared_shift": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "shared_shift"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "silent_gradient_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "snap_zero_rx": {
+      "cases": 2,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "snap_zero_rx"
+      ],
+      "original_failing_points": 4,
+      "original_labels": {
+        "agreement": 28,
+        "silent_gradient_mismatch": 4
+      },
+      "patched_labels": {
+        "agreement": 32
+      },
+      "points": 32
+    },
+    "target_phase_motion": {
+      "cases": 1,
+      "cases_with_original_failure": 1,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "target_phase_motion"
+      ],
+      "original_failing_points": 16,
+      "original_labels": {
+        "forward_mismatch": 16
+      },
+      "patched_labels": {
+        "agreement": 16
+      },
+      "points": 16
+    },
+    "two_stage_cotangent_order": {
+      "cases": 4,
+      "cases_with_original_failure": 4,
+      "mechanisms": 1,
+      "mechanisms_with_original_failure": [
+        "two_stage_cotangent_order"
+      ],
+      "original_failing_points": 62,
+      "original_labels": {
+        "agreement": 2,
+        "silent_gradient_mismatch": 62
+      },
+      "patched_labels": {
+        "agreement": 64
+      },
+      "points": 64
+    }
+  },
+  "overall": {
+    "cases": 47,
+    "cases_with_original_failure": 45,
+    "mechanisms": 17,
+    "mechanisms_with_original_failure": [
+      "axis_fusion",
+      "bilinear_state",
+      "clipped_shift",
+      "constant_synthesis",
+      "detach_repeated_angle",
+      "mapped_order",
+      "mapped_scale",
+      "mapped_sign",
+      "occurrence_cache",
+      "pennylane#10172",
+      "pennylane#10533",
+      "pennylane#10535",
+      "shared_shift",
+      "snap_zero_rx",
+      "target_phase_motion",
+      "two_stage_cotangent_order"
+    ],
+    "original_failing_points": 660,
+    "original_labels": {
+      "agreement": 92,
+      "forward_mismatch": 48,
+      "silent_gradient_mismatch": 612
+    },
+    "patched_labels": {
+      "agreement": 752
+    },
+    "points": 752
+  },
+  "scope": "Primary fresh checks, one record per blind case; excludes each discovery witness and the eight later targeted inputs."
+}

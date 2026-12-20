@@ -1,0 +1,1500 @@
+{
+  "case": "b-c0a63478edc4007c7ce75906",
+  "config_comparison": {
+    "original": {
+      "executed_configuration": {
+        "diff_method": "backprop",
+        "fault": "mapped_scale",
+        "parameter_map": {
+          "angles": [
+            {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            },
+            {
+              "coefficients": {
+                "b": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            }
+          ],
+          "parameters": [
+            "u0",
+            "u1"
+          ]
+        },
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "parameter_map_preserved": true,
+      "transform_order_preserved": true
+    },
+    "removed_map": {
+      "executed_configuration": {
+        "diff_method": "backprop",
+        "fault": null,
+        "parameter_map": null,
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "parameter_map_preserved": false,
+      "transform_order_preserved": true
+    },
+    "retained_map": {
+      "executed_configuration": {
+        "diff_method": "backprop",
+        "fault": null,
+        "parameter_map": {
+          "angles": [
+            {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            },
+            {
+              "coefficients": {
+                "b": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            }
+          ],
+          "parameters": [
+            "u0",
+            "u1"
+          ]
+        },
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "parameter_map_preserved": true,
+      "transform_order_preserved": true
+    }
+  },
+  "runs": {
+    "original": {
+      "blind_id": "b-c0a63478edc4007c7ce75906",
+      "checks": [
+        {
+          "gradient_error": 0.307129583819163,
+          "kind": "predicted_witness",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.24953183072392826,
+            -0.3071295838191628
+          ],
+          "returned_value": 0.24354275480811377,
+          "source_gradient": [
+            -0.4990636614478567,
+            -0.6142591676383258
+          ],
+          "source_value": 0.24354275480811405,
+          "value_error": 2.7755575615628914e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301133767253518
+          ]
+        },
+        {
+          "gradient_error": 0.26663008305742947,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.26663008305742936,
+            0.006852296739856351
+          ],
+          "returned_value": -0.788946353378562,
+          "source_gradient": [
+            0.5332601661148588,
+            0.013704593479712673
+          ],
+          "source_value": -0.7889463533785621,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -5.533690350753689,
+            5.972950501785107
+          ]
+        },
+        {
+          "gradient_error": 0.4639683113171675,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.46396831131716715,
+            -0.20450285935920465
+          ],
+          "returned_value": 0.15181118163348145,
+          "source_gradient": [
+            -0.9279366226343346,
+            -0.4090057187184095
+          ],
+          "source_value": 0.1518111816334815,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            3.153111165769804,
+            2.7942272186538712
+          ]
+        },
+        {
+          "gradient_error": 0.38773246087620394,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.018754717375790975,
+            0.3877324608762037
+          ],
+          "returned_value": 0.6512165460837278,
+          "source_gradient": [
+            0.03750943475158196,
+            0.7754649217524077
+          ],
+          "source_value": 0.6512165460837279,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            0.3725579427462993,
+            -0.8601867826652176
+          ]
+        },
+        {
+          "gradient_error": 0.38736925819049545,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.06221476519109622,
+            -0.3873692581904949
+          ],
+          "returned_value": 0.48843130740574997,
+          "source_gradient": [
+            0.12442953038219245,
+            -0.7747385163809903
+          ],
+          "source_value": 0.48843130740575036,
+          "value_error": 3.885780586188048e-16,
+          "x": [
+            -3.9123080533068153,
+            -5.24064933228699
+          ]
+        },
+        {
+          "gradient_error": 0.13887046316773297,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.13887046316773285,
+            -0.023724752459828233
+          ],
+          "returned_value": 0.9408078179590494,
+          "source_gradient": [
+            0.2777409263354658,
+            -0.04744950491965639
+          ],
+          "source_value": 0.94080781795905,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            2.7567748502639553,
+            -6.087672628838325
+          ]
+        },
+        {
+          "gradient_error": 0.21254912449837737,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.11254021561943828,
+            -0.21254912449837748
+          ],
+          "returned_value": -0.15158425841877546,
+          "source_gradient": [
+            0.22508043123887672,
+            -0.42509824899675486
+          ],
+          "source_value": -0.15158425841877543,
+          "value_error": 2.7755575615628914e-17,
+          "x": [
+            1.6260931742535298,
+            4.9871999926130925
+          ]
+        },
+        {
+          "gradient_error": 0.4573502695983145,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.07557892225197986,
+            0.45735026959831426
+          ],
+          "returned_value": -0.43241852151240745,
+          "source_gradient": [
+            0.15115784450395975,
+            0.9147005391966287
+          ],
+          "source_value": -0.43241852151240745,
+          "value_error": 0.0,
+          "x": [
+            6.071988573688033,
+            -5.188219571206561
+          ]
+        },
+        {
+          "gradient_error": 0.4941252489504158,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.4941252489504154,
+            -0.2505742083321733
+          ],
+          "returned_value": 0.04787239408955085,
+          "source_gradient": [
+            -0.9882504979008312,
+            -0.5011484166643468
+          ],
+          "source_value": 0.047872394089550796,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            4.591151814156824,
+            -6.137518416327003
+          ]
+        },
+        {
+          "gradient_error": 0.30717771655015713,
+          "kind": "near_witness",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.2495998235582955,
+            -0.307177716550157
+          ],
+          "returned_value": 0.24367630411784535,
+          "source_gradient": [
+            -0.49919964711659104,
+            -0.6143554331003142
+          ],
+          "source_value": 0.24367630411784547,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301351165465146
+          ]
+        },
+        {
+          "gradient_error": 0.30708141684092466,
+          "kind": "near_witness",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.24946381452898128,
+            -0.30708141684092444
+          ],
+          "returned_value": 0.24340922643376728,
+          "source_gradient": [
+            -0.4989276290579628,
+            -0.6141628336818491
+          ],
+          "source_value": 0.2434092264337674,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.3009163690418895
+          ]
+        },
+        {
+          "gradient_error": 0.4542763952150363,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.454276395215036,
+            0.227138197607518
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.9085527904300723,
+            0.45427639521503616
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            0.2154947747316882,
+            2.7106031041264167
+          ]
+        },
+        {
+          "gradient_error": 0.4508289733897058,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.45082897338970546,
+            -0.22541448669485273
+          ],
+          "returned_value": -0.4324499358417526,
+          "source_gradient": [
+            -0.9016579467794112,
+            -0.4508289733897056
+          ],
+          "source_value": -0.43244993584175295,
+          "value_error": 3.3306690738754696e-16,
+          "x": [
+            3.5888008111977783,
+            3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 0.4812365534239143,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.48123655342391397,
+            -0.24061827671195699
+          ],
+          "returned_value": 0.2713770782411226,
+          "source_gradient": [
+            -0.9624731068478283,
+            -0.48123655342391414
+          ],
+          "source_value": 0.2713770782411227,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            1.2959728127049877,
+            0.0
+          ]
+        },
+        {
+          "gradient_error": 0.4239329128243812,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.0,
+            -0.4239329128243809
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.0,
+            -0.8478658256487621
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            -0.22654893835237466,
+            1.5707963267948966
+          ]
+        },
+        {
+          "gradient_error": 6.123233995736767e-17,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -6.123233995736762e-17,
+            -1.3973696289155637e-16
+          ],
+          "returned_value": 0.9999999999999992,
+          "source_gradient": [
+            -1.224646799147353e-16,
+            -1.8369701987210297e-16
+          ],
+          "source_value": 0.9999999999999998,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            -1.5707963267948966,
+            -3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 0.35355339059327384,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.3535533905932735,
+            0.17677669529663675
+          ],
+          "returned_value": 0.7071067811865471,
+          "source_gradient": [
+            0.7071067811865474,
+            0.3535533905932737
+          ],
+          "source_value": 0.7071067811865474,
+          "value_error": 2.220446049250313e-16,
+          "x": [
+            -0.7853981633974483,
+            0.0
+          ]
+        }
+      ],
+      "fresh_counts": {
+        "agreement": 1,
+        "silent_gradient_mismatch": 15
+      },
+      "pair_id": "p-ad506591834380424c5cc458",
+      "witness_label": "silent_gradient_mismatch"
+    },
+    "removed_map": {
+      "blind_id": "b-c0a63478edc4007c7ce75906",
+      "checks": [
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "predicted_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.4990636614478565,
+            -0.6142591676383256
+          ],
+          "returned_value": 0.24354275480811377,
+          "source_gradient": [
+            -0.4990636614478567,
+            -0.6142591676383258
+          ],
+          "source_value": 0.24354275480811405,
+          "value_error": 2.7755575615628914e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301133767253518
+          ]
+        },
+        {
+          "gradient_error": 1.1102230246251565e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.5332601661148587,
+            0.013704593479712701
+          ],
+          "returned_value": -0.788946353378562,
+          "source_gradient": [
+            0.5332601661148588,
+            0.013704593479712673
+          ],
+          "source_value": -0.7889463533785621,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -5.533690350753689,
+            5.972950501785107
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9279366226343343,
+            -0.4090057187184093
+          ],
+          "returned_value": 0.15181118163348145,
+          "source_gradient": [
+            -0.9279366226343346,
+            -0.4090057187184095
+          ],
+          "source_value": 0.1518111816334815,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            3.153111165769804,
+            2.7942272186538712
+          ]
+        },
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.03750943475158195,
+            0.7754649217524074
+          ],
+          "returned_value": 0.6512165460837278,
+          "source_gradient": [
+            0.03750943475158196,
+            0.7754649217524077
+          ],
+          "source_value": 0.6512165460837279,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            0.3725579427462993,
+            -0.8601867826652176
+          ]
+        },
+        {
+          "gradient_error": 5.551115123125783e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.12442953038219244,
+            -0.7747385163809898
+          ],
+          "returned_value": 0.48843130740574997,
+          "source_gradient": [
+            0.12442953038219245,
+            -0.7747385163809903
+          ],
+          "source_value": 0.48843130740575036,
+          "value_error": 3.885780586188048e-16,
+          "x": [
+            -3.9123080533068153,
+            -5.24064933228699
+          ]
+        },
+        {
+          "gradient_error": 1.1102230246251565e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.2777409263354657,
+            -0.047449504919656466
+          ],
+          "returned_value": 0.9408078179590494,
+          "source_gradient": [
+            0.2777409263354658,
+            -0.04744950491965639
+          ],
+          "source_value": 0.94080781795905,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            2.7567748502639553,
+            -6.087672628838325
+          ]
+        },
+        {
+          "gradient_error": 1.6653345369377348e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.22508043123887655,
+            -0.42509824899675497
+          ],
+          "returned_value": -0.15158425841877546,
+          "source_gradient": [
+            0.22508043123887672,
+            -0.42509824899675486
+          ],
+          "source_value": -0.15158425841877543,
+          "value_error": 2.7755575615628914e-17,
+          "x": [
+            1.6260931742535298,
+            4.9871999926130925
+          ]
+        },
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.15115784450395972,
+            0.9147005391966285
+          ],
+          "returned_value": -0.43241852151240745,
+          "source_gradient": [
+            0.15115784450395975,
+            0.9147005391966287
+          ],
+          "source_value": -0.43241852151240745,
+          "value_error": 0.0,
+          "x": [
+            6.071988573688033,
+            -5.188219571206561
+          ]
+        },
+        {
+          "gradient_error": 4.440892098500626e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9882504979008307,
+            -0.5011484166643466
+          ],
+          "returned_value": 0.04787239408955085,
+          "source_gradient": [
+            -0.9882504979008312,
+            -0.5011484166643468
+          ],
+          "source_value": 0.047872394089550796,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            4.591151814156824,
+            -6.137518416327003
+          ]
+        },
+        {
+          "gradient_error": 1.1102230246251565e-16,
+          "kind": "near_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.499199647116591,
+            -0.614355433100314
+          ],
+          "returned_value": 0.24367630411784535,
+          "source_gradient": [
+            -0.49919964711659104,
+            -0.6143554331003142
+          ],
+          "source_value": 0.24367630411784547,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301351165465146
+          ]
+        },
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "near_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.49892762905796256,
+            -0.6141628336818489
+          ],
+          "returned_value": 0.24340922643376728,
+          "source_gradient": [
+            -0.4989276290579628,
+            -0.6141628336818491
+          ],
+          "source_value": 0.2434092264337674,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.3009163690418895
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            0.908552790430072,
+            0.454276395215036
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.9085527904300723,
+            0.45427639521503616
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            0.2154947747316882,
+            2.7106031041264167
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9016579467794109,
+            -0.45082897338970546
+          ],
+          "returned_value": -0.4324499358417526,
+          "source_gradient": [
+            -0.9016579467794112,
+            -0.4508289733897056
+          ],
+          "source_value": -0.43244993584175295,
+          "value_error": 3.3306690738754696e-16,
+          "x": [
+            3.5888008111977783,
+            3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9624731068478279,
+            -0.48123655342391397
+          ],
+          "returned_value": 0.2713770782411226,
+          "source_gradient": [
+            -0.9624731068478283,
+            -0.48123655342391414
+          ],
+          "source_value": 0.2713770782411227,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            1.2959728127049877,
+            0.0
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            0.0,
+            -0.8478658256487618
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.0,
+            -0.8478658256487621
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            -0.22654893835237466,
+            1.5707963267948966
+          ]
+        },
+        {
+          "gradient_error": 9.577690591100977e-17,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -1.2246467991473525e-16,
+            -2.7947392578311274e-16
+          ],
+          "returned_value": 0.9999999999999992,
+          "source_gradient": [
+            -1.224646799147353e-16,
+            -1.8369701987210297e-16
+          ],
+          "source_value": 0.9999999999999998,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            -1.5707963267948966,
+            -3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            0.707106781186547,
+            0.3535533905932735
+          ],
+          "returned_value": 0.7071067811865471,
+          "source_gradient": [
+            0.7071067811865474,
+            0.3535533905932737
+          ],
+          "source_value": 0.7071067811865474,
+          "value_error": 2.220446049250313e-16,
+          "x": [
+            -0.7853981633974483,
+            0.0
+          ]
+        }
+      ],
+      "fresh_counts": {
+        "agreement": 16
+      },
+      "pair_id": "p-ad506591834380424c5cc458",
+      "witness_label": "agreement"
+    },
+    "retained_map": {
+      "blind_id": "b-c0a63478edc4007c7ce75906",
+      "checks": [
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "predicted_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.4990636614478565,
+            -0.6142591676383256
+          ],
+          "returned_value": 0.24354275480811377,
+          "source_gradient": [
+            -0.4990636614478567,
+            -0.6142591676383258
+          ],
+          "source_value": 0.24354275480811405,
+          "value_error": 2.7755575615628914e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301133767253518
+          ]
+        },
+        {
+          "gradient_error": 1.1102230246251565e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.5332601661148587,
+            0.013704593479712701
+          ],
+          "returned_value": -0.788946353378562,
+          "source_gradient": [
+            0.5332601661148588,
+            0.013704593479712673
+          ],
+          "source_value": -0.7889463533785621,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -5.533690350753689,
+            5.972950501785107
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9279366226343343,
+            -0.4090057187184093
+          ],
+          "returned_value": 0.15181118163348145,
+          "source_gradient": [
+            -0.9279366226343346,
+            -0.4090057187184095
+          ],
+          "source_value": 0.1518111816334815,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            3.153111165769804,
+            2.7942272186538712
+          ]
+        },
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.03750943475158195,
+            0.7754649217524074
+          ],
+          "returned_value": 0.6512165460837278,
+          "source_gradient": [
+            0.03750943475158196,
+            0.7754649217524077
+          ],
+          "source_value": 0.6512165460837279,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            0.3725579427462993,
+            -0.8601867826652176
+          ]
+        },
+        {
+          "gradient_error": 5.551115123125783e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.12442953038219244,
+            -0.7747385163809898
+          ],
+          "returned_value": 0.48843130740574997,
+          "source_gradient": [
+            0.12442953038219245,
+            -0.7747385163809903
+          ],
+          "source_value": 0.48843130740575036,
+          "value_error": 3.885780586188048e-16,
+          "x": [
+            -3.9123080533068153,
+            -5.24064933228699
+          ]
+        },
+        {
+          "gradient_error": 1.1102230246251565e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.2777409263354657,
+            -0.047449504919656466
+          ],
+          "returned_value": 0.9408078179590494,
+          "source_gradient": [
+            0.2777409263354658,
+            -0.04744950491965639
+          ],
+          "source_value": 0.94080781795905,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            2.7567748502639553,
+            -6.087672628838325
+          ]
+        },
+        {
+          "gradient_error": 1.6653345369377348e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.22508043123887655,
+            -0.42509824899675497
+          ],
+          "returned_value": -0.15158425841877546,
+          "source_gradient": [
+            0.22508043123887672,
+            -0.42509824899675486
+          ],
+          "source_value": -0.15158425841877543,
+          "value_error": 2.7755575615628914e-17,
+          "x": [
+            1.6260931742535298,
+            4.9871999926130925
+          ]
+        },
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            0.15115784450395972,
+            0.9147005391966285
+          ],
+          "returned_value": -0.43241852151240745,
+          "source_gradient": [
+            0.15115784450395975,
+            0.9147005391966287
+          ],
+          "source_value": -0.43241852151240745,
+          "value_error": 0.0,
+          "x": [
+            6.071988573688033,
+            -5.188219571206561
+          ]
+        },
+        {
+          "gradient_error": 4.440892098500626e-16,
+          "kind": "interior",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9882504979008307,
+            -0.5011484166643466
+          ],
+          "returned_value": 0.04787239408955085,
+          "source_gradient": [
+            -0.9882504979008312,
+            -0.5011484166643468
+          ],
+          "source_value": 0.047872394089550796,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            4.591151814156824,
+            -6.137518416327003
+          ]
+        },
+        {
+          "gradient_error": 1.1102230246251565e-16,
+          "kind": "near_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.499199647116591,
+            -0.614355433100314
+          ],
+          "returned_value": 0.24367630411784535,
+          "source_gradient": [
+            -0.49919964711659104,
+            -0.6143554331003142
+          ],
+          "source_value": 0.24367630411784547,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301351165465146
+          ]
+        },
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "near_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.49892762905796256,
+            -0.6141628336818489
+          ],
+          "returned_value": 0.24340922643376728,
+          "source_gradient": [
+            -0.4989276290579628,
+            -0.6141628336818491
+          ],
+          "source_value": 0.2434092264337674,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.3009163690418895
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            0.908552790430072,
+            0.454276395215036
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.9085527904300723,
+            0.45427639521503616
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            0.2154947747316882,
+            2.7106031041264167
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9016579467794109,
+            -0.45082897338970546
+          ],
+          "returned_value": -0.4324499358417526,
+          "source_gradient": [
+            -0.9016579467794112,
+            -0.4508289733897056
+          ],
+          "source_value": -0.43244993584175295,
+          "value_error": 3.3306690738754696e-16,
+          "x": [
+            3.5888008111977783,
+            3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.9624731068478279,
+            -0.48123655342391397
+          ],
+          "returned_value": 0.2713770782411226,
+          "source_gradient": [
+            -0.9624731068478283,
+            -0.48123655342391414
+          ],
+          "source_value": 0.2713770782411227,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            1.2959728127049877,
+            0.0
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            0.0,
+            -0.8478658256487618
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.0,
+            -0.8478658256487621
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            -0.22654893835237466,
+            1.5707963267948966
+          ]
+        },
+        {
+          "gradient_error": 9.577690591100977e-17,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -1.2246467991473525e-16,
+            -2.7947392578311274e-16
+          ],
+          "returned_value": 0.9999999999999992,
+          "source_gradient": [
+            -1.224646799147353e-16,
+            -1.8369701987210297e-16
+          ],
+          "source_value": 0.9999999999999998,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            -1.5707963267948966,
+            -3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 3.3306690738754696e-16,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            0.707106781186547,
+            0.3535533905932735
+          ],
+          "returned_value": 0.7071067811865471,
+          "source_gradient": [
+            0.7071067811865474,
+            0.3535533905932737
+          ],
+          "source_value": 0.7071067811865474,
+          "value_error": 2.220446049250313e-16,
+          "x": [
+            -0.7853981633974483,
+            0.0
+          ]
+        }
+      ],
+      "fresh_counts": {
+        "agreement": 16
+      },
+      "pair_id": "p-ad506591834380424c5cc458",
+      "witness_label": "agreement"
+    },
+    "witness_only": {
+      "blind_id": "b-c0a63478edc4007c7ce75906",
+      "checks": [
+        {
+          "gradient_error": 2.220446049250313e-16,
+          "kind": "predicted_witness",
+          "label": "agreement",
+          "returned_gradient": [
+            -0.4990636614478565,
+            -0.6142591676383256
+          ],
+          "returned_value": 0.24354275480811377,
+          "source_gradient": [
+            -0.4990636614478567,
+            -0.6142591676383258
+          ],
+          "source_value": 0.24354275480811405,
+          "value_error": 2.7755575615628914e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301133767253518
+          ]
+        },
+        {
+          "gradient_error": 0.26663008305742947,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.26663008305742936,
+            0.006852296739856351
+          ],
+          "returned_value": -0.788946353378562,
+          "source_gradient": [
+            0.5332601661148588,
+            0.013704593479712673
+          ],
+          "source_value": -0.7889463533785621,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -5.533690350753689,
+            5.972950501785107
+          ]
+        },
+        {
+          "gradient_error": 0.4639683113171675,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.46396831131716715,
+            -0.20450285935920465
+          ],
+          "returned_value": 0.15181118163348145,
+          "source_gradient": [
+            -0.9279366226343346,
+            -0.4090057187184095
+          ],
+          "source_value": 0.1518111816334815,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            3.153111165769804,
+            2.7942272186538712
+          ]
+        },
+        {
+          "gradient_error": 0.38773246087620394,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.018754717375790975,
+            0.3877324608762037
+          ],
+          "returned_value": 0.6512165460837278,
+          "source_gradient": [
+            0.03750943475158196,
+            0.7754649217524077
+          ],
+          "source_value": 0.6512165460837279,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            0.3725579427462993,
+            -0.8601867826652176
+          ]
+        },
+        {
+          "gradient_error": 0.38736925819049545,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.06221476519109622,
+            -0.3873692581904949
+          ],
+          "returned_value": 0.48843130740574997,
+          "source_gradient": [
+            0.12442953038219245,
+            -0.7747385163809903
+          ],
+          "source_value": 0.48843130740575036,
+          "value_error": 3.885780586188048e-16,
+          "x": [
+            -3.9123080533068153,
+            -5.24064933228699
+          ]
+        },
+        {
+          "gradient_error": 0.13887046316773297,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.13887046316773285,
+            -0.023724752459828233
+          ],
+          "returned_value": 0.9408078179590494,
+          "source_gradient": [
+            0.2777409263354658,
+            -0.04744950491965639
+          ],
+          "source_value": 0.94080781795905,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            2.7567748502639553,
+            -6.087672628838325
+          ]
+        },
+        {
+          "gradient_error": 0.21254912449837737,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.11254021561943828,
+            -0.21254912449837748
+          ],
+          "returned_value": -0.15158425841877546,
+          "source_gradient": [
+            0.22508043123887672,
+            -0.42509824899675486
+          ],
+          "source_value": -0.15158425841877543,
+          "value_error": 2.7755575615628914e-17,
+          "x": [
+            1.6260931742535298,
+            4.9871999926130925
+          ]
+        },
+        {
+          "gradient_error": 0.4573502695983145,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.07557892225197986,
+            0.45735026959831426
+          ],
+          "returned_value": -0.43241852151240745,
+          "source_gradient": [
+            0.15115784450395975,
+            0.9147005391966287
+          ],
+          "source_value": -0.43241852151240745,
+          "value_error": 0.0,
+          "x": [
+            6.071988573688033,
+            -5.188219571206561
+          ]
+        },
+        {
+          "gradient_error": 0.4941252489504158,
+          "kind": "interior",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.4941252489504154,
+            -0.2505742083321733
+          ],
+          "returned_value": 0.04787239408955085,
+          "source_gradient": [
+            -0.9882504979008312,
+            -0.5011484166643468
+          ],
+          "source_value": 0.047872394089550796,
+          "value_error": 5.551115123125783e-17,
+          "x": [
+            4.591151814156824,
+            -6.137518416327003
+          ]
+        },
+        {
+          "gradient_error": 0.30717771655015713,
+          "kind": "near_witness",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.2495998235582955,
+            -0.307177716550157
+          ],
+          "returned_value": 0.24367630411784535,
+          "source_gradient": [
+            -0.49919964711659104,
+            -0.6143554331003142
+          ],
+          "source_value": 0.24367630411784547,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.301351165465146
+          ]
+        },
+        {
+          "gradient_error": 0.30708141684092466,
+          "kind": "near_witness",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.24946381452898128,
+            -0.30708141684092444
+          ],
+          "returned_value": 0.24340922643376728,
+          "source_gradient": [
+            -0.4989276290579628,
+            -0.6141628336818491
+          ],
+          "source_value": 0.2434092264337674,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            -2.515823197800113,
+            -5.3009163690418895
+          ]
+        },
+        {
+          "gradient_error": 0.4542763952150363,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.454276395215036,
+            0.227138197607518
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.9085527904300723,
+            0.45427639521503616
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            0.2154947747316882,
+            2.7106031041264167
+          ]
+        },
+        {
+          "gradient_error": 0.4508289733897058,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.45082897338970546,
+            -0.22541448669485273
+          ],
+          "returned_value": -0.4324499358417526,
+          "source_gradient": [
+            -0.9016579467794112,
+            -0.4508289733897056
+          ],
+          "source_value": -0.43244993584175295,
+          "value_error": 3.3306690738754696e-16,
+          "x": [
+            3.5888008111977783,
+            3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 0.4812365534239143,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            -0.48123655342391397,
+            -0.24061827671195699
+          ],
+          "returned_value": 0.2713770782411226,
+          "source_gradient": [
+            -0.9624731068478283,
+            -0.48123655342391414
+          ],
+          "source_value": 0.2713770782411227,
+          "value_error": 1.1102230246251565e-16,
+          "x": [
+            1.2959728127049877,
+            0.0
+          ]
+        },
+        {
+          "gradient_error": 0.4239329128243812,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.0,
+            -0.4239329128243809
+          ],
+          "returned_value": 0.0,
+          "source_gradient": [
+            0.0,
+            -0.8478658256487621
+          ],
+          "source_value": 0.0,
+          "value_error": 0.0,
+          "x": [
+            -0.22654893835237466,
+            1.5707963267948966
+          ]
+        },
+        {
+          "gradient_error": 6.123233995736767e-17,
+          "kind": "rule_probe",
+          "label": "agreement",
+          "returned_gradient": [
+            -6.123233995736762e-17,
+            -1.3973696289155637e-16
+          ],
+          "returned_value": 0.9999999999999992,
+          "source_gradient": [
+            -1.224646799147353e-16,
+            -1.8369701987210297e-16
+          ],
+          "source_value": 0.9999999999999998,
+          "value_error": 5.551115123125783e-16,
+          "x": [
+            -1.5707963267948966,
+            -3.141592653589793
+          ]
+        },
+        {
+          "gradient_error": 0.35355339059327384,
+          "kind": "rule_probe",
+          "label": "silent_gradient_mismatch",
+          "returned_gradient": [
+            0.3535533905932735,
+            0.17677669529663675
+          ],
+          "returned_value": 0.7071067811865471,
+          "source_gradient": [
+            0.7071067811865474,
+            0.3535533905932737
+          ],
+          "source_value": 0.7071067811865474,
+          "value_error": 2.220446049250313e-16,
+          "x": [
+            -0.7853981633974483,
+            0.0
+          ]
+        }
+      ],
+      "fresh_counts": {
+        "agreement": 1,
+        "silent_gradient_mismatch": 15
+      },
+      "pair_id": "p-ad506591834380424c5cc458",
+      "witness_label": "agreement"
+    }
+  },
+  "source_pair_ids": {
+    "original": "p-ad506591834380424c5cc458",
+    "removed_map": "p-a6b974ee986da1e6e1c4ce00",
+    "retained_map": "p-996ca7154f308d896b4cb3c1"
+  },
+  "source_parameters": [
+    "a",
+    "b"
+  ],
+  "witness_only_definition": "Run the retained-map correction at exactly the recorded witness and the original everywhere else."
+}

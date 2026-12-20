@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source–pipeline verification case",
+  "type": "object",
+  "properties": {
+    "pair_id": {
+      "type": "string",
+      "pattern": "^p-[0-9a-f]{24}$"
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "candidate_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "structural_key": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_contract": {
+      "type": "object",
+      "required": [
+        "parameters",
+        "domains",
+        "gates",
+        "observable"
+      ],
+      "properties": {
+        "parameters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "domains": {
+          "type": "object"
+        },
+        "gates": {
+          "type": "array",
+          "minItems": 1
+        },
+        "observable": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "candidate_config": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "blind_candidate": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "minProperties": 1
+    },
+    "coordinate_contract": {
+      "type": "object",
+      "required": [
+        "ordered_parameters",
+        "trainable",
+        "intended_semantics"
+      ],
+      "properties": {
+        "ordered_parameters": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "trainable": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "intended_semantics": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "source_family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_lineage_group": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generation_origin": {
+      "type": "string",
+      "minLength": 1
+    },
+    "generation_event_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "study": {
+      "type": "string",
+      "minLength": 1
+    },
+    "support": {
+      "type": "string",
+      "minLength": 1
+    },
+    "historical_split": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "split": {
+      "enum": [
+        "development",
+        "held_out"
+      ]
+    },
+    "defect_origin": {
+      "enum": [
+        "none",
+        "injected",
+        "public_issue"
+      ]
+    },
+    "root_cause_group": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verdict": {
+      "enum": [
+        "verified_mismatch",
+        "agreement_at_tested_points",
+        "unsupported",
+        "inconclusive"
+      ]
+    },
+    "diagnosis": {
+      "type": "object",
+      "required": [
+        "status"
+      ]
+    },
+    "repairs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "classification"
+        ]
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "principal",
+        "sensitivity",
+        "principal_labels",
+        "representative_evidence_ids"
+      ],
+      "properties": {
+        "principal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "sensitivity": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    }
+  },
+  "required": [
+    "blind_candidate",
+    "candidate_config",
+    "candidate_hash",
+    "coordinate_contract",
+    "defect_origin",
+    "diagnosis",
+    "evidence",
+    "evidence_scope",
+    "generation_event_ids",
+    "generation_origin",
+    "historical_split",
+    "pair_id",
+    "provenance",
+    "repairs",
+    "root_cause_group",
+    "source_contract",
+    "source_family",
+    "source_hash",
+    "source_lineage_group",
+    "source_origin",
+    "split",
+    "structural_key",
+    "study",
+    "support",
+    "verdict"
+  ],
+  "additionalProperties": true
+}

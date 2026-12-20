@@ -1,0 +1,106 @@
+{
+  "P": {
+    "counts": {
+      "controls": 119,
+      "controls_edited": 0,
+      "controls_with_test_failure": 0,
+      "abstentions": 0,
+      "affected": 47,
+      "correct_site": 47,
+      "all_tests_passed_by_repair": 47,
+      "fresh_inputs_passed_by_edits": 752
+    },
+    "features": {
+      "affine coordinates and ordered tape transforms": {
+        "cases": 23,
+        "successful_repairs_with_observed_feature": 23
+      },
+      "trainable Pauli exponential": {
+        "cases": 9,
+        "successful_repairs_with_observed_feature": 0
+      },
+      "controlled fused block": {
+        "cases": 1,
+        "successful_repairs_with_observed_feature": 0
+      }
+    }
+  },
+  "R": {
+    "counts": {
+      "controls": 119,
+      "controls_edited": 0,
+      "controls_with_test_failure": 0,
+      "abstentions": 0,
+      "affected": 47,
+      "correct_site": 47,
+      "all_tests_passed_by_repair": 47,
+      "fresh_inputs_passed_by_edits": 752
+    },
+    "features": {
+      "affine coordinates and ordered tape transforms": {
+        "cases": 23,
+        "successful_repairs_with_observed_feature": 23
+      },
+      "trainable Pauli exponential": {
+        "cases": 9,
+        "successful_repairs_with_observed_feature": 0
+      },
+      "controlled fused block": {
+        "cases": 1,
+        "successful_repairs_with_observed_feature": 0
+      }
+    }
+  },
+  "Q": {
+    "counts": {
+      "controls": 119,
+      "controls_edited": 0,
+      "controls_with_test_failure": 0,
+      "abstentions": 0,
+      "affected": 47,
+      "correct_site": 47,
+      "all_tests_passed_by_repair": 47,
+      "fresh_inputs_passed_by_edits": 752
+    },
+    "features": {
+      "affine coordinates and ordered tape transforms": {
+        "cases": 23,
+        "successful_repairs_with_observed_feature": 23
+      },
+      "trainable Pauli exponential": {
+        "cases": 9,
+        "successful_repairs_with_observed_feature": 0
+      },
+      "controlled fused block": {
+        "cases": 1,
+        "successful_repairs_with_observed_feature": 1
+      }
+    }
+  },
+  "S": {
+    "counts": {
+      "controls": 119,
+      "controls_edited": 0,
+      "controls_with_test_failure": 0,
+      "abstentions": 0,
+      "affected": 47,
+      "correct_site": 47,
+      "all_tests_passed_by_repair": 47,
+      "fresh_inputs_passed_by_edits": 752
+    },
+    "features": {
+      "affine coordinates and ordered tape transforms": {
+        "cases": 23,
+        "successful_repairs_with_observed_feature": 23
+      },
+      "trainable Pauli exponential": {
+        "cases": 9,
+        "successful_repairs_with_observed_feature": 0
+      },
+      "controlled fused block": {
+        "cases": 1,
+        "successful_repairs_with_observed_feature": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "blind_predictions_byte_identical": true,
+  "blind_predictions_sha256": "9dd004dbd33a4a80ee9ee2f61de64f4264ed2067b2265c69cbc76cc1f8315a16",
+  "native_predictions_byte_identical": true,
+  "predictions_sha256": "50b981aee3a09780948cef0393a47a2e48fa5932cea750117fbbbbe07820825d",
+  "receipts_identical": true,
+  "tool_source_sha256": "e3c63ea473d97a44215c8b1c4862de4c77c3f61ad7a56602b6463a645be7800b"
+}

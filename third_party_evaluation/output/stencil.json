@@ -1,0 +1,126 @@
+{
+  "cases": 166,
+  "counts": {
+    "combined_candidate_forward_callbacks": 19120,
+    "combined_candidate_gradient_callbacks": 10632,
+    "combined_center_source_values": 2978,
+    "excluded": 342,
+    "extra_source_values": 13804,
+    "source_checker_analytic_value_gradient_calls": 108,
+    "source_checker_joint_candidate_calls": 2978,
+    "source_checker_primitive_source_values": 30046
+  },
+  "device": "cpu",
+  "eligible": 2978,
+  "methods": {
+    "combined": {
+      "affected_cases": 47,
+      "controls": 0,
+      "flagged": 688,
+      "flagged_among_gradient_errors": 688,
+      "other_flags": 0
+    },
+    "extended": {
+      "affected_cases": 47,
+      "controls": 0,
+      "flagged": 692,
+      "flagged_among_gradient_errors": 692,
+      "other_flags": 0
+    },
+    "neighbor_value": {
+      "affected_cases": 3,
+      "controls": 0,
+      "flagged": 52,
+      "flagged_among_gradient_errors": 52,
+      "other_flags": 0
+    },
+    "source_checker": {
+      "affected_cases": 47,
+      "controls": 0,
+      "flagged": 692,
+      "flagged_among_gradient_errors": 692,
+      "other_flags": 0
+    },
+    "source_gradient": {
+      "affected_cases": 47,
+      "controls": 0,
+      "flagged": 692,
+      "flagged_among_gradient_errors": 692,
+      "other_flags": 0
+    },
+    "two_point_source_gradient": {
+      "affected_cases": 47,
+      "controls": 0,
+      "flagged": 692,
+      "flagged_among_gradient_errors": 692,
+      "other_flags": 0
+    }
+  },
+  "new_flags": [
+    {
+      "id": "b-4457725e84424a053b99a55a",
+      "max_neighbor_value_gap": 7.071067811864296e-07,
+      "slot": 2,
+      "x": [
+        0.0
+      ]
+    },
+    {
+      "id": "b-4457725e84424a053b99a55a",
+      "max_neighbor_value_gap": 7.071067813718631e-07,
+      "slot": 6,
+      "x": [
+        3.141592653589793
+      ]
+    },
+    {
+      "id": "b-767741351be5763dcc4e3820",
+      "max_neighbor_value_gap": 5.000002499928546e-07,
+      "slot": 2,
+      "x": [
+        0.0
+      ]
+    },
+    {
+      "id": "b-767741351be5763dcc4e3820",
+      "max_neighbor_value_gap": 1.0000000003844775e-06,
+      "slot": 5,
+      "x": [
+        3.141592653589793
+      ]
+    }
+  ],
+  "platform": "Windows",
+  "python": "3.12.10",
+  "repetitions": 3,
+  "scope": "Post hoc. Blind interpreters. One warm-up at the first eligible input per case. Three serial paired repetitions per input with alternating order. Each repetition total sums the time at all eligible inputs. Counts are per repetition. Timings exclude setup, probe choice, warm-up, grading and the two-point diagnostic. Callbacks are software calls.",
+  "seconds": {
+    "combined": 194.6712867000315,
+    "extended": 196.7197389999419,
+    "extra_stencil": 2.0721387002486154,
+    "source_checker": 36.7678520000336
+  },
+  "seconds_by_repetition": [
+    {
+      "combined": 194.47200429996883,
+      "extended": 196.54414300021745,
+      "extra_stencil": 2.0721387002486154,
+      "source_checker": 36.31177689998003
+    },
+    {
+      "combined": 198.1249518001714,
+      "extended": 200.21570530039753,
+      "extra_stencil": 2.0907535002261284,
+      "source_checker": 36.95002929983457
+    },
+    {
+      "combined": 194.6712867000315,
+      "extended": 196.7197389999419,
+      "extra_stencil": 2.048452299910423,
+      "source_checker": 36.7678520000336
+    }
+  ],
+  "step": 1e-06,
+  "torch": "2.14.1+cpu",
+  "torch_threads": 1
+}

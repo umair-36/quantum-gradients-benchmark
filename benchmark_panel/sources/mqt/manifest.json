@@ -1,0 +1,116 @@
+{
+  "project": "MQT Bench",
+  "version": "2.4.0",
+  "revision": "766e136256bde436d2aa91c5fb984d2c9ac7f288",
+  "source": "Exact files from installed pinned CPU wheel",
+  "files": {
+    "bmw_quark_cardinality": {
+      "path": "sources/mqt/bmw_quark_cardinality.py",
+      "sha256": "d92fd7553c1aa896db298e00b2b74f972ce9083b27e99101455c7e0b879b7018",
+      "url": "https://github.com/munich-quantum-toolkit/bench/blob/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/bmw_quark_cardinality.py"
+    },
+    "graphstate": {
+      "path": "sources/mqt/graphstate.py",
+      "sha256": "53d2e7bd80e5fca62f7afe8013111618ce7359b475665abf491bec7f0a3bf2d0",
+      "url": "https://github.com/munich-quantum-toolkit/bench/blob/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/graphstate.py"
+    },
+    "qpeexact": {
+      "path": "sources/mqt/qpeexact.py",
+      "sha256": "1d5d918a965a8b065f553aa5a6fc36d2073d5c388ad3880347382e9003dfcd2d",
+      "url": "https://github.com/munich-quantum-toolkit/bench/blob/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/qpeexact.py"
+    },
+    "qwalk": {
+      "path": "sources/mqt/qwalk.py",
+      "sha256": "cb250c6b8707257da365f47f2bf3b315bc43f58126ad37fbcc5b34306f947f8e",
+      "url": "https://github.com/munich-quantum-toolkit/bench/blob/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/qwalk.py"
+    },
+    "superdense_coding": {
+      "path": "sources/mqt/superdense_coding.py",
+      "sha256": "567b571c5be5a8ee93791304385d1da8e54f00f80a0f57c2a08a9364b554fdb0",
+      "url": "https://github.com/munich-quantum-toolkit/bench/blob/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/superdense_coding.py"
+    },
+    "wstate": {
+      "path": "sources/mqt/wstate.py",
+      "sha256": "5b7343c3a184ac2751ddb05261f628f8e00afe76ce83dbfb0265dfa0a535cc2c",
+      "url": "https://github.com/munich-quantum-toolkit/bench/blob/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/wstate.py"
+    }
+  },
+  "licenses": {
+    "MIT": "42c32f77c8dcde761998d41ff3c05384dc468dee388866c5876a94966a5f9236",
+    "Apache-2.0": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "cardinality_additional_notice": "Copyright 2021 The QUARK Authors, retained in bmw_quark_cardinality.py.",
+  "verified_instances": [
+    {
+      "family": "mqt-bmw-quark-cardinality",
+      "constructor_arguments": {
+        "num_qubits": 2,
+        "depth": 1
+      },
+      "qubits": 2,
+      "gates": 11,
+      "trainable_coordinates": 4,
+      "canonical_ir_hash": "1a67ffe0b2dbc2fe8f2be554d31fde5099e5daa31b6dd2dec2f2817b592d51f6"
+    },
+    {
+      "family": "mqt-qwalk",
+      "constructor_arguments": {
+        "num_qubits": 3,
+        "depth": 1,
+        "for_loop": false
+      },
+      "qubits": 3,
+      "gates": 7,
+      "trainable_coordinates": 2,
+      "canonical_ir_hash": "d2c2b1d72661069711d0d54eaec16bcb570a7b87c653cb8f5b8e2bf3b98b7c94"
+    },
+    {
+      "family": "mqt-wstate",
+      "constructor_arguments": {
+        "num_qubits": 2
+      },
+      "qubits": 2,
+      "gates": 7,
+      "trainable_coordinates": 1,
+      "canonical_ir_hash": "81ca9c7d9e82e804b41cc37b48353e5d89e9e7a76ed15c856b4f04bfd7742f7a"
+    },
+    {
+      "family": "mqt-qpeexact",
+      "constructor_arguments": {
+        "num_qubits": 2,
+        "seed": 10
+      },
+      "qubits": 2,
+      "gates": 8,
+      "trainable_coordinates": 1,
+      "canonical_ir_hash": "d03d09013f62efefc55508a10640cfd754cc9a96db81dc8e2ff3b1072bb1223b"
+    },
+    {
+      "family": "mqt-graphstate",
+      "constructor_arguments": {
+        "num_qubits": 3,
+        "degree": 2,
+        "seed": 10
+      },
+      "qubits": 3,
+      "gates": 18,
+      "trainable_coordinates": 3,
+      "canonical_ir_hash": "2874dcecc2c97035154547cffa970b5b496cd6b8e94ca99eee62e003e2933f53"
+    },
+    {
+      "family": "mqt-superdense-coding",
+      "constructor_arguments": {
+        "num_qubits": 2,
+        "message": "11"
+      },
+      "qubits": 2,
+      "gates": 6,
+      "trainable_coordinates": 2,
+      "canonical_ir_hash": "714526ba0c55900cf6495e7cb995e025e74d5779114d549cc75fa833fef9df1c"
+    }
+  ],
+  "verified_records": {
+    "file": "input/mqt.jsonl",
+    "sha256": "9014e773f6c599fece27b91cca7417192e99e11e07d17695f50c12b3f26c54ea"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "blind_sha256": "647818ce4b042f13b29a10b919effa6a94e294e17e7be79562b55a8155ce90cb",
+  "case_count": 166,
+  "implementation": {
+    "PROTOCOL.md": "2d2da363323f4de31aaa26d7a4970657a5e2d5c364c27145e393df635ca064ef",
+    "__init__.py": "9f62ddfd8c63c27782f8eefe6feaced18e069649863a18d48b1ceeeee51c1b3b",
+    "blind_run.py": "35e29f9b990dd727b72f64ca059b973375c72d7181952e62717a8b44c0be25f3",
+    "checker.py": "a2e6ab35abddcebd93d0ebc16411530770da07ce434f9054fcaaa1f87924af45",
+    "probes.py": "ba2c224f537e6c32285c5ece7cfb958d9dae1a1c3974b18184a801afd92fd4d9",
+    "runtime.py": "cae11622aa21872cc161ca380b5cd5bcba2731307d5221a50735627b677c17ee"
+  },
+  "points": 3320,
+  "predictions_sha256": "1233cf3d41a9acaf1ba4bbc06d3a9f4ede1780b8af9e7d6de774269b3c963c89",
+  "status": {
+    "flag": 47,
+    "no_flag": 119
+  }
+}

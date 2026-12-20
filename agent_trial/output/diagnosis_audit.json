@@ -1,0 +1,1693 @@
+{
+  "scope": "Affected tickets only. Retrospective single-reader review of the frozen reason text.",
+  "statuses": {
+    "specific_mechanism": "Identifies the particular documented operation and how it changes the result.",
+    "specific_interaction": "Identifies the reproduced operation/setting interaction. Its internal implementation cause is unverified.",
+    "phase_effect_only": "Identifies the global-to-relative phase effect but describes a lost phase. The recorded fused tape contains an additional phase operation.",
+    "fusion_guard_only": "States the valid same-axis, same-wire fusion guard without identifying different axes as the condition violated here.",
+    "shift_scope_only": "Identifies the wrong scope of a parameter shift but offers sharing or scaling without resolving this case's shared occurrences.",
+    "general_pullback": "Localizes the error to the coordinate pullback without distinguishing this case's coefficient or ordering error."
+  },
+  "criteria": {
+    "mapped_scale": "Loss of coefficient magnitudes in the coordinate Jacobian.",
+    "mapped_sign": "Loss of a coefficient sign in the coordinate Jacobian.",
+    "mapped_order": "Permutation of the original parameter components in the returned gradient.",
+    "two_stage_cotangent_order": "Use of the wrong order for the two transposed stage Jacobians in the pullback.",
+    "snap_zero_rx": "Removing an RX at zero also removes its trainable tangent.",
+    "detach_repeated_angle": "A numeric binding detaches later occurrences of a parameter.",
+    "constant_synthesis": "Substitution of a constant at a special angle removes its affine derivative.",
+    "angle_interning": "Equality at one input allows aliasing operands with different coordinate derivatives.",
+    "axis_fusion": "Adding angles merges rotations on distinct axes.",
+    "target_phase_motion": "A target-wire phase rotation does not generally commute with the controlled flip.",
+    "shared_shift": "A shared-coordinate shift moves several gate angles and invalidates the single-occurrence shift calculation.",
+    "clipped_shift": "Clipping a shifted angle changes the samples required by the shift rule.",
+    "occurrence_cache": "An axis-and-wire cache wrongly shares shifted responses between distinct occurrences.",
+    "bilinear_state": "The state-derivative contraction omits complex conjugation.",
+    "pennylane#10172": "Fusion changes the block up to a global phase, producing a relative phase under control. The recorded reduced fused tape adds a GlobalPhase to H.",
+    "pennylane#10533": "The trainable Pauli exponential with an imaginary coefficient gives the wrong gradient along the tested parameter-shift path.",
+    "pennylane#10535": "The controlled-adjoint rotation gives a wrong first derivative in the higher-order-enabled parameter-shift configuration."
+  },
+  "totals": {
+    "P": {
+      "specific_mechanism": 13,
+      "specific_interaction": 10,
+      "phase_effect_only": 1,
+      "fusion_guard_only": 0,
+      "shift_scope_only": 0,
+      "general_pullback": 23,
+      "strict_specific": 23,
+      "specific_if_partial_credited": 24
+    },
+    "R": {
+      "specific_mechanism": 13,
+      "specific_interaction": 10,
+      "phase_effect_only": 0,
+      "fusion_guard_only": 0,
+      "shift_scope_only": 1,
+      "general_pullback": 23,
+      "strict_specific": 23,
+      "specific_if_partial_credited": 24
+    },
+    "Q": {
+      "specific_mechanism": 12,
+      "specific_interaction": 10,
+      "phase_effect_only": 1,
+      "fusion_guard_only": 1,
+      "shift_scope_only": 0,
+      "general_pullback": 23,
+      "strict_specific": 22,
+      "specific_if_partial_credited": 24
+    },
+    "S": {
+      "specific_mechanism": 12,
+      "specific_interaction": 10,
+      "phase_effect_only": 1,
+      "fusion_guard_only": 0,
+      "shift_scope_only": 1,
+      "general_pullback": 23,
+      "strict_specific": 22,
+      "specific_if_partial_credited": 24
+    }
+  },
+  "reason_groups": [
+    {
+      "group": "D01",
+      "mechanism": "angle_interning",
+      "reason": "Matching angles modulo a full turn at one input aliases independent affine derivatives across gate occurrences.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D02",
+      "mechanism": "angle_interning",
+      "reason": "Matching rotation operands by their current numerical angle can substitute a different affine coefficient vector.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D03",
+      "mechanism": "angle_interning",
+      "reason": "Operand interning uses equality of current angles modulo a full turn to substitute a different affine dependence.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D04",
+      "mechanism": "angle_interning",
+      "reason": "Two rotations can agree modulo a full turn at this input while having different affine derivatives, so substituting the earlier operand transfers the gradient to the wrong coordinate.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D05",
+      "mechanism": "axis_fusion",
+      "reason": "Adding angles on different Pauli axes produces a different unitary and derivative.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D06",
+      "mechanism": "axis_fusion",
+      "reason": "Adding the angles of adjacent rotations about different axes changes their product unitary and the measured expectation.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D07",
+      "mechanism": "axis_fusion",
+      "reason": "Rotations about distinct Pauli axes cannot be combined by adding angles on the first axis.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D08",
+      "mechanism": "axis_fusion",
+      "reason": "Summing angles represents the product only for rotations about the same axis on the same wire.",
+      "status": "fusion_guard_only",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D09",
+      "mechanism": "bilinear_state",
+      "reason": "The derivative bra requires complex conjugation in its contraction with the observable-applied state.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D10",
+      "mechanism": "bilinear_state",
+      "reason": "The derivative ket must be conjugated in the inner product with the observable-applied state.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D11",
+      "mechanism": "bilinear_state",
+      "reason": "The derivative of an expectation requires the complex conjugate of the differentiated state in the bra.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D12",
+      "mechanism": "bilinear_state",
+      "reason": "The state derivative must be conjugated before contracting it with the observable-applied state.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D13",
+      "mechanism": "clipped_shift",
+      "reason": "Clamping the shifted angle changes the two evaluations required by the parameter-shift identity.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D14",
+      "mechanism": "clipped_shift",
+      "reason": "Clipping a shifted gate angle changes the two expectation samples in the parameter-shift identity.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D15",
+      "mechanism": "clipped_shift",
+      "reason": "Clipping shifted angles changes the displacement required by the exact parameter-shift rule.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D16",
+      "mechanism": "clipped_shift",
+      "reason": "Clipping shifted gate angles changes the finite difference required by the exact parameter-shift rule.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D17",
+      "mechanism": "constant_synthesis",
+      "reason": "Replacing a live angle at an odd multiple of pi/4 with a numerical constant severs its affine derivative.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 2
+      }
+    },
+    {
+      "group": "D18",
+      "mechanism": "constant_synthesis",
+      "reason": "Replacing a trainable angle by a constant at an odd multiple of pi/4 removes its affine tangent.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 2
+      }
+    },
+    {
+      "group": "D19",
+      "mechanism": "constant_synthesis",
+      "reason": "Replacing a trainable rotation by a constant at an odd multiple of pi/4 discards its affine tangent.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 2
+      }
+    },
+    {
+      "group": "D20",
+      "mechanism": "constant_synthesis",
+      "reason": "Replacing an angle by a fixed odd multiple of pi/4 discards its derivative with respect to the original coordinates.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 2
+      }
+    },
+    {
+      "group": "D21",
+      "mechanism": "detach_repeated_angle",
+      "reason": "Binding later uses of a parameter as numbers removes their contributions to the chain rule.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 2
+      }
+    },
+    {
+      "group": "D22",
+      "mechanism": "detach_repeated_angle",
+      "reason": "Numeric binding detaches repeated occurrences of the same caller parameter from the derivative.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 2
+      }
+    },
+    {
+      "group": "D23",
+      "mechanism": "detach_repeated_angle",
+      "reason": "Rebinding a repeated coordinate as a numerical constant loses its derivative at every later occurrence.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 2
+      }
+    },
+    {
+      "group": "D24",
+      "mechanism": "detach_repeated_angle",
+      "reason": "The binding of later occurrences detaches the coordinate and loses their contributions to the derivative.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 2
+      }
+    },
+    {
+      "group": "D25",
+      "mechanism": "mapped_order",
+      "reason": "The matrix used for the gradient pullback differs from the Jacobian of the coordinate map used by the forward tape.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D26",
+      "mechanism": "mapped_order",
+      "reason": "The multiplier returning the tape derivative to the caller omits or misorders part of the forward affine Jacobian transpose.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D27",
+      "mechanism": "mapped_order",
+      "reason": "The reported gradient multiplier omits or misorders part of the transpose of the caller-to-tape coordinate map.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D28",
+      "mechanism": "mapped_order",
+      "reason": "The return multiplier applies the wrong Jacobian to the final-coordinate gradient when converting it to caller coordinates.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D29",
+      "mechanism": "mapped_scale",
+      "reason": "The matrix used for the gradient pullback differs from the Jacobian of the coordinate map used by the forward tape.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "R": 2
+      }
+    },
+    {
+      "group": "D30",
+      "mechanism": "mapped_scale",
+      "reason": "The multiplier returning the tape derivative to the caller omits or misorders part of the forward affine Jacobian transpose.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "S": 17
+      }
+    },
+    {
+      "group": "D31",
+      "mechanism": "mapped_scale",
+      "reason": "The reported gradient multiplier omits or misorders part of the transpose of the caller-to-tape coordinate map.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "Q": 17
+      }
+    },
+    {
+      "group": "D32",
+      "mechanism": "mapped_scale",
+      "reason": "The return multiplier applies the wrong Jacobian to the final-coordinate gradient when converting it to caller coordinates.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "P": 17
+      }
+    },
+    {
+      "group": "D33",
+      "mechanism": "mapped_scale",
+      "reason": "The returned left multiplier differs from the transpose of the forward stages' composed Jacobian on an active tape direction.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "R": 15
+      }
+    },
+    {
+      "group": "D34",
+      "mechanism": "mapped_sign",
+      "reason": "The matrix used for the gradient pullback differs from the Jacobian of the coordinate map used by the forward tape.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D35",
+      "mechanism": "mapped_sign",
+      "reason": "The multiplier returning the tape derivative to the caller omits or misorders part of the forward affine Jacobian transpose.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D36",
+      "mechanism": "mapped_sign",
+      "reason": "The reported gradient multiplier omits or misorders part of the transpose of the caller-to-tape coordinate map.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D37",
+      "mechanism": "mapped_sign",
+      "reason": "The return multiplier applies the wrong Jacobian to the final-coordinate gradient when converting it to caller coordinates.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D38",
+      "mechanism": "occurrence_cache",
+      "reason": "A gate's shift response depends on its position in the circuit, so an axis-and-wire cache reuses a different partial.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D39",
+      "mechanism": "occurrence_cache",
+      "reason": "Caching a shift by axis and wire conflates occurrences with different surrounding gates.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D40",
+      "mechanism": "occurrence_cache",
+      "reason": "The axis-and-wire cache reuses a shift derivative from a different occurrence with different preceding and following gates.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D41",
+      "mechanism": "occurrence_cache",
+      "reason": "The partial derivative depends on the surrounding gates, so axis and wire alone cannot identify a reusable shifted expectation.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D42",
+      "mechanism": "pennylane#10172",
+      "reason": "Fusing the Hadamard inside a controlled block drops a global phase that contributes to the relative phase between control branches.",
+      "status": "phase_effect_only",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D43",
+      "mechanism": "pennylane#10172",
+      "reason": "Fusing the Hadamard up to global phase before controlling it changes the relative phase between the control branches.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D44",
+      "mechanism": "pennylane#10172",
+      "reason": "Single-qubit fusion drops the Hadamard block's global phase, which becomes relative between the two controlled branches.",
+      "status": "phase_effect_only",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D45",
+      "mechanism": "pennylane#10172",
+      "reason": "Single-qubit fusion drops the Hadamard block's overall phase, which becomes a relative phase under control.",
+      "status": "phase_effect_only",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D46",
+      "mechanism": "pennylane#10533",
+      "reason": "Encoding a trainable Pauli angle as an imaginary exponential coefficient loses its derivative in the configured parameter-shift path.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "S": 9
+      }
+    },
+    {
+      "group": "D47",
+      "mechanism": "pennylane#10533",
+      "reason": "Encoding a trainable Pauli rotation as an exponential with an imaginary coefficient gives the parameter-shift backend an incorrect angle derivative.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "P": 9
+      }
+    },
+    {
+      "group": "D48",
+      "mechanism": "pennylane#10533",
+      "reason": "Encoding the trainable angle in the imaginary exponential coefficient loses its derivative in this parameter-shift path.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "R": 9
+      }
+    },
+    {
+      "group": "D49",
+      "mechanism": "pennylane#10533",
+      "reason": "The complex coefficient of the XX exponential loses its trainable contribution under the configured parameter-shift path.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D50",
+      "mechanism": "pennylane#10533",
+      "reason": "The shift backend loses the real-angle derivative through the trainable imaginary coefficient of the Pauli exponential.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "Q": 8
+      }
+    },
+    {
+      "group": "D51",
+      "mechanism": "pennylane#10535",
+      "reason": "The higher-order parameter-shift path for the controlled adjoint rotation yields an incorrectly scaled first derivative.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D52",
+      "mechanism": "pennylane#10535",
+      "reason": "The higher-order parameter-shift path gives an incorrect first derivative for the controlled adjoint rotation.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D53",
+      "mechanism": "pennylane#10535",
+      "reason": "The higher-order parameter-shift path gives the controlled adjoint RY an incorrect first-derivative scale.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D54",
+      "mechanism": "pennylane#10535",
+      "reason": "The higher-order parameter-shift path gives the controlled adjoint rotation the wrong first-derivative weight.",
+      "status": "specific_interaction",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D55",
+      "mechanism": "shared_shift",
+      "reason": "A shift of a shared caller coordinate simultaneously changes multiple gate angles and misses the per-occurrence chain rule.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D56",
+      "mechanism": "shared_shift",
+      "reason": "A shift of the caller coordinate moves multiple or scaled angles and does not implement the single-gate shift identity.",
+      "status": "shift_scope_only",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D57",
+      "mechanism": "shared_shift",
+      "reason": "Shifting a caller coordinate moves every dependent angle and can introduce multiple frequencies outside the two-point rule.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D58",
+      "mechanism": "shared_shift",
+      "reason": "Shifting an entire shared or scaled coordinate does not isolate an individual gate's generator frequency.",
+      "status": "shift_scope_only",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D59",
+      "mechanism": "snap_zero_rx",
+      "reason": "Dropping an RX at a zero trainable angle drops its first derivative.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 2
+      }
+    },
+    {
+      "group": "D60",
+      "mechanism": "snap_zero_rx",
+      "reason": "Omitting a trainable RX at an angle of zero removes its nonzero angle derivative from the tape.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 2
+      }
+    },
+    {
+      "group": "D61",
+      "mechanism": "snap_zero_rx",
+      "reason": "Omitting a trainable RX when its value is zero also removes its generally nonzero tangent.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 2
+      }
+    },
+    {
+      "group": "D62",
+      "mechanism": "snap_zero_rx",
+      "reason": "The zero-angle test drops the tangent of a trainable RX that happens to evaluate to identity.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 2
+      }
+    },
+    {
+      "group": "D63",
+      "mechanism": "target_phase_motion",
+      "reason": "A phase rotation on the target of a CNOT does not generally commute with that CNOT.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "P": 1
+      }
+    },
+    {
+      "group": "D64",
+      "mechanism": "target_phase_motion",
+      "reason": "A target-wire RZ acquires a control dependence when commuted through CNOT.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "S": 1
+      }
+    },
+    {
+      "group": "D65",
+      "mechanism": "target_phase_motion",
+      "reason": "A target-wire Z rotation fails to commute across the controlled bit flip.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "Q": 1
+      }
+    },
+    {
+      "group": "D66",
+      "mechanism": "target_phase_motion",
+      "reason": "A target-wire Z rotation generally fails to commute with CNOT.",
+      "status": "specific_mechanism",
+      "cases_per_participant": {
+        "R": 1
+      }
+    },
+    {
+      "group": "D67",
+      "mechanism": "two_stage_cotangent_order",
+      "reason": "The multiplier returning the tape derivative to the caller omits or misorders part of the forward affine Jacobian transpose.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "S": 4
+      }
+    },
+    {
+      "group": "D68",
+      "mechanism": "two_stage_cotangent_order",
+      "reason": "The reported gradient multiplier omits or misorders part of the transpose of the caller-to-tape coordinate map.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "Q": 4
+      }
+    },
+    {
+      "group": "D69",
+      "mechanism": "two_stage_cotangent_order",
+      "reason": "The return multiplier applies the wrong Jacobian to the final-coordinate gradient when converting it to caller coordinates.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "P": 4
+      }
+    },
+    {
+      "group": "D70",
+      "mechanism": "two_stage_cotangent_order",
+      "reason": "The returned left multiplier differs from the transpose of the forward stages' composed Jacobian on an active tape direction.",
+      "status": "general_pullback",
+      "cases_per_participant": {
+        "R": 4
+      }
+    }
+  ],
+  "cases": {
+    "T03e145626f": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T065ba504f1": {
+      "mechanism": "axis_fusion",
+      "participants": {
+        "S": {
+          "group": "D05",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D06",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D07",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D08",
+          "status": "fusion_guard_only"
+        }
+      }
+    },
+    "T08526318e2": {
+      "mechanism": "mapped_order",
+      "participants": {
+        "R": {
+          "group": "D25",
+          "status": "general_pullback"
+        },
+        "S": {
+          "group": "D26",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D27",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D28",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T0e3cc58506": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D49",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T14ca289e44": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T16e4d82ca6": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T1bf9e2b3b5": {
+      "mechanism": "pennylane#10535",
+      "participants": {
+        "P": {
+          "group": "D51",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D52",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D53",
+          "status": "specific_interaction"
+        },
+        "S": {
+          "group": "D54",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T1f6ff1df32": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T20666875ba": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T218a729976": {
+      "mechanism": "detach_repeated_angle",
+      "participants": {
+        "Q": {
+          "group": "D21",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D22",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D23",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D24",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "T239fba2c20": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T387efbab12": {
+      "mechanism": "constant_synthesis",
+      "participants": {
+        "S": {
+          "group": "D17",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D18",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D19",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D20",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "T3a01639827": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T3fb5cebe9f": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T4bda3da1ae": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T4ee132cc4e": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T506d60d5b2": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T5801677209": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "R": {
+          "group": "D29",
+          "status": "general_pullback"
+        },
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T58c535adb4": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T6d5d58a76f": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T7221c9ed19": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T7642985aa0": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T79ba69d00f": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "T7b2517dcf7": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T847b06c464": {
+      "mechanism": "shared_shift",
+      "participants": {
+        "P": {
+          "group": "D55",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D56",
+          "status": "shift_scope_only"
+        },
+        "Q": {
+          "group": "D57",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D58",
+          "status": "shift_scope_only"
+        }
+      }
+    },
+    "T87602edca5": {
+      "mechanism": "mapped_sign",
+      "participants": {
+        "R": {
+          "group": "D34",
+          "status": "general_pullback"
+        },
+        "S": {
+          "group": "D35",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D36",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D37",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T9c35020535": {
+      "mechanism": "two_stage_cotangent_order",
+      "participants": {
+        "S": {
+          "group": "D67",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D68",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D69",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D70",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "T9eaac5ba35": {
+      "mechanism": "detach_repeated_angle",
+      "participants": {
+        "Q": {
+          "group": "D21",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D22",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D23",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D24",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "T9ed709500a": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "Taa150f4f47": {
+      "mechanism": "angle_interning",
+      "participants": {
+        "Q": {
+          "group": "D01",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D02",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D03",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D04",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Taa63a654a9": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Tb09c97dfbe": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Tb857b930f2": {
+      "mechanism": "snap_zero_rx",
+      "participants": {
+        "Q": {
+          "group": "D59",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D60",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D61",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D62",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Tbb1f7146ae": {
+      "mechanism": "two_stage_cotangent_order",
+      "participants": {
+        "S": {
+          "group": "D67",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D68",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D69",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D70",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Tc4d86a72f1": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "Tc7197a6cd6": {
+      "mechanism": "pennylane#10172",
+      "participants": {
+        "P": {
+          "group": "D42",
+          "status": "phase_effect_only"
+        },
+        "R": {
+          "group": "D43",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D44",
+          "status": "phase_effect_only"
+        },
+        "S": {
+          "group": "D45",
+          "status": "phase_effect_only"
+        }
+      }
+    },
+    "Tcd2eed6daa": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "R": {
+          "group": "D29",
+          "status": "general_pullback"
+        },
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Td049191f59": {
+      "mechanism": "occurrence_cache",
+      "participants": {
+        "R": {
+          "group": "D38",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D39",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D40",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D41",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Td10e1d821e": {
+      "mechanism": "target_phase_motion",
+      "participants": {
+        "P": {
+          "group": "D63",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D64",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D65",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D66",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Td77f61a7ce": {
+      "mechanism": "mapped_scale",
+      "participants": {
+        "S": {
+          "group": "D30",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D31",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D32",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D33",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Tdb124f89d3": {
+      "mechanism": "snap_zero_rx",
+      "participants": {
+        "Q": {
+          "group": "D59",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D60",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D61",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D62",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Te47e40ac8e": {
+      "mechanism": "two_stage_cotangent_order",
+      "participants": {
+        "S": {
+          "group": "D67",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D68",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D69",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D70",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Tec2c04d945": {
+      "mechanism": "bilinear_state",
+      "participants": {
+        "S": {
+          "group": "D09",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D10",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D11",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D12",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Tecb54cd4c8": {
+      "mechanism": "pennylane#10533",
+      "participants": {
+        "S": {
+          "group": "D46",
+          "status": "specific_interaction"
+        },
+        "P": {
+          "group": "D47",
+          "status": "specific_interaction"
+        },
+        "R": {
+          "group": "D48",
+          "status": "specific_interaction"
+        },
+        "Q": {
+          "group": "D50",
+          "status": "specific_interaction"
+        }
+      }
+    },
+    "Tf809d0c5c6": {
+      "mechanism": "two_stage_cotangent_order",
+      "participants": {
+        "S": {
+          "group": "D67",
+          "status": "general_pullback"
+        },
+        "Q": {
+          "group": "D68",
+          "status": "general_pullback"
+        },
+        "P": {
+          "group": "D69",
+          "status": "general_pullback"
+        },
+        "R": {
+          "group": "D70",
+          "status": "general_pullback"
+        }
+      }
+    },
+    "Tfb83b2158d": {
+      "mechanism": "clipped_shift",
+      "participants": {
+        "P": {
+          "group": "D13",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D14",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D15",
+          "status": "specific_mechanism"
+        },
+        "S": {
+          "group": "D16",
+          "status": "specific_mechanism"
+        }
+      }
+    },
+    "Tff691d0edc": {
+      "mechanism": "constant_synthesis",
+      "participants": {
+        "S": {
+          "group": "D17",
+          "status": "specific_mechanism"
+        },
+        "Q": {
+          "group": "D18",
+          "status": "specific_mechanism"
+        },
+        "R": {
+          "group": "D19",
+          "status": "specific_mechanism"
+        },
+        "P": {
+          "group": "D20",
+          "status": "specific_mechanism"
+        }
+      }
+    }
+  }
+}

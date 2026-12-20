@@ -1,0 +1,279 @@
+{
+  "replayed_pennylane_version": "0.45.1",
+  "scope": "Regenerated the published configurations and their reductions locally on this version. Additional prior-version labels below are joined to the archived execution of the same witness and control.",
+  "records": [
+    {
+      "issue": 10172,
+      "family": "controlled-hadamard-fusion",
+      "upstream": "https://github.com/PennyLaneAI/pennylane/issues/10172",
+      "diagnostic_archive": "framework_regressions/output/fusion_diagnostics.json",
+      "checked_fields": [
+        "published_circuit",
+        "reduced_operations",
+        "reduced_points"
+      ],
+      "archived_version_transfer": {
+        "0.44.1": {
+          "recorded_witness": 0.0,
+          "witness_labels": {
+            "reported": "silent_gradient_mismatch",
+            "control": "preserved"
+          },
+          "label_counts": {
+            "reported": {
+              "silent_gradient_mismatch": 1,
+              "forward_mismatch": 3
+            },
+            "control": {
+              "preserved": 4
+            }
+          }
+        },
+        "0.45.1": {
+          "recorded_witness": 0.0,
+          "witness_labels": {
+            "reported": "silent_gradient_mismatch",
+            "control": "preserved"
+          },
+          "label_counts": {
+            "reported": {
+              "silent_gradient_mismatch": 1,
+              "forward_mismatch": 3
+            },
+            "control": {
+              "preserved": 4
+            }
+          }
+        }
+      },
+      "diagnosis": "Fusion adds a global phase to the target block. Under control its relative phase changes the readout. In the reduced single-H case the original function is sin(t)/sqrt(2) and the fused candidate is zero. Its own derivative exists and is zero, including at the silent crossing t=0.",
+      "reproduced_published_circuit": {
+        "operations_after": [
+          "Hadamard",
+          "Hadamard",
+          "GlobalPhase"
+        ],
+        "max_abs_fused_plus_source": 6.123233995736765e-17,
+        "untouched": 0.49999999999999983,
+        "after_fusion": -0.49999999999999983
+      }
+    },
+    {
+      "issue": 10533,
+      "family": "pauli-exponential",
+      "upstream": "https://github.com/PennyLaneAI/pennylane/issues/10533",
+      "diagnostic_archive": "framework_regressions/pauli_evidence.json",
+      "checked_fields": [
+        "published_circuit",
+        "operator_metadata_probe",
+        "minimal_cases"
+      ],
+      "archived_version_transfer": {
+        "0.44.1": {
+          "recorded_witness": -0.7095490812841723,
+          "witness_labels": {
+            "reported": "silent_gradient_mismatch",
+            "control": "preserved"
+          },
+          "label_counts": {
+            "reported": {
+              "silent_gradient_mismatch": 4,
+              "preserved": 1
+            },
+            "control": {
+              "preserved": 5
+            }
+          }
+        },
+        "0.45.1": {
+          "recorded_witness": -0.7095490812841723,
+          "witness_labels": {
+            "reported": "silent_gradient_mismatch",
+            "control": "preserved"
+          },
+          "label_counts": {
+            "reported": {
+              "silent_gradient_mismatch": 4,
+              "preserved": 1
+            },
+            "control": {
+              "preserved": 5
+            }
+          }
+        }
+      },
+      "diagnosis": "The smooth XX exponential gives cos(t). Its own derivative is -sin(t). The tested Exp parameter-shift pipeline returns zero, while PauliRot and Exp/backprop recover the derivative. This isolates the execution path. The internal implementation cause has not been verified.",
+      "reproduced_published_circuit": {
+        "initial_state": "00, wire 0 most significant",
+        "preparation": [
+          "RY0(0.4133)",
+          "RX0(0.2297)",
+          "RY1(0.6844)",
+          "CX(0,1)"
+        ],
+        "trainable_gates": [
+          "optional RX0(pre_rotation)",
+          "exp(-i*t*XZ/2)"
+        ],
+        "observable": "0.9*ZI + 0.5*XI + 0.35*YZ",
+        "cases": [
+          {
+            "original_parameters": [
+              "t"
+            ],
+            "assignment": [
+              1.217
+            ],
+            "reference_value": 0.11223788004295643,
+            "reference_gradient": [
+              -0.8609986368131088
+            ],
+            "forward_five_point_gradient": [
+              -0.8609986368136867
+            ],
+            "variants": {
+              "reported": {
+                "value": 0.1122378800429566,
+                "gradient": [
+                  0.0
+                ],
+                "label": "silent_gradient_mismatch",
+                "warnings": []
+              },
+              "control": {
+                "value": 0.11223788004295643,
+                "gradient": [
+                  -0.8609986368131082
+                ],
+                "label": "preserved",
+                "warnings": []
+              },
+              "exp_backprop": {
+                "value": 0.11223788004295665,
+                "gradient": [
+                  -0.8609986368131084
+                ],
+                "label": "preserved",
+                "warnings": []
+              }
+            }
+          },
+          {
+            "original_parameters": [
+              "pre_rotation",
+              "t"
+            ],
+            "assignment": [
+              0.613,
+              1.217
+            ],
+            "reference_value": -0.3142199476387085,
+            "reference_gradient": [
+              -0.6016275557136129,
+              -0.6236480125367858
+            ],
+            "forward_five_point_gradient": [
+              -0.6016275557144586,
+              -0.6236480125371145
+            ],
+            "variants": {
+              "reported": {
+                "value": -0.3142199476387083,
+                "gradient": [
+                  -0.601627555713613,
+                  0.0
+                ],
+                "label": "silent_gradient_mismatch",
+                "warnings": []
+              },
+              "control": {
+                "value": -0.31421994763870853,
+                "gradient": [
+                  -0.6016275557136128,
+                  -0.6236480125367851
+                ],
+                "label": "preserved",
+                "warnings": []
+              },
+              "exp_backprop": {
+                "value": -0.3142199476387084,
+                "gradient": [
+                  -0.6016275557136131,
+                  -0.6236480125367858
+                ],
+                "label": "preserved",
+                "warnings": []
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "issue": 10535,
+      "family": "controlled-adjoint-rotation",
+      "upstream": "https://github.com/PennyLaneAI/pennylane/issues/10535",
+      "diagnostic_archive": "framework_regressions/output/controlled_adjoint_diagnostics.json",
+      "checked_fields": [
+        "published_circuit",
+        "reduction"
+      ],
+      "archived_version_transfer": {
+        "0.44.1": {
+          "recorded_witness": 4.76491401049986,
+          "witness_labels": {
+            "reported": "silent_gradient_mismatch",
+            "control": "preserved"
+          },
+          "label_counts": {
+            "reported": {
+              "silent_gradient_mismatch": 4,
+              "preserved": 1
+            },
+            "control": {
+              "preserved": 5
+            }
+          }
+        },
+        "0.45.1": {
+          "recorded_witness": 4.76491401049986,
+          "witness_labels": {
+            "reported": "silent_gradient_mismatch",
+            "control": "preserved"
+          },
+          "label_counts": {
+            "reported": {
+              "silent_gradient_mismatch": 4,
+              "preserved": 1
+            },
+            "control": {
+              "preserved": 5
+            }
+          }
+        }
+      },
+      "diagnosis": "The smooth controlled-adjoint reduction gives cos(t/2). The reported first derivative at max_diff=2 disagrees with -sin(t/2)/2. max_diff=1, native CRY and backprop recover it. The precise internal implementation cause remains unconfirmed.",
+      "reproduced_published_circuit": {
+        "t": 1.6812,
+        "reference": [
+          -0.06930356955675498,
+          0.09236847947144922
+        ],
+        "observed": {
+          "parameter-shift_max_diff_2": [
+            -0.06930356955675496,
+            0.07531961558959593
+          ],
+          "parameter-shift_max_diff_1": [
+            -0.06930356955675496,
+            0.09236847947144931
+          ],
+          "backprop_max_diff_2": [
+            -0.06930356955675504,
+            0.09236847947144926
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "files": [
+    {
+      "file": "sources/external/qasmb/LICENSE",
+      "sha256": "3ba843379e9d16d4cc80e971f530c20053afbbb8da94de3c5e945d3212d91cd3",
+      "bytes": 2066,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/LICENSE",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/LICENSE",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qasmb/NOTICE",
+      "sha256": "ea24d219a4d59c01a8b3a27a4d92ed3ffcdcccbc8aae7096e54bd4721cd1be7b",
+      "bytes": 1285,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/NOTICE",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/NOTICE",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qasmb/small/deutsch_n2/deutsch_n2.qasm",
+      "sha256": "56a7b3389495fb497df1a331abb7d4f64ac57d397aaa1c1169d0ac33a10889cd",
+      "bytes": 216,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/deutsch_n2/deutsch_n2.qasm",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/deutsch_n2/deutsch_n2.qasm",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qasmb/small/grover_n2/grover_n2.qasm",
+      "sha256": "afd134759fa0eefb9f84a88d3e9f156cd54e83b10177d02c33bb6f519c08b813",
+      "bytes": 291,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/grover_n2/grover_n2.qasm",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/grover_n2/grover_n2.qasm",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qasmb/small/linearsolver_n3/linearsolver_n3.qasm",
+      "sha256": "ad98aaab04fdd11eed43b6839122909c568ff848dd0b97ed09c11346dd592c42",
+      "bytes": 459,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/linearsolver_n3/linearsolver_n3.qasm",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/linearsolver_n3/linearsolver_n3.qasm",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qasmb/small/qelib1.inc",
+      "sha256": "d5daa23fa05f73acd0a140ea0e0db587d80ecc47038776f133aeb20a926ae0e0",
+      "bytes": 2136,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/qelib1.inc",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/qelib1.inc",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qasmb/small/toffoli_n3/toffoli_n3.qasm",
+      "sha256": "3cd72f83491b25a3c7c94fa826f85fe13f1af28079268b2c34e144299380968f",
+      "bytes": 314,
+      "source_url": "https://github.com/pnnl/QASMBench/blob/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/toffoli_n3/toffoli_n3.qasm",
+      "raw_url": "https://raw.githubusercontent.com/pnnl/QASMBench/357b942396d5c2b7cbc1c229c585a6ef5ccaebac/small/toffoli_n3/toffoli_n3.qasm",
+      "revision": "357b942396d5c2b7cbc1c229c585a6ef5ccaebac"
+    },
+    {
+      "file": "sources/external/qml/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "bytes": 11357,
+      "source_url": "https://github.com/XanaduAI/qml-benchmarks/blob/95e5a07e8e9e75ba7e24e67fb32b030112a1309a/LICENSE",
+      "raw_url": "https://raw.githubusercontent.com/XanaduAI/qml-benchmarks/95e5a07e8e9e75ba7e24e67fb32b030112a1309a/LICENSE",
+      "revision": "95e5a07e8e9e75ba7e24e67fb32b030112a1309a"
+    },
+    {
+      "file": "sources/external/qml/src/qml_benchmarks/models/iqp_kernel.py",
+      "sha256": "6ab33fb5e794121495d016de9e2c058920782fde1567ef8366892ab58fb0d188",
+      "bytes": 8631,
+      "source_url": "https://github.com/XanaduAI/qml-benchmarks/blob/95e5a07e8e9e75ba7e24e67fb32b030112a1309a/src/qml_benchmarks/models/iqp_kernel.py",
+      "raw_url": "https://raw.githubusercontent.com/XanaduAI/qml-benchmarks/95e5a07e8e9e75ba7e24e67fb32b030112a1309a/src/qml_benchmarks/models/iqp_kernel.py",
+      "revision": "95e5a07e8e9e75ba7e24e67fb32b030112a1309a"
+    },
+    {
+      "file": "sources/external/qml/src/qml_benchmarks/models/quantum_kitchen_sinks.py",
+      "sha256": "4cfef909b7c89d061d020242c29b86cde10ba7afc9a4ef9dc0697501e5562159",
+      "bytes": 10416,
+      "source_url": "https://github.com/XanaduAI/qml-benchmarks/blob/95e5a07e8e9e75ba7e24e67fb32b030112a1309a/src/qml_benchmarks/models/quantum_kitchen_sinks.py",
+      "raw_url": "https://raw.githubusercontent.com/XanaduAI/qml-benchmarks/95e5a07e8e9e75ba7e24e67fb32b030112a1309a/src/qml_benchmarks/models/quantum_kitchen_sinks.py",
+      "revision": "95e5a07e8e9e75ba7e24e67fb32b030112a1309a"
+    }
+  ],
+  "bytes": 37171,
+  "source_contracts": 6,
+  "software": {
+    "numpy": "2.5.5",
+    "PennyLane": "0.45.1",
+    "qiskit": "2.6.3"
+  },
+  "independence": "Distinct named circuit mechanisms, checked for wire/parameter-relabelled identity against the original corpus. Four share QASMBench and two share the QML benchmarking suite; suite-level generalization is limited."
+}

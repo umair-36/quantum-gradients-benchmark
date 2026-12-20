@@ -1,0 +1,68 @@
+{
+  "scope": "Post hoc illustration outside the scored benchmark",
+  "pennylane": "0.45.1",
+  "torch": "2.14.1+cpu",
+  "coordinates": [
+    "t",
+    "v"
+  ],
+  "point": [
+    0.0,
+    -0.7853481633974483
+  ],
+  "delta": 5e-05,
+  "value_atol": 1e-10,
+  "source_gradient": [
+    4.9999999979288834e-05,
+    0.0
+  ],
+  "reported_gradient": [
+    3.0616169966040417e-21,
+    0.0
+  ],
+  "gradient_tolerances": [
+    1.004999999997929e-08,
+    1e-08
+  ],
+  "source_gradient_pass": false,
+  "runs": [
+    {
+      "settings": {
+        "eps": 1e-06,
+        "atol": 1e-05,
+        "rtol": 0.001,
+        "fast_mode": false,
+        "raise_exception": true
+      },
+      "gradcheck_pass": true,
+      "absolute_value_gaps": {
+        "center": 0.0,
+        "t-": 5.000000413701855e-11,
+        "t+": 5.000000413701855e-11,
+        "v-": 0.0,
+        "v+": 0.0
+      },
+      "center_and_neighbors_pass": true,
+      "combined_pass": true
+    },
+    {
+      "settings": {
+        "eps": 1e-05,
+        "atol": 1e-05,
+        "rtol": 0.001,
+        "fast_mode": false,
+        "raise_exception": true
+      },
+      "gradcheck_pass": true,
+      "absolute_value_gaps": {
+        "center": 0.0,
+        "t-": 4.999998748367318e-10,
+        "t+": 4.999998748367318e-10,
+        "v-": 0.0,
+        "v+": 0.0
+      },
+      "center_and_neighbors_pass": false,
+      "combined_pass": false
+    }
+  ]
+}

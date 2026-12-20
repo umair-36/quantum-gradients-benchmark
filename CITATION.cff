@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+title: "Quantum Gradients Benchmark"
+message: "If you use this benchmark, please cite it as follows."
+authors:
+  - family-names: "Ali"
+    given-names: "Muhammad Umair"
+  - family-names: "Qureshi"
+    given-names: "Aminuddin"
+repository-code: "https://github.com/umair-36/quantum-gradients-benchmark"
+url: "https://github.com/umair-36/quantum-gradients-benchmark"

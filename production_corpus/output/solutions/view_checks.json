@@ -1,0 +1,12 @@
+{
+  "canonical_pairs": 179,
+  "distinct_blind_cases": 166,
+  "tasks_per_blind_case": 4,
+  "canonical_pairs_sharing_a_visible_contract_beyond_first": 13,
+  "by_split": {
+    "development": 152,
+    "held_out": 14
+  },
+  "solution_rows_with_witness": 47,
+  "solution_rows_with_repair_annotations": 35
+}

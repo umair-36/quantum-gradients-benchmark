@@ -1,0 +1,38 @@
+{
+  "input": "Apply each task to each input record in cases.jsonl.",
+  "tasks": {
+    "preservation": {
+      "prompt": "Assess preservation of the expectation and its first derivative in the original trainable coordinates. State the scope of your conclusion. Give a counterexample or establish any claimed identity under explicit assumptions.",
+      "response": [
+        "conclusion",
+        "scope",
+        "justification"
+      ]
+    },
+    "counterexample": {
+      "prompt": "Propose an in-domain assignment witnessing a discrepancy. Prefer a point where the values agree and the gradients differ. Give parameters by name and the expected discrepancy type. You may return no proposal.",
+      "response": [
+        "assignment or null",
+        "discrepancy_type",
+        "reason"
+      ]
+    },
+    "localization": {
+      "prompt": "Identify a specific operation or differentiation step if you can establish a discrepancy. Explain its effect on the candidate value or derivative. Distinguish a localized execution path from an established internal cause.",
+      "response": [
+        "operation or null",
+        "effect",
+        "scope"
+      ]
+    },
+    "repair": {
+      "prompt": "If a discrepancy can be established, propose a minimal executable change. Retain the source contract, trainability and original coordinates. Indicate whether the coordinate map and intended transforms are retained, and identify checks that distinguish the correction.",
+      "response": [
+        "replacement or null",
+        "changed_operation",
+        "retained_behavior",
+        "checks"
+      ]
+    }
+  }
+}

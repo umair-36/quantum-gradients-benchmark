@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "blind_id": {
+      "type": "string",
+      "pattern": "^b-[a-f0-9]{24}$"
+    },
+    "pair_id": {
+      "type": "string"
+    },
+    "split": {
+      "type": "string"
+    },
+    "preservation": {
+      "type": "object"
+    },
+    "counterexample": {
+      "type": "object"
+    },
+    "localization": {
+      "type": "object"
+    },
+    "repair": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "blind_id",
+    "pair_id",
+    "split",
+    "preservation",
+    "counterexample",
+    "localization",
+    "repair"
+  ],
+  "additionalProperties": false
+}

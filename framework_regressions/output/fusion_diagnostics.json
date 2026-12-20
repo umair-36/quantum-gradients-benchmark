@@ -1,0 +1,170 @@
+{
+  "upstream": "https://github.com/PennyLaneAI/pennylane/issues/10172",
+  "package": "0.45.1",
+  "published_circuit": {
+    "operations_after": [
+      "Hadamard",
+      "Hadamard",
+      "GlobalPhase"
+    ],
+    "max_abs_fused_plus_source": 6.123233995736765e-17,
+    "untouched": 0.49999999999999983,
+    "after_fusion": -0.49999999999999983
+  },
+  "reduced_operations": [
+    "Hadamard",
+    "GlobalPhase"
+  ],
+  "reduced_points": [
+    {
+      "t": 0.0,
+      "reported": {
+        "expected_value": 0.0,
+        "expected_gradient": 0.7071067811865475,
+        "matrix_value": 0.0,
+        "matrix_gradient": 0.7071067811865476,
+        "observed_value": 0.0,
+        "observed_gradient": 4.329780281177465e-17,
+        "label": "silent_gradient_mismatch",
+        "forward_status": "agree",
+        "derivative_status": "disagree"
+      },
+      "control": {
+        "expected_value": 0.0,
+        "expected_gradient": 0.7071067811865475,
+        "matrix_value": 0.0,
+        "matrix_gradient": 0.7071067811865476,
+        "observed_value": 0.0,
+        "observed_gradient": 0.7071067811865474,
+        "label": "preserved",
+        "forward_status": "agree",
+        "derivative_status": "agree"
+      }
+    },
+    {
+      "t": -1e-06,
+      "reported": {
+        "expected_value": -7.071067811864296e-07,
+        "expected_gradient": 0.7071067811861939,
+        "matrix_value": -7.071067811864296e-07,
+        "matrix_gradient": 0.707106781186194,
+        "observed_value": 0.0,
+        "observed_gradient": 4.329780281176383e-17,
+        "label": "forward_mismatch",
+        "forward_status": "disagree",
+        "derivative_status": "disagree"
+      },
+      "control": {
+        "expected_value": -7.071067811864296e-07,
+        "expected_gradient": 0.7071067811861939,
+        "matrix_value": -7.071067811864296e-07,
+        "matrix_gradient": 0.707106781186194,
+        "observed_value": -7.071067812947085e-07,
+        "observed_gradient": 0.7071067811861939,
+        "label": "preserved",
+        "forward_status": "agree",
+        "derivative_status": "agree"
+      }
+    },
+    {
+      "t": 1e-06,
+      "reported": {
+        "expected_value": 7.071067811864296e-07,
+        "expected_gradient": 0.7071067811861939,
+        "matrix_value": 7.071067811864296e-07,
+        "matrix_gradient": 0.707106781186194,
+        "observed_value": 0.0,
+        "observed_gradient": 4.329780281176383e-17,
+        "label": "forward_mismatch",
+        "forward_status": "disagree",
+        "derivative_status": "disagree"
+      },
+      "control": {
+        "expected_value": 7.071067811864296e-07,
+        "expected_gradient": 0.7071067811861939,
+        "matrix_value": 7.071067811864296e-07,
+        "matrix_gradient": 0.707106781186194,
+        "observed_value": 7.071067812947085e-07,
+        "observed_gradient": 0.7071067811861939,
+        "label": "preserved",
+        "forward_status": "agree",
+        "derivative_status": "agree"
+      }
+    },
+    {
+      "t": 0.1,
+      "reported": {
+        "expected_value": 0.07059288589999414,
+        "expected_gradient": 0.7035741925769523,
+        "matrix_value": 0.07059288589999414,
+        "matrix_gradient": 0.7035741925769523,
+        "observed_value": 0.0,
+        "observed_gradient": 4.318964847843852e-17,
+        "label": "forward_mismatch",
+        "forward_status": "disagree",
+        "derivative_status": "disagree"
+      },
+      "control": {
+        "expected_value": 0.07059288589999414,
+        "expected_gradient": 0.7035741925769523,
+        "matrix_value": 0.07059288589999414,
+        "matrix_gradient": 0.7035741925769523,
+        "observed_value": 0.07059288589999418,
+        "observed_gradient": 0.7035741925769522,
+        "label": "preserved",
+        "forward_status": "agree",
+        "derivative_status": "agree"
+      }
+    },
+    {
+      "t": 1.5707963267948966,
+      "reported": {
+        "expected_value": 0.7071067811865475,
+        "expected_gradient": 4.3297802811774664e-17,
+        "matrix_value": 0.7071067811865476,
+        "matrix_gradient": 4.3297802811774664e-17,
+        "observed_value": 0.0,
+        "observed_gradient": 2.164890140588733e-17,
+        "label": "forward_mismatch",
+        "forward_status": "disagree",
+        "derivative_status": "agree"
+      },
+      "control": {
+        "expected_value": 0.7071067811865475,
+        "expected_gradient": 4.3297802811774664e-17,
+        "matrix_value": 0.7071067811865476,
+        "matrix_gradient": 4.3297802811774664e-17,
+        "observed_value": 0.7071067811865475,
+        "observed_gradient": 0.0,
+        "label": "preserved",
+        "forward_status": "agree",
+        "derivative_status": "agree"
+      }
+    },
+    {
+      "t": 3.141592653589793,
+      "reported": {
+        "expected_value": 8.659560562354933e-17,
+        "expected_gradient": -0.7071067811865475,
+        "matrix_value": 8.659560562354933e-17,
+        "matrix_gradient": -0.7071067811865476,
+        "observed_value": 0.0,
+        "observed_gradient": -4.329780281177466e-17,
+        "label": "silent_gradient_mismatch",
+        "forward_status": "agree",
+        "derivative_status": "disagree"
+      },
+      "control": {
+        "expected_value": 8.659560562354933e-17,
+        "expected_gradient": -0.7071067811865475,
+        "matrix_value": 8.659560562354933e-17,
+        "matrix_gradient": -0.7071067811865476,
+        "observed_value": 1.1102230246251565e-16,
+        "observed_gradient": -0.7071067811865472,
+        "label": "preserved",
+        "forward_status": "agree",
+        "derivative_status": "agree"
+      }
+    }
+  ]
+}

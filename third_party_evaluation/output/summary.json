@@ -1,0 +1,1811 @@
+{
+  "agreement_flags_with_confirmed_release_discrepancy": [],
+  "agreement_flags_without_release_discrepancy_at_first_flag": [],
+  "blind_predictions_sha256": "9dd004dbd33a4a80ee9ee2f61de64f4264ed2067b2265c69cbc76cc1f8315a16",
+  "by_mechanism_linked_configurations": {
+    "angle_interning": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 2,
+        "total": 2
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "axis_fusion": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 1,
+        "total": 1
+      }
+    },
+    "basis_control": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 3,
+        "total": 3
+      },
+      "verified_mismatch": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      }
+    },
+    "bilinear_state": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "clipped_shift": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "constant_synthesis": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 2,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 2
+      }
+    },
+    "detach_repeated_angle": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 2,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 2
+      }
+    },
+    "mapped_order": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "mapped_scale": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 9,
+        "total": 9
+      },
+      "verified_mismatch": {
+        "flags": 17,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 17
+      }
+    },
+    "mapped_sign": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "occurrence_cache": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "pennylane#10172": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 1,
+        "total": 1
+      }
+    },
+    "pennylane#10533": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 9,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 9
+      }
+    },
+    "pennylane#10535": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "shared_shift": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 1,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 1
+      }
+    },
+    "snap_zero_rx": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 2,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 2
+      }
+    },
+    "target_phase_motion": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 0
+      },
+      "verified_mismatch": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 1,
+        "total": 1
+      }
+    },
+    "two_stage_cotangent_order": {
+      "agreement_at_tested_points": {
+        "flags": 0,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 5,
+        "total": 5
+      },
+      "verified_mismatch": {
+        "flags": 4,
+        "incomplete_or_unsupported": 0,
+        "no_flags": 0,
+        "total": 4
+      }
+    }
+  },
+  "dispositions": {
+    "interpreted_inputs": {
+      "error": 0,
+      "flag": 640,
+      "outside_stencil": 342,
+      "pass": 2338
+    },
+    "native_invocations": {
+      "error": 0,
+      "flag": 640,
+      "outside_stencil": 368,
+      "pass": 2572
+    },
+    "unique_native_inputs": {
+      "error": 0,
+      "flag": 640,
+      "outside_stencil": 342,
+      "pass": 2338
+    }
+  },
+  "eligible_probe_count_histogram": {
+    "14": 1,
+    "15": 1,
+    "17": 3,
+    "18": 161
+  },
+  "first_flag_original_backend_confirmation": {
+    "silent_gradient_mismatch": 44
+  },
+  "flags_on_agreement_cases": [],
+  "fresh_production_blind": {
+    "agreement_at_tested_points": {
+      "flags": 0,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 34,
+      "total": 34
+    },
+    "verified_mismatch": {
+      "flags": 19,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 0,
+      "total": 19
+    }
+  },
+  "incomplete_or_unsupported_cases": [],
+  "interpreted_unique": {
+    "agreement_at_tested_points": {
+      "flags": 0,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 119,
+      "total": 119
+    },
+    "verified_mismatch": {
+      "flags": 44,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 3,
+      "total": 47
+    }
+  },
+  "linked_release_configurations": {
+    "agreement_at_tested_points": {
+      "flags": 0,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 132,
+      "total": 132
+    },
+    "verified_mismatch": {
+      "flags": 44,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 3,
+      "total": 47
+    }
+  },
+  "missed_cases_with_prior_forward_mismatch_and_consistent_self_gradient": [
+    {
+      "family": "controlled-hadamard-fusion",
+      "id": "b-4457725e84424a053b99a55a",
+      "mechanism": "pennylane#10172",
+      "pair_id": "p-14567983a7c9c9c8cfffc595",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    },
+    {
+      "family": "mqt-qpeexact",
+      "id": "b-767741351be5763dcc4e3820",
+      "mechanism": "axis_fusion",
+      "pair_id": "p-5864becd133143c3a728823d",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    },
+    {
+      "family": "mqt-bmw-quark-cardinality",
+      "id": "b-ad2291964fbfcaba01f5cb13",
+      "mechanism": "target_phase_motion",
+      "pair_id": "p-58ae88ba78f4f34ea29dbed2",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    }
+  ],
+  "missed_witnessed_cases": [
+    {
+      "family": "controlled-hadamard-fusion",
+      "id": "b-4457725e84424a053b99a55a",
+      "mechanism": "pennylane#10172",
+      "pair_id": "p-14567983a7c9c9c8cfffc595",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    },
+    {
+      "family": "mqt-qpeexact",
+      "id": "b-767741351be5763dcc4e3820",
+      "mechanism": "axis_fusion",
+      "pair_id": "p-5864becd133143c3a728823d",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    },
+    {
+      "family": "mqt-bmw-quark-cardinality",
+      "id": "b-ad2291964fbfcaba01f5cb13",
+      "mechanism": "target_phase_motion",
+      "pair_id": "p-58ae88ba78f4f34ea29dbed2",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    }
+  ],
+  "native_interpreted_case_disagreements": [],
+  "native_interpreted_slot_disagreements": [],
+  "pair_level_disagreements_with_prior_self_gradient_on_tool_checked_probes": [],
+  "pair_level_disagreements_with_prior_source_on_tool_checked_probes": [
+    {
+      "family": "controlled-hadamard-fusion",
+      "id": "b-4457725e84424a053b99a55a",
+      "mechanism": "pennylane#10172",
+      "pair_id": "p-14567983a7c9c9c8cfffc595",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    },
+    {
+      "family": "mqt-qpeexact",
+      "id": "b-767741351be5763dcc4e3820",
+      "mechanism": "axis_fusion",
+      "pair_id": "p-5864becd133143c3a728823d",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    },
+    {
+      "family": "mqt-bmw-quark-cardinality",
+      "id": "b-ad2291964fbfcaba01f5cb13",
+      "mechanism": "target_phase_motion",
+      "pair_id": "p-58ae88ba78f4f34ea29dbed2",
+      "split": "development",
+      "tool_decision": "no_flag",
+      "verdict": "verified_mismatch"
+    }
+  ],
+  "paired_prior_self_gradient_on_tool_checked_probes": {
+    "agreement_flag": 0,
+    "witnessed_flag": 44
+  },
+  "paired_prior_source_contract_on_tool_checked_probes": {
+    "agreement_flag": 0,
+    "witnessed_flag": 47
+  },
+  "paired_probe_comparison_with_prior_self_gradient": {
+    "both_flag": 640,
+    "both_pass": 2338,
+    "prior_self_only": 0,
+    "tool_only": 0
+  },
+  "predictions_sha256": "50b981aee3a09780948cef0393a47a2e48fa5932cea750117fbbbbe07820825d",
+  "prior_predictions_sha256": "1233cf3d41a9acaf1ba4bbc06d3a9f4ede1780b8af9e7d6de774269b3c963c89",
+  "prospective_holdout_blind": {
+    "agreement_at_tested_points": {
+      "flags": 0,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 10,
+      "total": 10
+    },
+    "verified_mismatch": {
+      "flags": 4,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 0,
+      "total": 4
+    }
+  },
+  "retrospective_hybrid_tool_or_prior_source_forward_on_same_checked_probes": {
+    "agreement_flag": 0,
+    "scope": "Post-hoc union with the earlier independent source-versus-candidate forward-value check; requires the corpus source contract.",
+    "witnessed_flag": 47
+  },
+  "skipped_probe_detail": [
+    {
+      "error_slots": [],
+      "id": "b-00780e71063604dfa2126c9a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-01dfa5d7cbfd08d076bc1521",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-06b8053feee72939611d1f86",
+      "outside_domain_slots": [
+        4,
+        6,
+        7,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-08f2a6792d9296c30cb1c739",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-090fc57778cfe915470c0471",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-09c181b4f08a1ecbf74395a3",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-09f659f7dfa5621ee8c7ada4",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-0e8f65503bbc85722b8bb9cc",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-0f21b43bd94cd6bdd5592155",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-133a27e672a7f1bbd0f4e591",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-13b6dc82ba5b150f227f5875",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-13c964c81c9b34089535899c",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-1521253205e942b14b2b475c",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-162df8dc9741ef91d0ec2df2",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-180df24a341845935e38763b",
+      "outside_domain_slots": [
+        14,
+        15
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-181f5bed50e66efcf78b6322",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-183cc0e64e6a496fc08f5963",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-1885192ffa3ad0cf357cfa49",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-1a6da9a01c8e0b050395676e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-1adedd49409193b2e0484c2a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-1b54bef82e0c970664dd7f80",
+      "outside_domain_slots": [
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-209c80787fc4d1ea23f3d9f0",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-21df454dd176b15cbf364f12",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-221e31ef47ab9e93f237fd75",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-29940bb27cf03eeedfd47b92",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-2f7a84a5b2409023c423e024",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-2f9f6a7c18543746bbaeb989",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-325380ee14efe045514325c0",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-334352c454551ffb49d5da4a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-33f8ae7e135c878ded6fb75f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-3447a45626d87acafb4285b9",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-36853284ef89204a47b75ae9",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-368b5040f3b34f711eb59382",
+      "outside_domain_slots": [
+        6,
+        7
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-36c9f3d7253b7a46813df370",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-36d218664eddae5bada47599",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-36dbd8393825df4c579b2068",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-37669d6e2f25f1057648c70a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-3b3a39c89abfa4b9dcf28c93",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-3dc79273ba8bb82e87870e55",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-3e28404a5c3c14ec42d0408e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4132816203183a9ad0b87fe3",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-431eada4562caf67a6c45439",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-43351dbe35aa3bff83f34c3b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4457725e84424a053b99a55a",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4a9fdffe97610f55f83732da",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4b30cf134055e46abe62f941",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4bbc84f67482fda859a28a4f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4d5dcb711a9b8d866f8cd71d",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-4dd4959f20199c199b37a3af",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-518b20953caae41c5456e1b6",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-55d1b0de6ea9fa352c8988a3",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-573cf02ba1fa126b72ba95bd",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-5a58f294416dccd9a994f642",
+      "outside_domain_slots": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-5f47c9738f35ee725746fd79",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-5f70cf302974ef98e0791aee",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-5f71c4075390affb9dd5cd58",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-628da5119b1175dd12d5189b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-670d63907e391bbecc2e9403",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-67bb7e5cb705bd2c76398f5a",
+      "outside_domain_slots": [
+        14,
+        15
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-681a962c057c22c537b3c2d8",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-6dd437573b81254c15b03539",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-6e5819e2a4ed51167e348eb5",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-725a759096f3d8c9b6264058",
+      "outside_domain_slots": [
+        2,
+        4
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-726f2ed8446d6d2e5a848ab0",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-7283b36405e53af29c8772b5",
+      "outside_domain_slots": [
+        6,
+        10,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-7416ce479c72fa554d075d3e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-74d7c0735d23e9ca59278287",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-767741351be5763dcc4e3820",
+      "outside_domain_slots": [
+        6,
+        7
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-768d118c3e0711cba1c3a90a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-768e41acd3ea9340bcfc9038",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-770c1d09256b0e5db51b04b1",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-772ba278968c5a8d4cf01a85",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-77bb7609852afea6388beea9",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-7a82fb4a10555d1f734f70af",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-7e667692efd22ef53101af27",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-7f5eb402c25622f666932103",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-7fb837608d61d0254de0c9cb",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-80a24deb201103b0f5e054a8",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-82c433823dae9d7fbe0e89d4",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-840528f7fffead97590c0742",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-85c4b7bdf56bcf1f5b66270b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-8931d82a8cbfe6f3eb517130",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-8ab5e60b7cadcc8fc99d5f39",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-8c9789f0a79479b13cfe3753",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-90c25494a91aae59e1a62f93",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-9110a6456993844eac17a7d4",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-921365bb916b99f896a33977",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-965f8fe9163996985dce4fc2",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-96a48cd8c569ff9e50a83ca5",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-96ce0c13230883917f768237",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-97f05544b065b0072b17abd3",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a0b0352f5d80977d7ca532f4",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a0e6210f212b8995c857aa7b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a1fa68418b34d15f3e322d39",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a4c054cde4a3d51fa0e3b095",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a5b85cbcea9f3ddea051d7a2",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a5e540fc5f87f7f21653eef9",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a6057ebf6d8467ac0797b09b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a82d203a3e0856b1342176c6",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-a8980f84acb26990daffa8f1",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-aa7c02cc17a2b0b148d5e8ad",
+      "outside_domain_slots": [
+        5,
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-aabfedba176aae42924edc94",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ab7986c3b7bc9b35b2359e73",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ab7c60c0d8a90978d2a64d99",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ac1c46b64fa2c87fcb26e954",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ad2291964fbfcaba01f5cb13",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ad30f5f854f1f16e11644fc9",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ae015f3d19e8a55a1ccef03d",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-af70d1a8526c6b3713143c7b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b0b87aed8f79ebd057f09ec3",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b11aff15dcf727b49f7bff8a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b27dc8dfffbfed8f22af1709",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b3912e7ed9fead76c0f4594e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b41350e95492e7416a6c810f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b6c6bb5b1abf6bd974b22352",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b731360047a5277f9a8b0350",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b88409c538681cb3e9634a19",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-b9139d3ba8207b56bc1df2e4",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-bb9d5864d1caa48309822a8a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-bd877ac851e3c65a49e3a909",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-bdcfb431e0d86e89d5a19407",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-bf6e68f5fae7c90797fe1044",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-bf77b9aceaf4ebb573ae25dd",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c001f8e2c667bbaa43d5cac6",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c0a63478edc4007c7ce75906",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c1d73039217744d059e0cd5e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c22dce98231c1c9924babfeb",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c2c99c229de9b57a4a0f5b58",
+      "outside_domain_slots": [
+        5,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c3fe51ed57de339d8da07b8e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c4cc613b75301a0e38536232",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c6b196428c2e2eac40da6b85",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c744eb59e0b3613364d12c87",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-c78e632aebcbb7e7272b952e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ca0915e5f7c8a29d7a6bdc14",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-cb4c8138ce880a091713f984",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-cb857e316e63e9601a20d46e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-cba6c23c5f0cd5e375896549",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ce969551a4a47f13b83d5b41",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-cfb13de3018ba7518bdc05f7",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-d574ce23a29861b089d82a58",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-d6ff82893e6ea3963110e555",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-da2ae57fe318a6efeb46ac2a",
+      "outside_domain_slots": [
+        4,
+        5
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-dac6a43a6d9a5c8947194338",
+      "outside_domain_slots": [
+        5,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-dba646301704ff4efe89e980",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-dc3541467d6c7c074e5bbb59",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e0196119afdfc287a79b9029",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e1f5a578af25ed714b430914",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e28246a59db8fd5ab3d065a1",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e32443a7e1c878aff514b72b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e57242c2a3f76607013a74a4",
+      "outside_domain_slots": [
+        2,
+        4
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e5e303a31c16ca442730d932",
+      "outside_domain_slots": [
+        7,
+        8
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-e7ba0502461be2f813e92a8f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-eaa2d51dc48912581dfc310e",
+      "outside_domain_slots": [
+        2,
+        4
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-eaf69a4a4f7f285ae589bc8f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-eb822cbb6739bc28bace2e1f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ec351bdb83a7be863d16275e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ec94f496195fe59c25a1aaf1",
+      "outside_domain_slots": [
+        14,
+        15
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ed132b4c262cabbbf9d7cb4b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-ee9488a5462602518be9b37b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-f6a944414666658168bf7b96",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-f702b6b85985218f99f59a7e",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-f787a5616857569db50b4778",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-f7e8d13596f7cdc906998c3f",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-fc3d4ac287cb83ac75cf20a9",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-fcbfff3ff0fab5d4ba2cfb5a",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    },
+    {
+      "error_slots": [],
+      "id": "b-fe891320871b3f91d240622b",
+      "outside_domain_slots": [
+        8,
+        9
+      ]
+    }
+  ],
+  "unique_blind_inputs": {
+    "agreement_at_tested_points": {
+      "flags": 0,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 119,
+      "total": 119
+    },
+    "verified_mismatch": {
+      "flags": 44,
+      "incomplete_or_unsupported": 0,
+      "no_flags": 3,
+      "total": 47
+    }
+  }
+}

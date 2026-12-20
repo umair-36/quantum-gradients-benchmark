@@ -1,0 +1,1963 @@
+{
+  "scope": "Unpaid constructor import checks, independent of candidate outcomes",
+  "n_family_constructors": 6,
+  "checks": [
+    {
+      "family": "qml-separable-kernel",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "Z",
+        "structure": "one-layer",
+        "mode": "native"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 4.569812695130762e-18,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 3.3306690738754696e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "f43b0f72ecd158de1e2ca22bbf98e7b2db5f6122ad00280ed249b999dd35a0de",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "separable.py",
+      "upstream_file_sha256": "d69c31634648763b2b674cc3663ba43c9a1f1cdca39b9d04536da07998812c08"
+    },
+    {
+      "family": "qml-separable-kernel",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "Z",
+        "structure": "two-layers",
+        "mode": "native"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 4.440892098500626e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 2.220446049250313e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "5e6e322a6e1a38d60ab7a43cdb0c4f0e79aa4d8c3fa3ee914f1f090066d4cb3f",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "separable.py",
+      "upstream_file_sha256": "d69c31634648763b2b674cc3663ba43c9a1f1cdca39b9d04536da07998812c08"
+    },
+    {
+      "family": "qml-dressed-classifier",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "ZI",
+        "structure": "ring",
+        "mode": "native"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 5.551115123125783e-17
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 2.220446049250313e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 2.7755575615628914e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 1.1102230246251565e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "40946d7e16289f4997407e11492e387dddeb6b7ae1541c4f5ecd6d4341f67d42",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "dressed_quantum_circuit.py",
+      "upstream_file_sha256": "5e84eeffcd397ab66a153c7e55bda099e5ef0113dced7da16779deb4dbaa6dbb"
+    },
+    {
+      "family": "qml-dressed-classifier",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "IZ",
+        "structure": "ring",
+        "mode": "native"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 2.220446049250313e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 3.885780586188048e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "40946d7e16289f4997407e11492e387dddeb6b7ae1541c4f5ecd6d4341f67d42",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "dressed_quantum_circuit.py",
+      "upstream_file_sha256": "5e84eeffcd397ab66a153c7e55bda099e5ef0113dced7da16779deb4dbaa6dbb"
+    },
+    {
+      "family": "qml-dressed-classifier",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "ZI",
+        "structure": "product",
+        "mode": "native"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 5.551115123125783e-17
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 2.220446049250313e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 2.7755575615628914e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 1.1102230246251565e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "52dbeae31d9d647ca59101c2cd7f2514f49aaf5d8f290f21cc2956597e0ef6c9",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "dressed_quantum_circuit.py",
+      "upstream_file_sha256": "5e84eeffcd397ab66a153c7e55bda099e5ef0113dced7da16779deb4dbaa6dbb"
+    },
+    {
+      "family": "qml-dressed-classifier",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "IZ",
+        "structure": "product",
+        "mode": "native"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 2.220446049250313e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 6.661338147750939e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 5.551115123125783e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "52dbeae31d9d647ca59101c2cd7f2514f49aaf5d8f290f21cc2956597e0ef6c9",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "dressed_quantum_circuit.py",
+      "upstream_file_sha256": "5e84eeffcd397ab66a153c7e55bda099e5ef0113dced7da16779deb4dbaa6dbb"
+    },
+    {
+      "family": "qml-circuit-centric",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "Z",
+        "structure": "one-copy",
+        "mode": "native"
+      },
+      "source_origin": "external_native",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": null,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 2.465190328815662e-32,
+            "maximum_matrix_error": null,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": null,
+            "observable_error": 5.551115123125783e-17
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.5700924586837752e-16,
+            "maximum_matrix_error": null,
+            "observable_error": 8.326672684688674e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1748ad436b63896436d096864ee24197b368923a51a9868c06a28d34e5b65b60",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "circuit_centric.py",
+      "upstream_file_sha256": "5288c3986f63c3ef5ebd2d2792f62ae209d90992e8d30222501361807b423875"
+    },
+    {
+      "family": "qml-circuit-centric",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w",
+          "x",
+          "y"
+        ],
+        "observable": "ZI",
+        "structure": "two-copies",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": null,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 4.930380657631324e-32,
+            "maximum_matrix_error": null,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": null,
+            "observable_error": 1.1102230246251565e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": null,
+            "observable_error": 1.1102230246251565e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "667fdef20350eae116466031d390c112e89fb47893e1aa04e530e08642c88a7f",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "circuit_centric.py",
+      "upstream_file_sha256": "5288c3986f63c3ef5ebd2d2792f62ae209d90992e8d30222501361807b423875"
+    },
+    {
+      "family": "qml-projected-heisenberg",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "XI",
+        "structure": "one-step",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 3.25176795283269e-17,
+            "maximum_matrix_error": 3.25176795283269e-17,
+            "observable_error": 6.50353590566538e-17
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 4.406877377903816e-17,
+            "maximum_matrix_error": 2.220446049250313e-16,
+            "observable_error": 4.930380657631324e-32
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 2.2887833992611187e-16,
+            "observable_error": 2.220446049250313e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.1661182823518316e-16,
+            "maximum_matrix_error": 1.3472894910096233e-16,
+            "observable_error": 1.1102230246251565e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "ef3ebeed3bfbe6ca5b58a52b3dad61a64bbf33752040af8d649bc0cd3a173319",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "projected_quantum_kernel.py",
+      "upstream_file_sha256": "a7867610f803f53a9fcb1c83e8175f11575cfef530f7ffedc939e0761fc33e1c"
+    },
+    {
+      "family": "qml-projected-heisenberg",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "IX",
+        "structure": "one-step",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 3.25176795283269e-17,
+            "maximum_matrix_error": 3.25176795283269e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 4.406877377903816e-17,
+            "maximum_matrix_error": 2.220446049250313e-16,
+            "observable_error": 1.110223024625156e-16
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 2.2887833992611187e-16,
+            "observable_error": 2.7755575615628914e-17
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.1661182823518316e-16,
+            "maximum_matrix_error": 1.3472894910096233e-16,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "ef3ebeed3bfbe6ca5b58a52b3dad61a64bbf33752040af8d649bc0cd3a173319",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "projected_quantum_kernel.py",
+      "upstream_file_sha256": "a7867610f803f53a9fcb1c83e8175f11575cfef530f7ffedc939e0761fc33e1c"
+    },
+    {
+      "family": "qml-projected-heisenberg",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "YI",
+        "structure": "one-step",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 3.25176795283269e-17,
+            "maximum_matrix_error": 3.25176795283269e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 4.406877377903816e-17,
+            "maximum_matrix_error": 2.220446049250313e-16,
+            "observable_error": 8.157786440681344e-32
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 2.2887833992611187e-16,
+            "observable_error": 1.3877787807814457e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.1661182823518316e-16,
+            "maximum_matrix_error": 1.3472894910096233e-16,
+            "observable_error": 3.8163916471489756e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "ef3ebeed3bfbe6ca5b58a52b3dad61a64bbf33752040af8d649bc0cd3a173319",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "projected_quantum_kernel.py",
+      "upstream_file_sha256": "a7867610f803f53a9fcb1c83e8175f11575cfef530f7ffedc939e0761fc33e1c"
+    },
+    {
+      "family": "qml-projected-heisenberg",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "IY",
+        "structure": "one-step",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 3.25176795283269e-17,
+            "maximum_matrix_error": 3.25176795283269e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 4.406877377903816e-17,
+            "maximum_matrix_error": 2.220446049250313e-16,
+            "observable_error": 5.438524293787564e-32
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 2.2887833992611187e-16,
+            "observable_error": 8.326672684688674e-17
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.1661182823518316e-16,
+            "maximum_matrix_error": 1.3472894910096233e-16,
+            "observable_error": 1.700029006457271e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "ef3ebeed3bfbe6ca5b58a52b3dad61a64bbf33752040af8d649bc0cd3a173319",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "projected_quantum_kernel.py",
+      "upstream_file_sha256": "a7867610f803f53a9fcb1c83e8175f11575cfef530f7ffedc939e0761fc33e1c"
+    },
+    {
+      "family": "qml-projected-heisenberg",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "ZI",
+        "structure": "one-step",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 3.25176795283269e-17,
+            "maximum_matrix_error": 3.25176795283269e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 4.406877377903816e-17,
+            "maximum_matrix_error": 2.220446049250313e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 2.2887833992611187e-16,
+            "observable_error": 1.1102230246251565e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.1661182823518316e-16,
+            "maximum_matrix_error": 1.3472894910096233e-16,
+            "observable_error": 2.220446049250313e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "ef3ebeed3bfbe6ca5b58a52b3dad61a64bbf33752040af8d649bc0cd3a173319",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "projected_quantum_kernel.py",
+      "upstream_file_sha256": "a7867610f803f53a9fcb1c83e8175f11575cfef530f7ffedc939e0761fc33e1c"
+    },
+    {
+      "family": "qml-projected-heisenberg",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z"
+        ],
+        "observable": "IZ",
+        "structure": "one-step",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            },
+            "maximum_state_error": 3.25176795283269e-17,
+            "maximum_matrix_error": 3.25176795283269e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586
+            },
+            "maximum_state_error": 4.406877377903816e-17,
+            "maximum_matrix_error": 2.220446049250313e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999
+            },
+            "maximum_state_error": 1.2412670766236366e-16,
+            "maximum_matrix_error": 2.2887833992611187e-16,
+            "observable_error": 2.220446049250313e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027
+            },
+            "maximum_state_error": 1.1661182823518316e-16,
+            "maximum_matrix_error": 1.3472894910096233e-16,
+            "observable_error": 2.220446049250313e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "ef3ebeed3bfbe6ca5b58a52b3dad61a64bbf33752040af8d649bc0cd3a173319",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "projected_quantum_kernel.py",
+      "upstream_file_sha256": "a7867610f803f53a9fcb1c83e8175f11575cfef530f7ffedc939e0761fc33e1c"
+    },
+    {
+      "family": "mqt-efficient-su2",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "ZI",
+        "structure": "reps-0",
+        "mode": "native"
+      },
+      "source_origin": "external_native",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 5.551115123125783e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "4dca0addd97f92b7e33e3f9cd6e95b4f96c54564e93e9d4c516be5eb728e1cab",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "vqe_su2.py",
+      "upstream_file_sha256": "5b8af05799346beb05827fc603900fd7416752ae9896fcf5152d982fec328a7e"
+    },
+    {
+      "family": "mqt-efficient-su2",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "IZ",
+        "structure": "reps-0",
+        "mode": "native"
+      },
+      "source_origin": "external_native",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 1.1102230246251565e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "4dca0addd97f92b7e33e3f9cd6e95b4f96c54564e93e9d4c516be5eb728e1cab",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "vqe_su2.py",
+      "upstream_file_sha256": "5b8af05799346beb05827fc603900fd7416752ae9896fcf5152d982fec328a7e"
+    },
+    {
+      "family": "mqt-efficient-su2",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "ZZ",
+        "structure": "reps-0",
+        "mode": "native"
+      },
+      "source_origin": "external_native",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 5.551115123125783e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "4dca0addd97f92b7e33e3f9cd6e95b4f96c54564e93e9d4c516be5eb728e1cab",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "vqe_su2.py",
+      "upstream_file_sha256": "5b8af05799346beb05827fc603900fd7416752ae9896fcf5152d982fec328a7e"
+    },
+    {
+      "family": "mqt-efficient-su2",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w",
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "ZI",
+        "structure": "reps-1",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 5.473822126268817e-48,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 1.5700924586837752e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 1.1443916996305594e-16,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "7dad84288de330c956386bc2b29f2173b6be42e9af9ea76b0992943b7380f0c8",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "vqe_su2.py",
+      "upstream_file_sha256": "5b8af05799346beb05827fc603900fd7416752ae9896fcf5152d982fec328a7e"
+    },
+    {
+      "family": "mqt-efficient-su2",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w",
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "IZ",
+        "structure": "reps-1",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 5.473822126268817e-48,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 1.5700924586837752e-16,
+            "observable_error": 1.1102230246251565e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 1.1443916996305594e-16,
+            "observable_error": 5.551115123125783e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "7dad84288de330c956386bc2b29f2173b6be42e9af9ea76b0992943b7380f0c8",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "vqe_su2.py",
+      "upstream_file_sha256": "5b8af05799346beb05827fc603900fd7416752ae9896fcf5152d982fec328a7e"
+    },
+    {
+      "family": "mqt-efficient-su2",
+      "program": {
+        "binding": [
+          "x",
+          "y",
+          "z",
+          "w",
+          "x",
+          "y",
+          "z",
+          "w"
+        ],
+        "observable": "ZZ",
+        "structure": "reps-1",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0,
+              "w": 0.0
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 0.0,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586,
+              "z": -6.283185307179586,
+              "w": 6.283185307179586
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 5.473822126268817e-48,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998,
+              "z": -0.6299999999999999,
+              "w": -1.0999999999999999
+            },
+            "maximum_state_error": 0.0,
+            "maximum_matrix_error": 1.5700924586837752e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58,
+              "z": -0.030000000000000027,
+              "w": -0.6400000000000001
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 1.1443916996305594e-16,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "7dad84288de330c956386bc2b29f2173b6be42e9af9ea76b0992943b7380f0c8",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "vqe_su2.py",
+      "upstream_file_sha256": "5b8af05799346beb05827fc603900fd7416752ae9896fcf5152d982fec328a7e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "ZIII",
+        "structure": "secret-01",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 3.1116426608676864e-19,
+            "maximum_matrix_error": 3.1116426608676864e-19,
+            "observable_error": 5.546678239835239e-32
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 6.933347799794049e-32
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 3.039211711826955e-17
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 1.5615216500957571e-18
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1c132b3f4a9c45b8e7e70d11a35f72cedb7f262a202ef2e7681a3fd21a763377",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "IZII",
+        "structure": "secret-01",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 3.1116426608676864e-19,
+            "maximum_matrix_error": 3.1116426608676864e-19,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 1.1102230246251565e-16
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 3.3306690738754696e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 4.440892098500626e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1c132b3f4a9c45b8e7e70d11a35f72cedb7f262a202ef2e7681a3fd21a763377",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "ZZII",
+        "structure": "secret-01",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 3.1116426608676864e-19,
+            "maximum_matrix_error": 3.1116426608676864e-19,
+            "observable_error": 5.546678239835239e-32
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 8.474091755303838e-32
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 1.9529011894744578e-17
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 2.994578061358837e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1c132b3f4a9c45b8e7e70d11a35f72cedb7f262a202ef2e7681a3fd21a763377",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "ZIII",
+        "structure": "secret-10",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 1.6258839764163445e-17,
+            "maximum_matrix_error": 1.6258839764163445e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 1.6258839764163442e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 1.1102230246251565e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 5.551115123125783e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1c132b3f4a9c45b8e7e70d11a35f72cedb7f262a202ef2e7681a3fd21a763377",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "IZII",
+        "structure": "secret-10",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 1.6258839764163445e-17,
+            "maximum_matrix_error": 1.6258839764163445e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 1.6258839764163442e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1c132b3f4a9c45b8e7e70d11a35f72cedb7f262a202ef2e7681a3fd21a763377",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "ZZII",
+        "structure": "secret-10",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 1.6258839764163445e-17,
+            "maximum_matrix_error": 1.6258839764163445e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 1.6258839764163442e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 5.551115123125783e-17,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "1c132b3f4a9c45b8e7e70d11a35f72cedb7f262a202ef2e7681a3fd21a763377",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "ZIII",
+        "structure": "secret-11",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 3.1116426608676864e-19,
+            "maximum_matrix_error": 3.1116426608676864e-19,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 4.450939646611226e-18,
+            "maximum_matrix_error": 1.1185571585378691e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 8.326672684688674e-17,
+            "observable_error": 0.0
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "99e7c62f27a98e4d678f2613d68d79eb1d2b94aa4b55a84634779f2c3cecacb8",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "IZII",
+        "structure": "secret-11",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 3.1116426608676864e-19,
+            "maximum_matrix_error": 3.1116426608676864e-19,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 4.450939646611226e-18,
+            "maximum_matrix_error": 1.1185571585378691e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 8.326672684688674e-17,
+            "observable_error": 1.3877787807814457e-17
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "99e7c62f27a98e4d678f2613d68d79eb1d2b94aa4b55a84634779f2c3cecacb8",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    },
+    {
+      "family": "mqt-simon",
+      "program": {
+        "binding": [
+          "x",
+          "y"
+        ],
+        "observable": "ZZII",
+        "structure": "secret-11",
+        "mode": "affine_slice"
+      },
+      "source_origin": "external_adapted",
+      "source_fidelity": {
+        "method": "upstream state and observable at source-only assignments; full unitary when available; global phase aligned",
+        "tolerance": 1e-11,
+        "checks": [
+          {
+            "assignment": {
+              "x": 0.0,
+              "y": 0.0
+            },
+            "maximum_state_error": 3.1116426608676864e-19,
+            "maximum_matrix_error": 3.1116426608676864e-19,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": -6.283185307179586,
+              "y": 6.283185307179586
+            },
+            "maximum_state_error": 4.450939646611226e-18,
+            "maximum_matrix_error": 1.1185571585378691e-17,
+            "observable_error": 0.0
+          },
+          {
+            "assignment": {
+              "x": 0.31,
+              "y": -0.15999999999999998
+            },
+            "maximum_state_error": 1.1102230246251565e-16,
+            "maximum_matrix_error": 1.1102230246251565e-16,
+            "observable_error": 3.3306690738754696e-16
+          },
+          {
+            "assignment": {
+              "x": 1.19,
+              "y": 0.58
+            },
+            "maximum_state_error": 5.551115123125783e-17,
+            "maximum_matrix_error": 8.326672684688674e-17,
+            "observable_error": 1.1102230246251565e-16
+          }
+        ]
+      },
+      "source_novelty": {
+        "canonical_circuit_key_ignoring_readout": "99e7c62f27a98e4d678f2613d68d79eb1d2b94aa4b55a84634779f2c3cecacb8",
+        "distinct_prior_keys_checked": 85,
+        "matched_prior_key": false
+      },
+      "upstream_filename": "simon.py",
+      "upstream_file_sha256": "c13c7c00432157a499cbdb6dfc9c25ba38d2428fd6b54bab78bb82b0ac20d83e"
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "certified_masked_controls": [
+    {
+      "blind_id": "b-cb857e316e63e9601a20d46e",
+      "full_space_warning": true,
+      "original_source_detector": "no_flag",
+      "pair_id": "p-87626162cfcbad755063d85c",
+      "source_family": "qml-separable-kernel"
+    }
+  ],
+  "controlled_fusion": {
+    "blind_id": "b-4457725e84424a053b99a55a",
+    "candidate_self_slope_flags_any_value": 0,
+    "pair_id": "p-14567983a7c9c9c8cfffc595",
+    "representative_forward_mismatch": {
+      "candidate_forward_slope": [
+        0.0
+      ],
+      "candidate_gradient": [
+        4.170304040167927e-17
+      ],
+      "candidate_value": 0.0,
+      "self_gradient_error_ratio": 4.170304040167927e-09,
+      "source_gradient": [
+        0.6550178879250547
+      ],
+      "source_gradient_error_ratio": 984962.8105024344,
+      "source_value": 0.2663673525381827,
+      "value_error_ratio": 2663673525.3818274,
+      "x": [
+        0.3862316280196101
+      ]
+    },
+    "representative_silent_probe": {
+      "candidate_forward_slope": [
+        0.0
+      ],
+      "candidate_gradient": [
+        4.329780281177465e-17
+      ],
+      "candidate_value": 0.0,
+      "self_gradient_error_ratio": 4.3297802811774655e-09,
+      "source_gradient": [
+        0.7071067811865475
+      ],
+      "source_gradient_error_ratio": 986055.0753913473,
+      "source_value": 0.0,
+      "value_error_ratio": 0.0,
+      "x": [
+        0.0
+      ]
+    },
+    "same_value_wrong_source_gradient": 4,
+    "same_value_wrong_source_gradient_self_slope_also_flags": 0,
+    "source_and_candidate_values_disagree": 16,
+    "tested": 20
+  },
+  "prediction_sha256": "1233cf3d41a9acaf1ba4bbc06d3a9f4ede1780b8af9e7d6de774269b3c963c89",
+  "scope": "Post-prediction comparisons against archived witnessed mismatches and evidence-scoped agreements. Every dynamic method uses exactly the same probes, values, and tolerances. Self-gradient finite differences re-execute the candidate at each stencil offset and can cross a point-dependent construction branch.",
+  "unique_witnessed_by_mechanism": {
+    "angle_interning": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "axis_fusion": {
+      "flagged": {
+        "candidate_self_gradient": 0,
+        "original_source_gradient": 1,
+        "source_value": 1,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "bilinear_state": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "clipped_shift": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "constant_synthesis": {
+      "flagged": {
+        "candidate_self_gradient": 2,
+        "original_source_gradient": 2,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 2,
+        "source_value_or_original_source_gradient": 2
+      },
+      "witnessed": 2
+    },
+    "detach_repeated_angle": {
+      "flagged": {
+        "candidate_self_gradient": 2,
+        "original_source_gradient": 2,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 2,
+        "source_value_or_original_source_gradient": 2
+      },
+      "witnessed": 2
+    },
+    "mapped_order": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "mapped_scale": {
+      "flagged": {
+        "candidate_self_gradient": 17,
+        "original_source_gradient": 17,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 17,
+        "source_value_or_original_source_gradient": 17
+      },
+      "witnessed": 17
+    },
+    "mapped_sign": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "occurrence_cache": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "pennylane#10172": {
+      "flagged": {
+        "candidate_self_gradient": 0,
+        "original_source_gradient": 1,
+        "source_value": 1,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "pennylane#10533": {
+      "flagged": {
+        "candidate_self_gradient": 9,
+        "original_source_gradient": 9,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 9,
+        "source_value_or_original_source_gradient": 9
+      },
+      "witnessed": 9
+    },
+    "pennylane#10535": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "shared_shift": {
+      "flagged": {
+        "candidate_self_gradient": 1,
+        "original_source_gradient": 1,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "snap_zero_rx": {
+      "flagged": {
+        "candidate_self_gradient": 2,
+        "original_source_gradient": 2,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 2,
+        "source_value_or_original_source_gradient": 2
+      },
+      "witnessed": 2
+    },
+    "target_phase_motion": {
+      "flagged": {
+        "candidate_self_gradient": 0,
+        "original_source_gradient": 1,
+        "source_value": 1,
+        "source_value_or_candidate_self_gradient": 1,
+        "source_value_or_original_source_gradient": 1
+      },
+      "witnessed": 1
+    },
+    "two_stage_cotangent_order": {
+      "flagged": {
+        "candidate_self_gradient": 4,
+        "original_source_gradient": 4,
+        "source_value": 0,
+        "source_value_or_candidate_self_gradient": 4,
+        "source_value_or_original_source_gradient": 4
+      },
+      "witnessed": 4
+    }
+  },
+  "units": {
+    "linked_canonical": {
+      "all": {
+        "methods": {
+          "candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 132,
+              "witnessed_flag": 44,
+              "witnessed_missed": 3
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-4457725e84424a053b99a55a",
+                "b-767741351be5763dcc4e3820",
+                "b-ad2291964fbfcaba01f5cb13"
+              ]
+            }
+          },
+          "original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 132,
+              "witnessed_flag": 47,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 132,
+              "witnessed_flag": 3,
+              "witnessed_missed": 44
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-09f659f7dfa5621ee8c7ada4",
+                "b-13c964c81c9b34089535899c",
+                "b-162df8dc9741ef91d0ec2df2",
+                "b-1b54bef82e0c970664dd7f80",
+                "b-2f9f6a7c18543746bbaeb989",
+                "b-3447a45626d87acafb4285b9",
+                "b-368b5040f3b34f711eb59382",
+                "b-37669d6e2f25f1057648c70a",
+                "b-4bbc84f67482fda859a28a4f",
+                "b-4d5dcb711a9b8d866f8cd71d",
+                "b-5f47c9738f35ee725746fd79",
+                "b-670d63907e391bbecc2e9403",
+                "b-67bb7e5cb705bd2c76398f5a",
+                "b-6dd437573b81254c15b03539",
+                "b-726f2ed8446d6d2e5a848ab0",
+                "b-7283b36405e53af29c8772b5",
+                "b-90c25494a91aae59e1a62f93",
+                "b-9110a6456993844eac17a7d4",
+                "b-921365bb916b99f896a33977",
+                "b-a82d203a3e0856b1342176c6",
+                "b-a8980f84acb26990daffa8f1",
+                "b-aa7c02cc17a2b0b148d5e8ad",
+                "b-ac1c46b64fa2c87fcb26e954",
+                "b-ad30f5f854f1f16e11644fc9",
+                "b-af70d1a8526c6b3713143c7b",
+                "b-b41350e95492e7416a6c810f",
+                "b-b6c6bb5b1abf6bd974b22352",
+                "b-bdcfb431e0d86e89d5a19407",
+                "b-bf6e68f5fae7c90797fe1044",
+                "b-bf77b9aceaf4ebb573ae25dd",
+                "b-c001f8e2c667bbaa43d5cac6",
+                "b-c0a63478edc4007c7ce75906",
+                "b-c2c99c229de9b57a4a0f5b58",
+                "b-ca0915e5f7c8a29d7a6bdc14",
+                "b-cb4c8138ce880a091713f984",
+                "b-d574ce23a29861b089d82a58",
+                "b-dac6a43a6d9a5c8947194338",
+                "b-dba646301704ff4efe89e980",
+                "b-dc3541467d6c7c074e5bbb59",
+                "b-e57242c2a3f76607013a74a4",
+                "b-e5e303a31c16ca442730d932",
+                "b-eaf69a4a4f7f285ae589bc8f",
+                "b-ec94f496195fe59c25a1aaf1",
+                "b-fc3d4ac287cb83ac75cf20a9"
+              ]
+            }
+          },
+          "source_value_or_candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 132,
+              "witnessed_flag": 47,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value_or_original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 132,
+              "witnessed_flag": 47,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          }
+        },
+        "size": 179
+      },
+      "fresh_production": {
+        "methods": {
+          "candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 47,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "full_space_matrix_warning": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 1,
+              "scoped_agreement_no_flag": 46,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {
+              "scoped_agreement_flag": [
+                "b-cb857e316e63e9601a20d46e"
+              ]
+            }
+          },
+          "original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 47,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 47,
+              "witnessed_flag": 0,
+              "witnessed_missed": 19
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-09f659f7dfa5621ee8c7ada4",
+                "b-13c964c81c9b34089535899c",
+                "b-1b54bef82e0c970664dd7f80",
+                "b-37669d6e2f25f1057648c70a",
+                "b-670d63907e391bbecc2e9403",
+                "b-6dd437573b81254c15b03539",
+                "b-726f2ed8446d6d2e5a848ab0",
+                "b-90c25494a91aae59e1a62f93",
+                "b-ad30f5f854f1f16e11644fc9",
+                "b-af70d1a8526c6b3713143c7b",
+                "b-b41350e95492e7416a6c810f",
+                "b-b6c6bb5b1abf6bd974b22352",
+                "b-bf6e68f5fae7c90797fe1044",
+                "b-c2c99c229de9b57a4a0f5b58",
+                "b-ca0915e5f7c8a29d7a6bdc14",
+                "b-cb4c8138ce880a091713f984",
+                "b-dac6a43a6d9a5c8947194338",
+                "b-dba646301704ff4efe89e980",
+                "b-fc3d4ac287cb83ac75cf20a9"
+              ]
+            }
+          },
+          "source_value_or_candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 47,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value_or_original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 47,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          }
+        },
+        "size": 66
+      },
+      "prospective_held_out": {
+        "methods": {
+          "candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 14,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "full_space_matrix_warning": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 1,
+              "scoped_agreement_no_flag": 13,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {
+              "scoped_agreement_flag": [
+                "b-cb857e316e63e9601a20d46e"
+              ]
+            }
+          },
+          "original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 14,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 14,
+              "witnessed_flag": 0,
+              "witnessed_missed": 4
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-09f659f7dfa5621ee8c7ada4",
+                "b-726f2ed8446d6d2e5a848ab0",
+                "b-ad30f5f854f1f16e11644fc9",
+                "b-ca0915e5f7c8a29d7a6bdc14"
+              ]
+            }
+          },
+          "source_value_or_candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 14,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value_or_original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 14,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          }
+        },
+        "size": 18
+      }
+    },
+    "unique_blind": {
+      "all": {
+        "methods": {
+          "candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 119,
+              "witnessed_flag": 44,
+              "witnessed_missed": 3
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-4457725e84424a053b99a55a",
+                "b-767741351be5763dcc4e3820",
+                "b-ad2291964fbfcaba01f5cb13"
+              ]
+            }
+          },
+          "original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 119,
+              "witnessed_flag": 47,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 119,
+              "witnessed_flag": 3,
+              "witnessed_missed": 44
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-09f659f7dfa5621ee8c7ada4",
+                "b-13c964c81c9b34089535899c",
+                "b-162df8dc9741ef91d0ec2df2",
+                "b-1b54bef82e0c970664dd7f80",
+                "b-2f9f6a7c18543746bbaeb989",
+                "b-3447a45626d87acafb4285b9",
+                "b-368b5040f3b34f711eb59382",
+                "b-37669d6e2f25f1057648c70a",
+                "b-4bbc84f67482fda859a28a4f",
+                "b-4d5dcb711a9b8d866f8cd71d",
+                "b-5f47c9738f35ee725746fd79",
+                "b-670d63907e391bbecc2e9403",
+                "b-67bb7e5cb705bd2c76398f5a",
+                "b-6dd437573b81254c15b03539",
+                "b-726f2ed8446d6d2e5a848ab0",
+                "b-7283b36405e53af29c8772b5",
+                "b-90c25494a91aae59e1a62f93",
+                "b-9110a6456993844eac17a7d4",
+                "b-921365bb916b99f896a33977",
+                "b-a82d203a3e0856b1342176c6",
+                "b-a8980f84acb26990daffa8f1",
+                "b-aa7c02cc17a2b0b148d5e8ad",
+                "b-ac1c46b64fa2c87fcb26e954",
+                "b-ad30f5f854f1f16e11644fc9",
+                "b-af70d1a8526c6b3713143c7b",
+                "b-b41350e95492e7416a6c810f",
+                "b-b6c6bb5b1abf6bd974b22352",
+                "b-bdcfb431e0d86e89d5a19407",
+                "b-bf6e68f5fae7c90797fe1044",
+                "b-bf77b9aceaf4ebb573ae25dd",
+                "b-c001f8e2c667bbaa43d5cac6",
+                "b-c0a63478edc4007c7ce75906",
+                "b-c2c99c229de9b57a4a0f5b58",
+                "b-ca0915e5f7c8a29d7a6bdc14",
+                "b-cb4c8138ce880a091713f984",
+                "b-d574ce23a29861b089d82a58",
+                "b-dac6a43a6d9a5c8947194338",
+                "b-dba646301704ff4efe89e980",
+                "b-dc3541467d6c7c074e5bbb59",
+                "b-e57242c2a3f76607013a74a4",
+                "b-e5e303a31c16ca442730d932",
+                "b-eaf69a4a4f7f285ae589bc8f",
+                "b-ec94f496195fe59c25a1aaf1",
+                "b-fc3d4ac287cb83ac75cf20a9"
+              ]
+            }
+          },
+          "source_value_or_candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 119,
+              "witnessed_flag": 47,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value_or_original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 119,
+              "witnessed_flag": 47,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          }
+        },
+        "size": 166
+      },
+      "fresh_production": {
+        "methods": {
+          "candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 34,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "full_space_matrix_warning": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 1,
+              "scoped_agreement_no_flag": 33,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {
+              "scoped_agreement_flag": [
+                "b-cb857e316e63e9601a20d46e"
+              ]
+            }
+          },
+          "original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 34,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 34,
+              "witnessed_flag": 0,
+              "witnessed_missed": 19
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-09f659f7dfa5621ee8c7ada4",
+                "b-13c964c81c9b34089535899c",
+                "b-1b54bef82e0c970664dd7f80",
+                "b-37669d6e2f25f1057648c70a",
+                "b-670d63907e391bbecc2e9403",
+                "b-6dd437573b81254c15b03539",
+                "b-726f2ed8446d6d2e5a848ab0",
+                "b-90c25494a91aae59e1a62f93",
+                "b-ad30f5f854f1f16e11644fc9",
+                "b-af70d1a8526c6b3713143c7b",
+                "b-b41350e95492e7416a6c810f",
+                "b-b6c6bb5b1abf6bd974b22352",
+                "b-bf6e68f5fae7c90797fe1044",
+                "b-c2c99c229de9b57a4a0f5b58",
+                "b-ca0915e5f7c8a29d7a6bdc14",
+                "b-cb4c8138ce880a091713f984",
+                "b-dac6a43a6d9a5c8947194338",
+                "b-dba646301704ff4efe89e980",
+                "b-fc3d4ac287cb83ac75cf20a9"
+              ]
+            }
+          },
+          "source_value_or_candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 34,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value_or_original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 34,
+              "witnessed_flag": 19,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          }
+        },
+        "size": 53
+      },
+      "prospective_held_out": {
+        "methods": {
+          "candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 10,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "full_space_matrix_warning": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 1,
+              "scoped_agreement_no_flag": 9,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {
+              "scoped_agreement_flag": [
+                "b-cb857e316e63e9601a20d46e"
+              ]
+            }
+          },
+          "original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 10,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 10,
+              "witnessed_flag": 0,
+              "witnessed_missed": 4
+            },
+            "disagreement_blind_ids": {
+              "witnessed_missed": [
+                "b-09f659f7dfa5621ee8c7ada4",
+                "b-726f2ed8446d6d2e5a848ab0",
+                "b-ad30f5f854f1f16e11644fc9",
+                "b-ca0915e5f7c8a29d7a6bdc14"
+              ]
+            }
+          },
+          "source_value_or_candidate_self_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 10,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          },
+          "source_value_or_original_source_gradient": {
+            "counts": {
+              "abstain_agreement": 0,
+              "abstain_witnessed": 0,
+              "scoped_agreement_flag": 0,
+              "scoped_agreement_no_flag": 10,
+              "witnessed_flag": 4,
+              "witnessed_missed": 0
+            },
+            "disagreement_blind_ids": {}
+          }
+        },
+        "size": 14
+      }
+    }
+  }
+}

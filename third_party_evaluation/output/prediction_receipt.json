@@ -1,0 +1,46 @@
+{
+  "arguments": {
+    "atol": 1e-05,
+    "eps": 1e-06,
+    "fast_mode": false,
+    "raise_exception": true,
+    "rtol": 0.001
+  },
+  "blind_predictions_sha256": "9dd004dbd33a4a80ee9ee2f61de64f4264ed2067b2265c69cbc76cc1f8315a16",
+  "blind_sha256": "647818ce4b042f13b29a10b919effa6a94e294e17e7be79562b55a8155ce90cb",
+  "bridges_sha256": {
+    "independent_evaluation/checker.py": "a2e6ab35abddcebd93d0ebc16411530770da07ce434f9054fcaaa1f87924af45",
+    "independent_evaluation/probes.py": "ba2c224f537e6c32285c5ece7cfb958d9dae1a1c3974b18184a801afd92fd4d9",
+    "independent_evaluation/runtime.py": "cae11622aa21872cc161ca380b5cd5bcba2731307d5221a50735627b677c17ee",
+    "third_party_evaluation/PROTOCOL.md": "3e5702857ed694f71fc07cfe705b4347b5a2eb4c180d55a85dd0b224fd005456",
+    "third_party_evaluation/callbacks.py": "72ebf129894a28d0bbe52bdfec083865568dcbbe4ada8653409831e045dcdfa7",
+    "third_party_evaluation/released.py": "e5e054f61eb16f4f77a8e039f04706254408e9c27626c6b0c13a4470372228ad",
+    "third_party_evaluation/run.py": "2b3d27e27bc2d5f094f2bb50bf2aabcb7d5122bdce0f5cb7459e84cfbb6e6149"
+  },
+  "device": "cpu",
+  "dtype": "float64",
+  "execution_manifest_sha256": "4542e29d9f0f3876ec50cf347889e95477e2b9248a82e23dc14457aaa1fd6aa8",
+  "fixtures": {
+    "correct": "pass",
+    "wrong": "flag"
+  },
+  "native_calls": {
+    "blind": {
+      "backward_calls": 10632,
+      "forward_calls": 19120
+    },
+    "primary": {
+      "backward_calls": 11568,
+      "forward_calls": 20560
+    }
+  },
+  "network": "Python network audit hooks on all prediction workers",
+  "other_arguments": "PyTorch defaults",
+  "predictions_sha256": "50b981aee3a09780948cef0393a47a2e48fa5932cea750117fbbbbe07820825d",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "tool": "torch.autograd.gradcheck",
+  "tool_source_file": "torch/autograd/gradcheck.py",
+  "tool_source_sha256": "e3c63ea473d97a44215c8b1c4862de4c77c3f61ad7a56602b6463a645be7800b",
+  "torch_distribution_version": "2.14.1+cpu",
+  "torch_version": "2.14.1+cpu"
+}

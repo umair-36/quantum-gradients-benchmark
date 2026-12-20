@@ -1,0 +1,111 @@
+{
+  "cells": [
+    {
+      "points": 2286,
+      "source_forward_flag": false,
+      "source_gradient_flag": false,
+      "torch_flag": false
+    },
+    {
+      "points": 4,
+      "source_forward_flag": false,
+      "source_gradient_flag": true,
+      "torch_flag": false
+    },
+    {
+      "points": 640,
+      "source_forward_flag": false,
+      "source_gradient_flag": true,
+      "torch_flag": true
+    },
+    {
+      "points": 48,
+      "source_forward_flag": true,
+      "source_gradient_flag": true,
+      "torch_flag": false
+    }
+  ],
+  "confirmed_silent_points_missed_by_gradcheck_and_source_forward": [
+    {
+      "gradient_error": 0.7071067811865476,
+      "id": "b-4457725e84424a053b99a55a",
+      "label": "silent_gradient_mismatch",
+      "mechanism": "pennylane#10172",
+      "pair_id": "p-14567983a7c9c9c8cfffc595",
+      "returned_gradient": [
+        4.329780281177465e-17
+      ],
+      "returned_value": 0.0,
+      "slot": 2,
+      "source_gradient": [
+        0.7071067811865476
+      ],
+      "source_value": 0.0,
+      "value_error": 0.0,
+      "x": [
+        0.0
+      ]
+    },
+    {
+      "gradient_error": 0.7071067811865476,
+      "id": "b-4457725e84424a053b99a55a",
+      "label": "silent_gradient_mismatch",
+      "mechanism": "pennylane#10172",
+      "pair_id": "p-14567983a7c9c9c8cfffc595",
+      "returned_gradient": [
+        -4.329780281177466e-17
+      ],
+      "returned_value": 0.0,
+      "slot": 6,
+      "source_gradient": [
+        -0.7071067811865476
+      ],
+      "source_value": 8.659560562354933e-17,
+      "value_error": 8.659560562354933e-17,
+      "x": [
+        3.141592653589793
+      ]
+    },
+    {
+      "gradient_error": 0.5,
+      "id": "b-767741351be5763dcc4e3820",
+      "label": "silent_gradient_mismatch",
+      "mechanism": "axis_fusion",
+      "pair_id": "p-5864becd133143c3a728823d",
+      "returned_gradient": [
+        0.49999999999999994
+      ],
+      "returned_value": 0.0,
+      "slot": 2,
+      "source_gradient": [
+        1.0
+      ],
+      "source_value": -2.750210189001938e-61,
+      "value_error": 2.750210189001938e-61,
+      "x": [
+        0.0
+      ]
+    },
+    {
+      "gradient_error": 1.0,
+      "id": "b-767741351be5763dcc4e3820",
+      "label": "silent_gradient_mismatch",
+      "mechanism": "axis_fusion",
+      "pair_id": "p-5864becd133143c3a728823d",
+      "returned_gradient": [
+        0.0
+      ],
+      "returned_value": -7.498798913309281e-33,
+      "slot": 5,
+      "source_gradient": [
+        -1.0
+      ],
+      "source_value": 1.2246467991473532e-16,
+      "value_error": 1.2246467991473532e-16,
+      "x": [
+        3.141592653589793
+      ]
+    }
+  ],
+  "scope": "Same eligible assignments. Forward and original-gradient decisions from the prior checker, PyTorch decisions from the actual run, residual witnesses independently checked on the published backend."
+}

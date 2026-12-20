@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Original-coordinate evidence observation",
+  "type": "object",
+  "properties": {
+    "pair_id": {
+      "type": "string",
+      "pattern": "^p-[0-9a-f]{24}$"
+    },
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^e-[0-9a-f]{24}$"
+    },
+    "cohort": {
+      "enum": [
+        "principal",
+        "sensitivity"
+      ]
+    },
+    "assignment": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "number"
+      },
+      "minProperties": 1
+    },
+    "expected_value": {
+      "type": "number"
+    },
+    "observed_value": {
+      "type": "number"
+    },
+    "expected_gradient": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 1
+    },
+    "observed_gradient": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 1
+    },
+    "label": {
+      "enum": [
+        "preserved",
+        "silent_gradient_mismatch",
+        "forward_mismatch",
+        "inconclusive"
+      ]
+    },
+    "forward_status": {
+      "enum": [
+        "agree",
+        "disagree"
+      ]
+    },
+    "derivative_status": {
+      "enum": [
+        "agree",
+        "disagree"
+      ]
+    },
+    "support_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "confirmation_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "oracle_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "assignment_source": {
+      "type": [
+        "null",
+        "string"
+      ]
+    },
+    "independent_check": {
+      "type": [
+        "null",
+        "object"
+      ]
+    },
+    "tolerances": {
+      "type": "object",
+      "required": [
+        "value_atol",
+        "gradient_atol",
+        "gradient_rtol"
+      ],
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0
+      }
+    }
+  },
+  "required": [
+    "assignment",
+    "assignment_source",
+    "cohort",
+    "confirmation_status",
+    "derivative_status",
+    "evidence_id",
+    "expected_gradient",
+    "expected_value",
+    "forward_status",
+    "independent_check",
+    "label",
+    "observed_gradient",
+    "observed_value",
+    "oracle_version",
+    "pair_id",
+    "support_status",
+    "tolerances"
+  ],
+  "additionalProperties": true
+}

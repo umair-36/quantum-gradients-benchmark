@@ -1,0 +1,21 @@
+{
+  "pairs": 66,
+  "distinct_program_specifications_rebuilt": 30,
+  "source_contracts": 30,
+  "observations_replayed": 962,
+  "maximum_absolute_drift": 0,
+  "numeric_atol": 1e-12,
+  "numeric_rtol": 1e-12,
+  "input_sha256": {
+    "fresh_pairs.jsonl": "1d37d56b01964af90a689b482bdab9e6a9630122061c5a1405681eea837fbba6",
+    "fresh_evidence.jsonl": "4abf62c6078987df59f8d31be6b84c3f377a022760fb10e2218ca2fe3d679b93"
+  },
+  "elapsed_seconds": 15.575919500028249,
+  "workers": 3,
+  "environment": {
+    "pennylane": "0.45.1",
+    "numpy": "2.5.5",
+    "mpmath": "1.3.0"
+  },
+  "scope": "Rebuilt benchmark programs and recomputed all accepted evidence, gradient multipliers, diagnoses and repaired cases without access to the stored verdict as input."
+}

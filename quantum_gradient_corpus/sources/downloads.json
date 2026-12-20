@@ -1,0 +1,94 @@
+{
+  "retrieved_at": "2026-12-06T17:23:54.841649+00:00",
+  "files": [
+    {
+      "file": "sources/mqt/qaoa.py",
+      "project": "mqt",
+      "revision": "766e136256bde436d2aa91c5fb984d2c9ac7f288",
+      "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/bench/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/qaoa.py",
+      "bytes": 2154,
+      "sha256": "4152a158036d728cde3a202aaab6699158baab72c0650c3889d0cc634d167dc6"
+    },
+    {
+      "file": "sources/mqt/vqe_real_amp.py",
+      "project": "mqt",
+      "revision": "766e136256bde436d2aa91c5fb984d2c9ac7f288",
+      "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/bench/766e136256bde436d2aa91c5fb984d2c9ac7f288/src/mqt/bench/benchmarks/vqe_real_amp.py",
+      "bytes": 1270,
+      "sha256": "a05605117b2009b5eb393b88cb1ef4934dd7dfde16542e16df255a36176d1f3a"
+    },
+    {
+      "file": "sources/mqt/quickstart.md",
+      "project": "mqt",
+      "revision": "766e136256bde436d2aa91c5fb984d2c9ac7f288",
+      "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/bench/766e136256bde436d2aa91c5fb984d2c9ac7f288/docs/quickstart.md",
+      "bytes": 6304,
+      "sha256": "d9b7a2c327eabed3c90f114975d8110c0031f426aee3f7f47f1971fc97a2364a"
+    },
+    {
+      "file": "sources/mqt/LICENSE",
+      "project": "mqt",
+      "revision": "766e136256bde436d2aa91c5fb984d2c9ac7f288",
+      "url": "https://raw.githubusercontent.com/munich-quantum-toolkit/bench/766e136256bde436d2aa91c5fb984d2c9ac7f288/LICENSE",
+      "bytes": 1159,
+      "sha256": "42c32f77c8dcde761998d41ff3c05384dc468dee388866c5876a94966a5f9236"
+    },
+    {
+      "file": "sources/qiskit/real_amplitudes.py",
+      "project": "qiskit",
+      "revision": "5a77f22e10645b4fde542b670a4f5922929e3de2",
+      "url": "https://raw.githubusercontent.com/Qiskit/qiskit/5a77f22e10645b4fde542b670a4f5922929e3de2/qiskit/circuit/library/n_local/real_amplitudes.py",
+      "bytes": 19640,
+      "sha256": "eb07264f1fc9e5bbe2200bbdd23c27bef231bb4d9e4ee07d8e005ec5ad5169cb"
+    },
+    {
+      "file": "sources/qiskit/LICENSE.txt",
+      "project": "qiskit",
+      "revision": "5a77f22e10645b4fde542b670a4f5922929e3de2",
+      "url": "https://raw.githubusercontent.com/Qiskit/qiskit/5a77f22e10645b4fde542b670a4f5922929e3de2/LICENSE.txt",
+      "bytes": 11418,
+      "sha256": "0a7558bc0c5a5bcac5e2bdc5e5367f3550b0c3b45b7e6f5a81b4f9fde6693374"
+    },
+    {
+      "file": "sources/pennylane/merge_rotations.py",
+      "project": "pennylane",
+      "revision": "5f61ce25df3cc28a1ac785d20e47d70761202ed2",
+      "url": "https://raw.githubusercontent.com/PennyLaneAI/pennylane/5f61ce25df3cc28a1ac785d20e47d70761202ed2/pennylane/transforms/optimization/merge_rotations.py",
+      "bytes": 21880,
+      "sha256": "4b5adef272a13468a7aa99532e221b668c7bf04aed74727ecb17a84c293f47a7"
+    },
+    {
+      "file": "sources/pennylane/LICENSE",
+      "project": "pennylane",
+      "revision": "5f61ce25df3cc28a1ac785d20e47d70761202ed2",
+      "url": "https://raw.githubusercontent.com/PennyLaneAI/pennylane/5f61ce25df3cc28a1ac785d20e47d70761202ed2/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "file": "sources/demo/qubit_rotation.py",
+      "project": "demo",
+      "revision": "05506f8f3d82b7a0e65b55022dcf766a7524db91",
+      "url": "https://raw.githubusercontent.com/PennyLaneAI/demos/05506f8f3d82b7a0e65b55022dcf766a7524db91/demonstrations_v2/tutorial_qubit_rotation/demo.py",
+      "bytes": 14547,
+      "sha256": "42da865cfa4c1ee1730edbd7c2576559702158119feafbe2811ffdc8a0428cc5"
+    },
+    {
+      "file": "sources/demo/metadata.json",
+      "project": "demo",
+      "revision": "05506f8f3d82b7a0e65b55022dcf766a7524db91",
+      "url": "https://raw.githubusercontent.com/PennyLaneAI/demos/05506f8f3d82b7a0e65b55022dcf766a7524db91/demonstrations_v2/tutorial_qubit_rotation/metadata.json",
+      "bytes": 1354,
+      "sha256": "d16465b2e038366d440462c1e2377f22537eee6521a9749fa69bdee3d0c1bb43"
+    },
+    {
+      "file": "sources/demo/LICENSE",
+      "project": "demo",
+      "revision": "05506f8f3d82b7a0e65b55022dcf766a7524db91",
+      "url": "https://raw.githubusercontent.com/PennyLaneAI/demos/05506f8f3d82b7a0e65b55022dcf766a7524db91/LICENSE",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    }
+  ],
+  "selected_source_bytes": 102440
+}

@@ -1,0 +1,391 @@
+{
+  "blind": {
+    "abstained": 0,
+    "archived_affected": 47,
+    "archived_agreements": 119,
+    "flagged_affected": 47,
+    "flags_on_archived_agreements": 0,
+    "missed_affected": 0,
+    "n": 166,
+    "new_confirmed_witnesses_on_archived_agreements": 0,
+    "unconfirmed_flags_on_archived_agreements": 0,
+    "witness_confirmed_affected": 47
+  },
+  "by_mechanism": {
+    "angle_interning": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 2,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 3,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "axis_fusion": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "basis_control": {
+      "abstained": 0,
+      "archived_affected": 0,
+      "archived_agreements": 3,
+      "flagged_affected": 0,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 3,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 0
+    },
+    "bilinear_state": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "clipped_shift": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "constant_synthesis": {
+      "abstained": 0,
+      "archived_affected": 2,
+      "archived_agreements": 0,
+      "flagged_affected": 2,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 2,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 2
+    },
+    "detach_repeated_angle": {
+      "abstained": 0,
+      "archived_affected": 2,
+      "archived_agreements": 0,
+      "flagged_affected": 2,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 2,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 2
+    },
+    "mapped_order": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "mapped_scale": {
+      "abstained": 0,
+      "archived_affected": 17,
+      "archived_agreements": 9,
+      "flagged_affected": 17,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 26,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 17
+    },
+    "mapped_sign": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "occurrence_cache": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "pennylane#10172": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "pennylane#10533": {
+      "abstained": 0,
+      "archived_affected": 9,
+      "archived_agreements": 0,
+      "flagged_affected": 9,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 9,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 9
+    },
+    "pennylane#10535": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "shared_shift": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "snap_zero_rx": {
+      "abstained": 0,
+      "archived_affected": 2,
+      "archived_agreements": 0,
+      "flagged_affected": 2,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 2,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 2
+    },
+    "target_phase_motion": {
+      "abstained": 0,
+      "archived_affected": 1,
+      "archived_agreements": 0,
+      "flagged_affected": 1,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 1,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 1
+    },
+    "two_stage_cotangent_order": {
+      "abstained": 0,
+      "archived_affected": 4,
+      "archived_agreements": 5,
+      "flagged_affected": 4,
+      "flags_on_archived_agreements": 0,
+      "missed_affected": 0,
+      "n": 9,
+      "new_confirmed_witnesses_on_archived_agreements": 0,
+      "unconfirmed_flags_on_archived_agreements": 0,
+      "witness_confirmed_affected": 4
+    }
+  },
+  "checked_release_probe_executions": 3580,
+  "false_alarm_ids": [],
+  "fresh_production": {
+    "abstained": 0,
+    "archived_affected": 19,
+    "archived_agreements": 34,
+    "flagged_affected": 19,
+    "flags_on_archived_agreements": 0,
+    "missed_affected": 0,
+    "n": 53,
+    "new_confirmed_witnesses_on_archived_agreements": 0,
+    "unconfirmed_flags_on_archived_agreements": 0,
+    "witness_confirmed_affected": 19
+  },
+  "held_out": {
+    "abstained": 0,
+    "archived_affected": 4,
+    "archived_agreements": 10,
+    "flagged_affected": 4,
+    "flags_on_archived_agreements": 0,
+    "missed_affected": 0,
+    "n": 14,
+    "new_confirmed_witnesses_on_archived_agreements": 0,
+    "unconfirmed_flags_on_archived_agreements": 0,
+    "witness_confirmed_affected": 4
+  },
+  "linked_configurations": {
+    "abstained": 0,
+    "archived_affected": 47,
+    "archived_agreements": 132,
+    "flagged_affected": 47,
+    "flags_on_archived_agreements": 0,
+    "missed_affected": 0,
+    "n": 179,
+    "new_confirmed_witnesses_on_archived_agreements": 0,
+    "unconfirmed_flags_on_archived_agreements": 0,
+    "witness_confirmed_affected": 47
+  },
+  "newly_witnessed_ids": [],
+  "prediction_sha256": "1233cf3d41a9acaf1ba4bbc06d3a9f4ede1780b8af9e7d6de774269b3c963c89",
+  "repairs": {
+    "by_mechanism": {
+      "angle_interning": {
+        "exposed_again_before_repair": 0,
+        "passed": 1,
+        "proposed": 1
+      },
+      "axis_fusion": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "basis_control": {
+        "exposed_again_before_repair": 0,
+        "passed": 0,
+        "proposed": 0
+      },
+      "bilinear_state": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "clipped_shift": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "constant_synthesis": {
+        "exposed_again_before_repair": 2,
+        "passed": 2,
+        "proposed": 2
+      },
+      "detach_repeated_angle": {
+        "exposed_again_before_repair": 2,
+        "passed": 2,
+        "proposed": 2
+      },
+      "mapped_order": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "mapped_scale": {
+        "exposed_again_before_repair": 17,
+        "passed": 17,
+        "proposed": 17
+      },
+      "mapped_sign": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "occurrence_cache": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "pennylane#10172": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "pennylane#10533": {
+        "exposed_again_before_repair": 9,
+        "passed": 9,
+        "proposed": 9
+      },
+      "pennylane#10535": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "shared_shift": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "snap_zero_rx": {
+        "exposed_again_before_repair": 1,
+        "passed": 2,
+        "proposed": 2
+      },
+      "target_phase_motion": {
+        "exposed_again_before_repair": 1,
+        "passed": 1,
+        "proposed": 1
+      },
+      "two_stage_cotangent_order": {
+        "exposed_again_before_repair": 4,
+        "passed": 4,
+        "proposed": 4
+      }
+    },
+    "exposed_again_before_repair": 45,
+    "fresh_assignments": 752,
+    "modes": {
+      "independent_patch_on_release_backend": 13,
+      "release_native_executor": 34
+    },
+    "no_fresh_exposure": [
+      "b-7283b36405e53af29c8772b5",
+      "b-bf77b9aceaf4ebb573ae25dd"
+    ],
+    "passed": 47,
+    "proposed": 47,
+    "scopes": {
+      "original affine stages and tape transforms retained": 19,
+      "original map and complete transform sequence retained": 8,
+      "preserves exponential and source coordinates; switches differentiation method": 1,
+      "preserves max_diff and shift method; replaces the wrapped operation with native CRY": 1,
+      "preserves original exponential/native gate graph; switches differentiation method": 8,
+      "restricts existing pass to commuting phase moves or equal-axis rotation merges": 2,
+      "retains circuit and readout; computes unclipped shifts independently at each occurrence": 3,
+      "retains fused block and restores the full two-wire operator with a phase on the control": 1,
+      "retains nearest-angle synthesis value and the original affine tangent": 2,
+      "retains operand interning and adds original-coefficient equality": 1,
+      "retains state-derivative circuit and uses Hermitian contraction": 1
+    }
+  }
+}

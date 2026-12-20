@@ -1,0 +1,2 @@
+# Preserve the bytes covered by SHA256SUMS.json across platforms.
+* -text

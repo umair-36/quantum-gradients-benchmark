@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^b-[a-f0-9]{24}$"
+    },
+    "source": {
+      "type": "object"
+    },
+    "candidate": {
+      "type": [
+        "object",
+        "string"
+      ]
+    },
+    "coordinates": {
+      "type": "object",
+      "properties": {
+        "ordered_parameters": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "trainable": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "intended_semantics": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "ordered_parameters",
+        "trainable",
+        "intended_semantics"
+      ],
+      "additionalProperties": false
+    },
+    "execution": {
+      "type": "object",
+      "properties": {
+        "framework": {
+          "type": "string"
+        },
+        "device": {
+          "type": "string"
+        },
+        "shots": {
+          "type": "null"
+        },
+        "qnode_interface": {
+          "type": "string"
+        },
+        "tolerances": {
+          "type": "object",
+          "properties": {
+            "value_atol": {
+              "type": "number",
+              "minimum": 0
+            },
+            "gradient_atol": {
+              "type": "number",
+              "minimum": 0
+            },
+            "gradient_rtol": {
+              "type": "number",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "value_atol",
+            "gradient_atol",
+            "gradient_rtol"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "framework",
+        "device",
+        "shots",
+        "qnode_interface",
+        "tolerances"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "source",
+    "candidate",
+    "coordinates",
+    "execution"
+  ],
+  "additionalProperties": false
+}

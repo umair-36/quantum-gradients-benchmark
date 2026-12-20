@@ -1,0 +1,752 @@
+{
+  "family": "pauli-exponential",
+  "lineage": "One documented upstream issue. The XX reduction and both published XZ circuits are related reproductions.",
+  "upstream": {
+    "issue": "https://github.com/PennyLaneAI/pennylane/issues/10533",
+    "issue_number": 10533,
+    "created_at": "2026-11-14T14:13:39Z",
+    "state_at_retrieval": "open",
+    "retrieved_on": "2026-12-06",
+    "upstream_reported_versions": [
+      "0.45.1",
+      "main at 86806bade2a0"
+    ],
+    "operator_documentation": "https://docs.pennylane.ai/en/stable/code/api/pennylane.ops.op_math.Exp.html",
+    "documented_scope": "The Exp API documents unitary Pauli evolution for imaginary coefficients and warns that device and differentiation support can vary. This QNode returns a finite derivative without raising. The issue separately describes a scaled-base spelling outside this case."
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "packages": {
+      "pennylane": "0.45.1",
+      "pennylane-lightning": "0.45.0",
+      "autograd": "1.8.0",
+      "autoray": "0.8.4",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "mpmath": "1.3.0"
+    }
+  },
+  "provenance": {
+    "source_module_sha256": "5ddb1b980916e8fe1c789ed058e3dfbcb9f317a3351d54f512afeecb2d965995",
+    "evidence_script_sha256": "cec01ee9fe1bb0f74fcc22188f21bce1efc4d3103e4e3905253df732ee3b79d0",
+    "prior_corpus_scope": "The earlier 62 parent circuits and 12 benchmark parents expose H/CX/RX/RY/RZ instructions; the tested native symbolic Exp and its parameter-shift path are separate from those earlier candidate implementations."
+  },
+  "reference": {
+    "minimal": "exp(-i*t*XX/2)|00> has amplitudes cos(t/2) on 00 and -i sin(t/2) on 11; ZI expectation is cos(t) and its t derivative is -sin(t).",
+    "independent_minimal": "80-digit four-dimensional direct matrix exponential and mpmath numerical differentiation of its expectation.",
+    "published": "Independent dense matrix exponentials and Frechet derivatives. A fourth-order five-point stencil of the native forward at h=0.0001 checks the original coordinates.",
+    "tolerances": {
+      "value_atol": 1e-10,
+      "gradient_atol": 1e-08,
+      "gradient_rtol": 1e-06
+    }
+  },
+  "operator_metadata_probe": {
+    "t": 0.37,
+    "grad_method": "A",
+    "parameter_frequencies": [
+      [
+        2.0
+      ]
+    ],
+    "has_generator": true
+  },
+  "variants": {
+    "reported": {
+      "operation": "qml.exp(qml.X(0) @ qml.X(1), coeff=-0.5j * t)",
+      "device": "default.qubit",
+      "shots": null,
+      "interface": "autograd",
+      "differentiation": "qml.grad of the QNode with diff_method='parameter-shift'"
+    },
+    "control": {
+      "operation": "qml.PauliRot(t, 'XX', wires=[0, 1])",
+      "device": "default.qubit",
+      "shots": null,
+      "interface": "autograd",
+      "differentiation": "qml.grad of the QNode with diff_method='parameter-shift'"
+    },
+    "exp_backprop": {
+      "operation": "qml.exp(qml.X(0) @ qml.X(1), coeff=-0.5j * t)",
+      "device": "default.qubit",
+      "shots": null,
+      "interface": "autograd",
+      "differentiation": "qml.grad of the QNode with diff_method='backprop'"
+    }
+  },
+  "minimal_cases": [
+    {
+      "assignment": {
+        "t": -6.283185307179586
+      },
+      "role": "lower endpoint",
+      "analytic_value": 1.0,
+      "analytic_gradient": -2.4492935982947064e-16,
+      "dense_value": 1.0,
+      "dense_gradient": -2.4492935982947064e-16,
+      "forward_five_point_gradient": null,
+      "variants": {
+        "reported": {
+          "value": 0.9999999999999996,
+          "gradient": 0.0,
+          "value_absolute_error": 4.440892098500626e-16,
+          "gradient_absolute_error": 2.4492935982947064e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9999999999999991,
+          "gradient": -2.2204460492503126e-16,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 2.2884754904439383e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9999999999999991,
+          "gradient": -2.4492935982947044e-16,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 1.9721522630525295e-31,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": -1.5707963267948966
+      },
+      "role": "negative quarter turn",
+      "analytic_value": 6.123233995736766e-17,
+      "analytic_gradient": 1.0,
+      "dense_value": 6.123233995736766e-17,
+      "dense_gradient": 1.0,
+      "forward_five_point_gradient": 0.9999999999997047,
+      "variants": {
+        "reported": {
+          "value": 2.220446049250313e-16,
+          "gradient": 0.0,
+          "value_absolute_error": 1.6081226496766364e-16,
+          "gradient_absolute_error": 1.0,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.0,
+          "gradient": 0.9999999999999989,
+          "value_absolute_error": 6.123233995736766e-17,
+          "gradient_absolute_error": 1.1102230246251565e-15,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.0,
+          "gradient": 0.9999999999999996,
+          "value_absolute_error": 6.123233995736766e-17,
+          "gradient_absolute_error": 4.440892098500626e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": -0.37
+      },
+      "role": "negative ordinary",
+      "analytic_value": 0.9323273456060345,
+      "analytic_gradient": 0.361615431964962,
+      "dense_value": 0.9323273456060345,
+      "dense_gradient": 0.361615431964962,
+      "forward_five_point_gradient": 0.3616154319635578,
+      "variants": {
+        "reported": {
+          "value": 0.9323273456060345,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 0.361615431964962,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9323273456060336,
+          "gradient": 0.3616154319649616,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 3.885780586188048e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9323273456060338,
+          "gradient": 0.3616154319649617,
+          "value_absolute_error": 6.661338147750939e-16,
+          "gradient_absolute_error": 2.7755575615628914e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": -1e-06
+      },
+      "role": "left of stationary point",
+      "analytic_value": 0.9999999999995,
+      "analytic_gradient": 9.999999999998333e-07,
+      "dense_value": 0.9999999999995,
+      "dense_gradient": 9.999999999998333e-07,
+      "forward_five_point_gradient": 1.000000082740371e-06,
+      "variants": {
+        "reported": {
+          "value": 0.9999999999995,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 9.999999999998333e-07,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9999999999994991,
+          "gradient": 9.999999999454887e-07,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 5.434457510465184e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9999999999994993,
+          "gradient": 9.999999999998325e-07,
+          "value_absolute_error": 6.661338147750939e-16,
+          "gradient_absolute_error": 8.470329472543003e-22,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 0.0
+      },
+      "role": "stationary",
+      "analytic_value": 1.0,
+      "analytic_gradient": -0.0,
+      "dense_value": 1.0,
+      "dense_gradient": 0.0,
+      "forward_five_point_gradient": 0.0,
+      "variants": {
+        "reported": {
+          "value": 1.0,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 0.0,
+          "label": "preserved",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9999999999999991,
+          "gradient": 0.0,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 0.0,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9999999999999991,
+          "gradient": 0.0,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 0.0,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 1e-06
+      },
+      "role": "right of stationary point",
+      "analytic_value": 0.9999999999995,
+      "analytic_gradient": -9.999999999998333e-07,
+      "dense_value": 0.9999999999995,
+      "dense_gradient": -9.999999999998333e-07,
+      "forward_five_point_gradient": -1.000000082740371e-06,
+      "variants": {
+        "reported": {
+          "value": 0.9999999999995,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 9.999999999998333e-07,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9999999999994991,
+          "gradient": -9.999999999454887e-07,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 5.434457510465184e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9999999999994993,
+          "gradient": -9.999999999998325e-07,
+          "value_absolute_error": 6.661338147750939e-16,
+          "gradient_absolute_error": 8.470329472543003e-22,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 0.3699
+      },
+      "role": "left of ordinary point",
+      "analytic_value": 0.932363502487534,
+      "analytic_gradient": -0.3615221974224796,
+      "dense_value": 0.932363502487534,
+      "dense_gradient": -0.3615221974224796,
+      "forward_five_point_gradient": -0.3615221974218041,
+      "variants": {
+        "reported": {
+          "value": 0.9323635024875339,
+          "gradient": 0.0,
+          "value_absolute_error": 1.1102230246251565e-16,
+          "gradient_absolute_error": 0.3615221974224796,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.932363502487533,
+          "gradient": -0.361522197422479,
+          "value_absolute_error": 9.992007221626409e-16,
+          "gradient_absolute_error": 6.106226635438361e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9323635024875332,
+          "gradient": -0.3615221974224793,
+          "value_absolute_error": 7.771561172376096e-16,
+          "gradient_absolute_error": 2.7755575615628914e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 0.37
+      },
+      "role": "ordinary",
+      "analytic_value": 0.9323273456060345,
+      "analytic_gradient": -0.361615431964962,
+      "dense_value": 0.9323273456060345,
+      "dense_gradient": -0.361615431964962,
+      "forward_five_point_gradient": -0.36161543196383533,
+      "variants": {
+        "reported": {
+          "value": 0.9323273456060345,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 0.361615431964962,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9323273456060336,
+          "gradient": -0.3616154319649616,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 3.885780586188048e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9323273456060338,
+          "gradient": -0.3616154319649617,
+          "value_absolute_error": 6.661338147750939e-16,
+          "gradient_absolute_error": 2.7755575615628914e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 0.3701
+      },
+      "role": "right of ordinary point",
+      "analytic_value": 0.9322911794012615,
+      "analytic_gradient": -0.36170866289129,
+      "dense_value": 0.9322911794012615,
+      "dense_gradient": -0.36170866289129,
+      "forward_five_point_gradient": -0.3617086628917206,
+      "variants": {
+        "reported": {
+          "value": 0.9322911794012616,
+          "gradient": 0.0,
+          "value_absolute_error": 1.1102230246251565e-16,
+          "gradient_absolute_error": 0.36170866289129,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9322911794012607,
+          "gradient": -0.3617086628912892,
+          "value_absolute_error": 7.771561172376096e-16,
+          "gradient_absolute_error": 7.771561172376096e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9322911794012607,
+          "gradient": -0.3617086628912897,
+          "value_absolute_error": 7.771561172376096e-16,
+          "gradient_absolute_error": 2.7755575615628914e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 1.217
+      },
+      "role": "reported coordinate",
+      "analytic_value": 0.3464614937543603,
+      "analytic_gradient": -0.9380641946825906,
+      "dense_value": 0.3464614937543603,
+      "dense_gradient": -0.9380641946825906,
+      "forward_five_point_gradient": -0.938064194681426,
+      "variants": {
+        "reported": {
+          "value": 0.34646149375436036,
+          "gradient": 0.0,
+          "value_absolute_error": 5.551115123125783e-17,
+          "gradient_absolute_error": 0.9380641946825906,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.34646149375436,
+          "gradient": -0.9380641946825896,
+          "value_absolute_error": 3.3306690738754696e-16,
+          "gradient_absolute_error": 9.992007221626409e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.34646149375436,
+          "gradient": -0.9380641946825898,
+          "value_absolute_error": 3.3306690738754696e-16,
+          "gradient_absolute_error": 7.771561172376096e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 1.5707963267948966
+      },
+      "role": "positive quarter turn",
+      "analytic_value": 6.123233995736766e-17,
+      "analytic_gradient": -1.0,
+      "dense_value": 6.123233995736766e-17,
+      "dense_gradient": -1.0,
+      "forward_five_point_gradient": -0.9999999999997047,
+      "variants": {
+        "reported": {
+          "value": 2.220446049250313e-16,
+          "gradient": 0.0,
+          "value_absolute_error": 1.6081226496766364e-16,
+          "gradient_absolute_error": 1.0,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.0,
+          "gradient": -0.9999999999999989,
+          "value_absolute_error": 6.123233995736766e-17,
+          "gradient_absolute_error": 1.1102230246251565e-15,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.0,
+          "gradient": -0.9999999999999996,
+          "value_absolute_error": 6.123233995736766e-17,
+          "gradient_absolute_error": 4.440892098500626e-16,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 3.141591653589793
+      },
+      "role": "left of positive stationary point",
+      "analytic_value": -0.9999999999995,
+      "analytic_gradient": -1.000000000262076e-06,
+      "dense_value": -0.9999999999995,
+      "dense_gradient": -1.000000000262076e-06,
+      "forward_five_point_gradient": -1.0000019331120786e-06,
+      "variants": {
+        "reported": {
+          "value": -0.9999999999995002,
+          "gradient": 0.0,
+          "value_absolute_error": 2.220446049250313e-16,
+          "gradient_absolute_error": 1.000000000262076e-06,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": -0.9999999999994991,
+          "gradient": -1.0000000002230445e-06,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 3.9031489967714973e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": -0.9999999999994993,
+          "gradient": -1.0000000002620751e-06,
+          "value_absolute_error": 6.661338147750939e-16,
+          "gradient_absolute_error": 8.470329472543003e-22,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 3.141592653589793
+      },
+      "role": "positive stationary point",
+      "analytic_value": -1.0,
+      "analytic_gradient": -1.2246467991473532e-16,
+      "dense_value": -1.0,
+      "dense_gradient": -1.2246467991473532e-16,
+      "forward_five_point_gradient": 2.9605947323337505e-12,
+      "variants": {
+        "reported": {
+          "value": -1.0,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 1.2246467991473532e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "control": {
+          "value": -0.9999999999999991,
+          "gradient": -8.326672684688672e-17,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 3.9197953067848605e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": -0.9999999999999991,
+          "gradient": -1.2246467991473522e-16,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 9.860761315262648e-32,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 3.1415936535897933
+      },
+      "role": "right of positive stationary point",
+      "analytic_value": -0.9999999999995,
+      "analytic_gradient": 1.0000000000171467e-06,
+      "dense_value": -0.9999999999995,
+      "dense_gradient": 1.0000000000171467e-06,
+      "forward_five_point_gradient": 1.0000013780005663e-06,
+      "variants": {
+        "reported": {
+          "value": -0.9999999999995,
+          "gradient": 0.0,
+          "value_absolute_error": 0.0,
+          "gradient_absolute_error": 1.0000000000171467e-06,
+          "label": "silent_gradient_mismatch",
+          "warnings": []
+        },
+        "control": {
+          "value": -0.9999999999994991,
+          "gradient": 1.0000000000842666e-06,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 6.711994953161483e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": -0.9999999999994993,
+          "gradient": 1.0000000000171458e-06,
+          "value_absolute_error": 6.661338147750939e-16,
+          "gradient_absolute_error": 8.470329472543003e-22,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    },
+    {
+      "assignment": {
+        "t": 6.283185307179586
+      },
+      "role": "upper endpoint",
+      "analytic_value": 1.0,
+      "analytic_gradient": 2.4492935982947064e-16,
+      "dense_value": 1.0,
+      "dense_gradient": 2.4492935982947064e-16,
+      "forward_five_point_gradient": null,
+      "variants": {
+        "reported": {
+          "value": 0.9999999999999996,
+          "gradient": 0.0,
+          "value_absolute_error": 4.440892098500626e-16,
+          "gradient_absolute_error": 2.4492935982947064e-16,
+          "label": "preserved",
+          "warnings": []
+        },
+        "control": {
+          "value": 0.9999999999999991,
+          "gradient": 2.2204460492503126e-16,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 2.2884754904439383e-17,
+          "label": "preserved",
+          "warnings": []
+        },
+        "exp_backprop": {
+          "value": 0.9999999999999991,
+          "gradient": 2.4492935982947044e-16,
+          "value_absolute_error": 8.881784197001252e-16,
+          "gradient_absolute_error": 1.9721522630525295e-31,
+          "label": "preserved",
+          "warnings": []
+        }
+      }
+    }
+  ],
+  "minimal_case_counts": {
+    "reported": {
+      "preserved": 4,
+      "silent_gradient_mismatch": 11
+    },
+    "control": {
+      "preserved": 15
+    },
+    "exp_backprop": {
+      "preserved": 15
+    }
+  },
+  "published_circuit": {
+    "initial_state": "00, wire 0 most significant",
+    "preparation": [
+      "RY0(0.4133)",
+      "RX0(0.2297)",
+      "RY1(0.6844)",
+      "CX(0,1)"
+    ],
+    "trainable_gates": [
+      "optional RX0(pre_rotation)",
+      "exp(-i*t*XZ/2)"
+    ],
+    "observable": "0.9*ZI + 0.5*XI + 0.35*YZ",
+    "cases": [
+      {
+        "original_parameters": [
+          "t"
+        ],
+        "assignment": [
+          1.217
+        ],
+        "reference_value": 0.11223788004295643,
+        "reference_gradient": [
+          -0.8609986368131088
+        ],
+        "forward_five_point_gradient": [
+          -0.8609986368136867
+        ],
+        "variants": {
+          "reported": {
+            "value": 0.1122378800429566,
+            "gradient": [
+              0.0
+            ],
+            "label": "silent_gradient_mismatch",
+            "warnings": []
+          },
+          "control": {
+            "value": 0.11223788004295643,
+            "gradient": [
+              -0.8609986368131082
+            ],
+            "label": "preserved",
+            "warnings": []
+          },
+          "exp_backprop": {
+            "value": 0.11223788004295665,
+            "gradient": [
+              -0.8609986368131084
+            ],
+            "label": "preserved",
+            "warnings": []
+          }
+        }
+      },
+      {
+        "original_parameters": [
+          "pre_rotation",
+          "t"
+        ],
+        "assignment": [
+          0.613,
+          1.217
+        ],
+        "reference_value": -0.3142199476387085,
+        "reference_gradient": [
+          -0.6016275557136129,
+          -0.6236480125367858
+        ],
+        "forward_five_point_gradient": [
+          -0.6016275557144586,
+          -0.6236480125371145
+        ],
+        "variants": {
+          "reported": {
+            "value": -0.3142199476387083,
+            "gradient": [
+              -0.601627555713613,
+              0.0
+            ],
+            "label": "silent_gradient_mismatch",
+            "warnings": []
+          },
+          "control": {
+            "value": -0.31421994763870853,
+            "gradient": [
+              -0.6016275557136128,
+              -0.6236480125367851
+            ],
+            "label": "preserved",
+            "warnings": []
+          },
+          "exp_backprop": {
+            "value": -0.3142199476387084,
+            "gradient": [
+              -0.6016275557136131,
+              -0.6236480125367858
+            ],
+            "label": "preserved",
+            "warnings": []
+          }
+        }
+      }
+    ]
+  }
+}

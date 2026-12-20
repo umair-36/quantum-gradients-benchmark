@@ -1,0 +1,2443 @@
+{
+  "auxiliary_control": {
+    "check": {
+      "after": {
+        "gradient": [
+          0.6498676777573467,
+          0.3720701971690681
+        ],
+        "value": 0.7575057047420378
+      },
+      "after_label": "sampled_agreement",
+      "archived_case_ids": [],
+      "assignment": {
+        "a": -3.81958511047906,
+        "b": 6.221039687766806
+      },
+      "before": {
+        "gradient": [
+          1.2997353555146933,
+          0.8359027763418807
+        ],
+        "value": 0.7575057047420378
+      },
+      "before_label": "silent_gradient_mismatch",
+      "source_60_digit_occurrence_shift": {
+        "gradient": [
+          0.6498676777573469,
+          0.3720701971690683
+        ],
+        "value": 0.7575057047420385
+      },
+      "source_closed_form": {
+        "gradient": [
+          0.6498676777573469,
+          0.3720701971690683
+        ],
+        "value": 0.7575057047420385
+      },
+      "source_dense_tangent": {
+        "gradient": [
+          0.6498676777573467,
+          0.3720701971690682
+        ],
+        "value": 0.7575057047420382
+      }
+    },
+    "origin": "Mixed affine map from qgc.fixtures.run_fixtures with (t,p) renamed (a,b).",
+    "original": {
+      "diff_method": "backprop",
+      "fault": "mapped_scale",
+      "parameter_map": {
+        "angles": [
+          {
+            "coefficients": {
+              "b": "-2"
+            },
+            "offset_pi": "1/4",
+            "offset_radians": "0"
+          },
+          {
+            "coefficients": {
+              "a": "1/2",
+              "b": "1"
+            },
+            "offset_pi": "0",
+            "offset_radians": "1/3"
+          }
+        ],
+        "parameters": [
+          "u0",
+          "u1"
+        ]
+      },
+      "transforms": [
+        "merge_rotations",
+        "cancel_inverses"
+      ]
+    },
+    "replacement": {
+      "diff_method": "backprop",
+      "fault": null,
+      "parameter_map": {
+        "angles": [
+          {
+            "coefficients": {
+              "b": "-2"
+            },
+            "offset_pi": "1/4",
+            "offset_radians": "0"
+          },
+          {
+            "coefficients": {
+              "a": "1/2",
+              "b": "1"
+            },
+            "offset_pi": "0",
+            "offset_radians": "1/3"
+          }
+        ],
+        "parameters": [
+          "u0",
+          "u1"
+        ]
+      },
+      "transforms": [
+        "merge_rotations",
+        "cancel_inverses"
+      ]
+    },
+    "scope": "Adversarial variation on the same Bell source; excluded from the historical pair and new-program counts."
+  },
+  "candidate_hash": "9e235513b97a5708df35f3a58b5bc3e0257c44a2ae690564cad391ea7b2a488c",
+  "diagnosis": "For y=A x+b the lowering evaluates F(A^-1(y-b)). The injected adapter returns sign(A)^T times the mapped gradient. The repaired adapter uses A^T. The coordinate map, transformed program and differentiation in y remain active.",
+  "environment": {
+    "mpmath": "1.3.0",
+    "numpy": "2.5.5",
+    "pennylane": "0.45.1"
+  },
+  "evidence_scope": "Local injected adapter, development. Exact chain rule for invertible affine maps conditional on a correct mapped gradient. Circuit and transform checks are numerical at the listed points.",
+  "evidence_source": "quantum_gradient_corpus/output/{corpus,programs,refinements}.jsonl",
+  "historical_map_removing_workaround": {
+    "candidate_hash": "8001a0842be5de46c9a873d71ff66ca766e6d4cf4b57c216bce770a7d8ddf9e4",
+    "config": {
+      "diff_method": "backprop",
+      "fault": null,
+      "parameter_map": null,
+      "transforms": [
+        "merge_rotations",
+        "cancel_inverses"
+      ]
+    },
+    "scope": "Passes the archived tests by removing the parameter map.",
+    "verified_case_ids": [
+      "c-4395da0c167af52261919ef1",
+      "c-cd40fea4eb3d3723a2278e8f",
+      "c-555f1314ea7dfb195939846e",
+      "c-0dd8fd254b3f7117895a97b2",
+      "c-2393750d49faa014818fb96e"
+    ]
+  },
+  "original_pairs": [
+    {
+      "candidate_hash": "d1df545bf4b223efde92167b9435481eac117373cb82085a8802f180cfe22a21",
+      "checks": [
+        {
+          "after": {
+            "gradient": [
+              1.4142135623730947
+            ],
+            "value": 0.7071067811865472
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-e5b36c2bfe986cb6c10960e1",
+            "c-395b8420272f63966edd935b"
+          ],
+          "assignment": {
+            "a": 0.0
+          },
+          "before": {
+            "gradient": [
+              0.7071067811865474
+            ],
+            "value": 0.7071067811865472
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.4142135623730951
+            ],
+            "value": 0.7071067811865476
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.4142135623730951
+            ],
+            "value": 0.7071067811865476
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.414213562373095
+            ],
+            "value": 0.7071067811865476
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -1.8283459293537836
+            ],
+            "value": -0.4053243030634385
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-54bfe89a3d90fd8b6884b8b9",
+            "c-1b77194680e02276122056a7"
+          ],
+          "assignment": {
+            "a": 1.3867640215740966
+          },
+          "before": {
+            "gradient": [
+              -0.9141729646768918
+            ],
+            "value": -0.4053243030634385
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.8283459293537836
+            ],
+            "value": -0.40532430306343864
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.8283459293537838
+            ],
+            "value": -0.4053243030634386
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -1.8283459293537838
+            ],
+            "value": -0.40532430306343864
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.9999999999999996
+            ],
+            "value": 0.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-3de0ef0ef028dbb674c83858",
+            "c-2e8b7f2e45cd238f25ec602e"
+          ],
+          "assignment": {
+            "a": -0.39269908169872414
+          },
+          "before": {
+            "gradient": [
+              0.9999999999999998
+            ],
+            "value": 0.0
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "zero value and maximum slope"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              2.0
+            ],
+            "value": 3.061616997868383e-17
+          },
+          "source_closed_form": {
+            "gradient": [
+              2.0
+            ],
+            "value": 0.0
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              2.0
+            ],
+            "value": 0.0
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -1.4142135623730947
+            ],
+            "value": -0.7071067811865472
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-11a285e917c7bdf137977e3c",
+            "c-0a5c7f8934bbdb48f9ca66c6"
+          ],
+          "assignment": {
+            "a": 1.5707963267948966
+          },
+          "before": {
+            "gradient": [
+              -0.7071067811865474
+            ],
+            "value": -0.7071067811865472
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.4142135623730951
+            ],
+            "value": -0.7071067811865475
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.4142135623730954
+            ],
+            "value": -0.7071067811865475
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -1.414213562373095
+            ],
+            "value": -0.7071067811865475
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -1.4142135623730945
+            ],
+            "value": -0.7071067811865476
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-25e1ba4fa2d59d4161a51a56",
+            "c-af598515efa58532c29a634d"
+          ],
+          "assignment": {
+            "a": -1.5707963267948966
+          },
+          "before": {
+            "gradient": [
+              -0.7071067811865472
+            ],
+            "value": -0.7071067811865476
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.414213562373095
+            ],
+            "value": -0.7071067811865476
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.414213562373095
+            ],
+            "value": -0.7071067811865476
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -1.414213562373095
+            ],
+            "value": -0.7071067811865477
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.4142135623730954
+            ],
+            "value": 0.7071067811865475
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-53e575d8db7239c450b1e870",
+            "c-f64308a705957d89a83254eb"
+          ],
+          "assignment": {
+            "a": 3.141592653589793
+          },
+          "before": {
+            "gradient": [
+              0.7071067811865477
+            ],
+            "value": 0.7071067811865475
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.4142135623730954
+            ],
+            "value": 0.7071067811865474
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.4142135623730954
+            ],
+            "value": 0.7071067811865474
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.4142135623730956
+            ],
+            "value": 0.7071067811865475
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.4142135623730945
+            ],
+            "value": 0.7071067811865476
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-df94b0cafd2ec9c918bb9687",
+            "c-129fcb355a597c2c24d5af41"
+          ],
+          "assignment": {
+            "a": -3.141592653589793
+          },
+          "before": {
+            "gradient": [
+              0.7071067811865472
+            ],
+            "value": 0.7071067811865476
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.4142135623730947
+            ],
+            "value": 0.7071067811865477
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.4142135623730947
+            ],
+            "value": 0.7071067811865477
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.414213562373095
+            ],
+            "value": 0.7071067811865477
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.4113823087077841
+            ],
+            "value": 0.7085195795930206
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-4c45ad99313c5c0978440c43",
+            "c-a925a82a67aa4c9b276cef6b"
+          ],
+          "assignment": {
+            "a": 0.001
+          },
+          "before": {
+            "gradient": [
+              0.7056911543538921
+            ],
+            "value": 0.7085195795930206
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.4113823087077846
+            ],
+            "value": 0.7085195795930208
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.4113823087077846
+            ],
+            "value": 0.7085195795930208
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.4113823087077844
+            ],
+            "value": 0.7085195795930208
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.999996000001333
+            ],
+            "value": 0.0019999986666668357
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-bfd853d8b1cecce7a7078f25",
+            "c-8bd46142cdf6e0d9b3d55c3a"
+          ],
+          "assignment": {
+            "a": -0.39169908169872414
+          },
+          "before": {
+            "gradient": [
+              0.9999980000006665
+            ],
+            "value": 0.0019999986666668357
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.9999960000013333
+            ],
+            "value": 0.0019999986666669658
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.9999960000013333
+            ],
+            "value": 0.001999998666666935
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.9999960000013335
+            ],
+            "value": 0.001999998666666935
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.4170391591860416
+            ],
+            "value": 0.7056911543538922
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-d805b3554251712d5413b7e3",
+            "c-645d19b84a65d165e102b5f6"
+          ],
+          "assignment": {
+            "a": -0.001
+          },
+          "before": {
+            "gradient": [
+              0.7085195795930208
+            ],
+            "value": 0.7056911543538922
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.4170391591860416
+            ],
+            "value": 0.7056911543538923
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.4170391591860416
+            ],
+            "value": 0.7056911543538923
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.4170391591860416
+            ],
+            "value": 0.7056911543538923
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.999996000001333
+            ],
+            "value": -0.0019999986666668357
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-f741915bb13138760f59dfb4",
+            "c-7586bc204493be27bf866273"
+          ],
+          "assignment": {
+            "a": -0.39369908169872414
+          },
+          "before": {
+            "gradient": [
+              0.9999980000006665
+            ],
+            "value": -0.0019999986666668357
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.9999960000013333
+            ],
+            "value": -0.0019999986666669046
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.9999960000013333
+            ],
+            "value": -0.001999998666666935
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.9999960000013335
+            ],
+            "value": -0.001999998666666935
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              1.4142107339431416
+            ],
+            "value": 0.7071081953986955
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-5e288d7e44a0e46f2409a708",
+            "c-ebfa5b2103efd698881744f6"
+          ],
+          "assignment": {
+            "a": 1e-06
+          },
+          "before": {
+            "gradient": [
+              0.7071053669715708
+            ],
+            "value": 0.7071081953986955
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.4142107339431418
+            ],
+            "value": 0.7071081953986957
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.414210733943142
+            ],
+            "value": 0.7071081953986956
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.414210733943142
+            ],
+            "value": 0.7071081953986957
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -1.8481202296771302
+            ],
+            "value": 0.38224717679080056
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-b33b1e9011df5f3a80dbd430",
+            "c-74abf55cd10b31db9cd3d923"
+          ],
+          "assignment": {
+            "a": -5.3012015261935765
+          },
+          "before": {
+            "gradient": [
+              -0.9240601148385651
+            ],
+            "value": 0.38224717679080056
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.84812022967713
+            ],
+            "value": 0.38224717679080134
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.8481202296771306
+            ],
+            "value": 0.38224717679080056
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -1.8481202296771304
+            ],
+            "value": 0.38224717679080056
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -1.6544928688324214
+            ],
+            "value": 0.5618392445759423
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-4f28a7a4cd633efdccdfcf0c",
+            "c-689a23240fd46657976c7077"
+          ],
+          "assignment": {
+            "a": -5.403391791612833
+          },
+          "before": {
+            "gradient": [
+              -0.8272464344162107
+            ],
+            "value": 0.5618392445759423
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.6544928688324207
+            ],
+            "value": 0.5618392445759433
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.6544928688324219
+            ],
+            "value": 0.5618392445759425
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -1.6544928688324219
+            ],
+            "value": 0.5618392445759425
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.9770389814584971
+            ],
+            "value": -0.8725529824472752
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-4e16b8bb32bd643841b42fea",
+            "c-0dd242acb87dc6d4d94b01a4"
+          ],
+          "assignment": {
+            "a": -0.9229011502505102
+          },
+          "before": {
+            "gradient": [
+              0.48851949072924855
+            ],
+            "value": -0.8725529824472752
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.9770389814584975
+            ],
+            "value": -0.8725529824472755
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.9770389814584974
+            ],
+            "value": -0.8725529824472755
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.9770389814584974
+            ],
+            "value": -0.8725529824472755
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0
+            ],
+            "value": 1.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": 0.39269908169872414
+          },
+          "before": {
+            "gradient": [
+              0.0
+            ],
+            "value": 1.0
+          },
+          "before_label": "sampled_agreement",
+          "roles": [
+            "analytic stationary point"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              6.123233995736766e-17
+            ],
+            "value": 1.0
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.2246467991473532e-16
+            ],
+            "value": 1.0
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0
+            ],
+            "value": 1.0000000000000002
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.003999997333333782
+            ],
+            "value": 0.9999980000006663
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": 0.39169908169872414
+          },
+          "before": {
+            "gradient": [
+              0.001999998666666891
+            ],
+            "value": 0.9999980000006663
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "left of stationary point"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0039999973333339316
+            ],
+            "value": 0.9999980000006666
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.003999997333333992
+            ],
+            "value": 0.9999980000006666
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0039999973333341154
+            ],
+            "value": 0.9999980000006666
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.003999997333333671
+            ],
+            "value": 0.9999980000006667
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": 0.39369908169872414
+          },
+          "before": {
+            "gradient": [
+              -0.0019999986666668357
+            ],
+            "value": 0.9999980000006667
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "right of stationary point"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.003999997333333809
+            ],
+            "value": 0.9999980000006666
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.003999997333333748
+            ],
+            "value": 0.9999980000006666
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.003999997333333782
+            ],
+            "value": 0.9999980000006667
+          }
+        }
+      ],
+      "closed_form": "sin(2a+pi/4)",
+      "original": {
+        "diff_method": "backprop",
+        "fault": "mapped_scale",
+        "parameter_map": {
+          "angles": [
+            {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            }
+          ],
+          "parameters": [
+            "u0"
+          ]
+        },
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "parameter_map_digest": "f988fc62d7a7eec09447aa722146a6c96065b336edc8b3a9b68ca3dc0531ff8a",
+      "parent_id": "p-80ee2504507fcf8f",
+      "replacement": {
+        "diff_method": "backprop",
+        "fault": null,
+        "parameter_map": {
+          "angles": [
+            {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            }
+          ],
+          "parameters": [
+            "u0"
+          ]
+        },
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "replacement_hash": "a44a60eba34bff970325fd1cee4a31ba0221bbc1e111af5b3944966d0712d579",
+      "source_hash": "9887f4710a74fcb6945dbf4b8a7e8e0003d0ca4d7b1adc05f10b25fcb822d266",
+      "source_ir": {
+        "domains": {
+          "a": [
+            -6.283185307179586,
+            6.283185307179586
+          ]
+        },
+        "gates": [
+          {
+            "angle": {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "1/4",
+              "offset_radians": "0"
+            },
+            "op": "RY",
+            "wires": [
+              0
+            ]
+          }
+        ],
+        "initial_state": "zero",
+        "n_qubits": 1,
+        "observable": "X",
+        "parameters": [
+          "a"
+        ],
+        "wire_order": "q0_most_significant"
+      }
+    },
+    {
+      "candidate_hash": "9e235513b97a5708df35f3a58b5bc3e0257c44a2ae690564cad391ea7b2a488c",
+      "checks": [
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              0.0
+            ],
+            "value": 0.9999999999999996
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-357cc19f1e70ecfacc138ffe",
+            "c-18c75b5795ab1907ace5bcde"
+          ],
+          "assignment": {
+            "a": 0.0,
+            "b": 0.0
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              0.0
+            ],
+            "value": 0.9999999999999996
+          },
+          "before_label": "sampled_agreement",
+          "roles": [
+            "stationary center"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0,
+              0.0
+            ],
+            "value": 1.0
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.0,
+              -0.0
+            ],
+            "value": 1.0
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              0.0
+            ],
+            "value": 0.9999999999999998
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.5045699832574397,
+              -0.7435728783440276
+            ],
+            "value": -0.5454176994168359
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-f5b6cca29c544a90c1d5a5f7",
+            "c-4d1cba2d4f405f0c3e260d8a"
+          ],
+          "assignment": {
+            "a": -5.092287588087812,
+            "b": -3.8748248948001103
+          },
+          "before": {
+            "gradient": [
+              -0.25228499162871987,
+              -0.3717864391720138
+            ],
+            "value": -0.5454176994168359
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.5045699832574402,
+              -0.7435728783440282
+            ],
+            "value": -0.5454176994168362
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.5045699832574402,
+              -0.7435728783440283
+            ],
+            "value": -0.5454176994168364
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.50456998325744,
+              -0.7435728783440281
+            ],
+            "value": -0.545417699416836
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              -0.6692747307036417
+            ],
+            "value": -0.7430150300240007
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-7dc09e669e714ab9e210063d",
+            "c-0e1b4aca39a0b7ec1a19b4f7"
+          ],
+          "assignment": {
+            "a": 1.9374124474000551,
+            "b": -3.8748248948001103
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              -0.33463736535182087
+            ],
+            "value": -0.7430150300240007
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0,
+              -0.6692747307036417
+            ],
+            "value": -0.7430150300240015
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.0,
+              -0.6692747307036417
+            ],
+            "value": -0.7430150300240015
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              -0.6692747307036416
+            ],
+            "value": -0.7430150300240012
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.9287022392812772,
+              -0.4643511196406386
+            ],
+            "value": 0.3708263080661084
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-afa0ba0a4666fc4c8cbf51c9",
+            "c-6862e42aa720bcb96fd9229d"
+          ],
+          "assignment": {
+            "a": -5.092287588087812,
+            "b": 0.0
+          },
+          "before": {
+            "gradient": [
+              -0.4643511196406386,
+              -0.2321755598203193
+            ],
+            "value": 0.3708263080661084
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.9287022392812776,
+              -0.4643511196406388
+            ],
+            "value": 0.37082630806610867
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.9287022392812776,
+              -0.4643511196406388
+            ],
+            "value": 0.37082630806610867
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.9287022392812775,
+              -0.46435111964063874
+            ],
+            "value": 0.3708263080661086
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              0.7071067811865471
+            ],
+            "value": 0.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-dff82acdd075671b40646129",
+            "c-ce88cd3443df6fe9ac57093e"
+          ],
+          "assignment": {
+            "a": 1.5707963267948966,
+            "b": 1.5707963267948966
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              0.35355339059327356
+            ],
+            "value": 0.0
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -4.329780281177467e-17,
+              0.7071067811865475
+            ],
+            "value": -4.329780281177466e-17
+          },
+          "source_closed_form": {
+            "gradient": [
+              -4.329780281177467e-17,
+              0.7071067811865475
+            ],
+            "value": -4.329780281177466e-17
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              0.7071067811865476
+            ],
+            "value": 0.0
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              -0.7071067811865471
+            ],
+            "value": 0.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-b467c24f7a6d091d80ffc936",
+            "c-9b30c8f6e77ed3b26f49fe26"
+          ],
+          "assignment": {
+            "a": -1.5707963267948966,
+            "b": -1.5707963267948966
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              -0.35355339059327356
+            ],
+            "value": 0.0
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              4.329780281177467e-17,
+              -0.7071067811865475
+            ],
+            "value": -4.329780281177466e-17
+          },
+          "source_closed_form": {
+            "gradient": [
+              4.329780281177467e-17,
+              -0.7071067811865475
+            ],
+            "value": -4.329780281177466e-17
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              -0.7071067811865476
+            ],
+            "value": 0.0
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.9999999999999996,
+              -0.4999999999999998
+            ],
+            "value": 1.1102230246251565e-16
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-16b7432c868d0784a27a07fa",
+            "c-0366af6c5b7963cc3e7f19bf"
+          ],
+          "assignment": {
+            "a": 3.141592653589793,
+            "b": 3.141592653589793
+          },
+          "before": {
+            "gradient": [
+              -0.4999999999999998,
+              -0.2499999999999999
+            ],
+            "value": 1.1102230246251565e-16
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.0,
+              -0.5
+            ],
+            "value": 1.8369701987210297e-16
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.0,
+              -0.5
+            ],
+            "value": 1.8369701987210297e-16
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.9999999999999998,
+              -0.4999999999999999
+            ],
+            "value": 2.220446049250313e-16
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.9999999999999996,
+              0.4999999999999998
+            ],
+            "value": 1.1102230246251565e-16
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-4660526f0ccd95613a894776",
+            "c-c5237b8e99b9e7e9be10369f"
+          ],
+          "assignment": {
+            "a": -3.141592653589793,
+            "b": -3.141592653589793
+          },
+          "before": {
+            "gradient": [
+              0.4999999999999998,
+              0.2499999999999999
+            ],
+            "value": 1.1102230246251565e-16
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.0,
+              0.5
+            ],
+            "value": 1.8369701987210297e-16
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.0,
+              0.5
+            ],
+            "value": 1.8369701987210297e-16
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.9999999999999998,
+              0.4999999999999999
+            ],
+            "value": 2.220446049250313e-16
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.0009999998333333412,
+              -0.0004999999166666706
+            ],
+            "value": 0.9999995000000413
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-8c2d9526b4a5d1377c846612",
+            "c-eb76f51f9a1384fbb6c1fd43"
+          ],
+          "assignment": {
+            "a": 0.001,
+            "b": 0.0
+          },
+          "before": {
+            "gradient": [
+              -0.0004999999166666706,
+              -0.0002499999583333353
+            ],
+            "value": 0.9999995000000413
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.0009999998333333417,
+              -0.0004999999166666708
+            ],
+            "value": 0.9999995000000417
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.0009999998333333417,
+              -0.0004999999166666708
+            ],
+            "value": 0.9999995000000417
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.0009999998333333415,
+              -0.0004999999166666707
+            ],
+            "value": 0.9999995000000417
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0007430149061880871,
+              -0.6689028886132101
+            ],
+            "value": -0.743014658516517
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-ba766f7aaa6ba40234ccd263",
+            "c-630303a50b14ec44e1a21cb4"
+          ],
+          "assignment": {
+            "a": 1.938412447400055,
+            "b": -3.8748248948001103
+          },
+          "before": {
+            "gradient": [
+              0.00037150745309404355,
+              -0.33445144430660506
+            ],
+            "value": -0.743014658516517
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0007430149061880875,
+              -0.6689028886132102
+            ],
+            "value": -0.7430146585165174
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.0007430149061880875,
+              -0.6689028886132102
+            ],
+            "value": -0.7430146585165175
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0007430149061880873,
+              -0.6689028886132101
+            ],
+            "value": -0.7430146585165173
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.9288870718960778,
+              -0.4648138977969244
+            ],
+            "value": 0.37036172543158863
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-abf5f32a75497156890d59ed",
+            "c-7ba99a4424a6fd28751dea27"
+          ],
+          "assignment": {
+            "a": -5.092287588087812,
+            "b": 0.001
+          },
+          "before": {
+            "gradient": [
+              -0.4644435359480389,
+              -0.2324069488984622
+            ],
+            "value": 0.37036172543158863
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.9288870718960782,
+              -0.4648138977969246
+            ],
+            "value": 0.3703617254315886
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.9288870718960781,
+              -0.4648138977969246
+            ],
+            "value": 0.37036172543158885
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.9288870718960781,
+              -0.46481389779692456
+            ],
+            "value": 0.3703617254315889
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0009999998333333412,
+              0.0004999999166666706
+            ],
+            "value": 0.9999995000000413
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-b2532e19b7490bd4a7581fb9",
+            "c-61cebc8c11fe5c488413f075"
+          ],
+          "assignment": {
+            "a": -0.001,
+            "b": 0.0
+          },
+          "before": {
+            "gradient": [
+              0.0004999999166666706,
+              0.0002499999583333353
+            ],
+            "value": 0.9999995000000413
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0009999998333333417,
+              0.0004999999166666708
+            ],
+            "value": 0.9999995000000417
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.0009999998333333417,
+              0.0004999999166666708
+            ],
+            "value": 0.9999995000000417
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0009999998333333415,
+              0.0004999999166666707
+            ],
+            "value": 0.9999995000000417
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.9021364176976603,
+              -0.3553166701533112
+            ],
+            "value": 0.2632162213003355
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-f2cd1b2c73561b65c4fa4ab2",
+            "c-51b9092ca60cdcb29cc6de02"
+          ],
+          "assignment": {
+            "a": 4.602946584367297,
+            "b": 5.934291669891053
+          },
+          "before": {
+            "gradient": [
+              -0.45106820884883014,
+              -0.1776583350766556
+            ],
+            "value": 0.2632162213003355
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.9021364176976607,
+              -0.3553166701533114
+            ],
+            "value": 0.2632162213003356
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.9021364176976607,
+              -0.3553166701533114
+            ],
+            "value": 0.2632162213003356
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.902136417697661,
+              -0.3553166701533115
+            ],
+            "value": 0.2632162213003356
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.9126114186715729,
+              -0.4073637651405696
+            ],
+            "value": -0.3893383603126158
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-ba44fd44a1b1dd7ee8e2395e",
+            "c-c1a54035531c7648b5647360"
+          ],
+          "assignment": {
+            "a": 3.4823099728886184,
+            "b": 3.2666421603963567
+          },
+          "before": {
+            "gradient": [
+              -0.45630570933578646,
+              -0.2036818825702848
+            ],
+            "value": -0.3893383603126158
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.9126114186715731,
+              -0.4073637651405697
+            ],
+            "value": -0.38933836031261615
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.9126114186715731,
+              -0.4073637651405697
+            ],
+            "value": -0.38933836031261615
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.9126114186715732,
+              -0.4073637651405697
+            ],
+            "value": -0.38933836031261604
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.6498676777573463,
+              0.372070197169068
+            ],
+            "value": 0.7575057047420379
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-0ebc5ad11c6af8dbb657530d",
+            "c-17bfee0e1fbdeecdb9a0d621",
+            "c-4395da0c167af52261919ef1"
+          ],
+          "assignment": {
+            "a": -3.81958511047906,
+            "b": 6.221039687766806
+          },
+          "before": {
+            "gradient": [
+              0.32493383887867316,
+              0.186035098584534
+            ],
+            "value": 0.7575057047420379
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.6498676777573469,
+              0.3720701971690683
+            ],
+            "value": 0.7575057047420385
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.6498676777573469,
+              0.3720701971690683
+            ],
+            "value": 0.7575057047420385
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.6498676777573467,
+              0.3720701971690682
+            ],
+            "value": 0.7575057047420382
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.9999999999999997,
+              -0.49999999999999983
+            ],
+            "value": 0.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-3c07b901456e30e1233fcde9"
+          ],
+          "assignment": {
+            "a": 1.5707963267948966,
+            "b": 0.0
+          },
+          "before": {
+            "gradient": [
+              -0.49999999999999983,
+              -0.24999999999999992
+            ],
+            "value": 0.0
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -1.0,
+              -0.5
+            ],
+            "value": 6.123233995736766e-17
+          },
+          "source_closed_form": {
+            "gradient": [
+              -1.0,
+              -0.5
+            ],
+            "value": 6.123233995736766e-17
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -1.0,
+              -0.5
+            ],
+            "value": 0.0
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              -0.7071067811865471
+            ],
+            "value": 0.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-a7a903bf2b3ea35153ad1d99"
+          ],
+          "assignment": {
+            "a": 0.0,
+            "b": 1.5707963267948966
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              -0.35355339059327356
+            ],
+            "value": 0.0
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -4.3297802811774664e-17,
+              -0.7071067811865476
+            ],
+            "value": 4.3297802811774664e-17
+          },
+          "source_closed_form": {
+            "gradient": [
+              -4.329780281177467e-17,
+              -0.7071067811865476
+            ],
+            "value": 4.329780281177467e-17
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              -0.7071067811865476
+            ],
+            "value": 0.0
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.9286369733167016,
+              0.3982861511114848
+            ],
+            "value": 0.3044974771095575
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-cd40fea4eb3d3723a2278e8f"
+          ],
+          "assignment": {
+            "a": -2.9315176596778145,
+            "b": -2.9280424513422125
+          },
+          "before": {
+            "gradient": [
+              0.4643184866583508,
+              0.1991430755557424
+            ],
+            "value": 0.3044974771095575
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.9286369733167023,
+              0.39828615111148513
+            ],
+            "value": 0.30449747710955727
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.9286369733167021,
+              0.3982861511114851
+            ],
+            "value": 0.3044974771095575
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.9286369733167018,
+              0.3982861511114849
+            ],
+            "value": 0.30449747710955744
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.8324440186299512,
+              -0.3540180780163596
+            ],
+            "value": 0.09549111452435183
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-555f1314ea7dfb195939846e"
+          ],
+          "assignment": {
+            "a": 3.3160632526386866,
+            "b": 2.5642263854951413
+          },
+          "before": {
+            "gradient": [
+              -0.4162220093149756,
+              -0.1770090390081798
+            ],
+            "value": 0.09549111452435183
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.8324440186299517,
+              -0.35401807801635987
+            ],
+            "value": 0.09549111452435181
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.8324440186299517,
+              -0.35401807801635987
+            ],
+            "value": 0.0954911145243518
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.8324440186299517,
+              -0.35401807801635987
+            ],
+            "value": 0.09549111452435188
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.6527667864283246,
+              -0.01801533475525946
+            ],
+            "value": 0.5132531607552299
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-0dd8fd254b3f7117895a97b2"
+          ],
+          "assignment": {
+            "a": 3.5124052579873144,
+            "b": -2.5505881782082738
+          },
+          "before": {
+            "gradient": [
+              0.3263833932141623,
+              -0.00900766737762973
+            ],
+            "value": 0.5132531607552299
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.652766786428325,
+              -0.01801533475525969
+            ],
+            "value": 0.5132531607552302
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.6527667864283251,
+              -0.01801533475525957
+            ],
+            "value": 0.5132531607552301
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.6527667864283249,
+              -0.018015334755259516
+            ],
+            "value": 0.51325316075523
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.3820449411088897,
+              -0.08321051187779772
+            ],
+            "value": 0.9167330693109672
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [
+            "c-2393750d49faa014818fb96e"
+          ],
+          "assignment": {
+            "a": -5.829793101089889,
+            "b": -0.11706679282593502
+          },
+          "before": {
+            "gradient": [
+              -0.19102247055444485,
+              -0.04160525593889886
+            ],
+            "value": 0.9167330693109672
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.3820449411088895,
+              -0.08321051187779752
+            ],
+            "value": 0.9167330693109681
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.38204494110888987,
+              -0.08321051187779772
+            ],
+            "value": 0.916733069310968
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.38204494110888976,
+              -0.08321051187779767
+            ],
+            "value": 0.9167330693109677
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0004999997291666982,
+              0.001249999572916575
+            ],
+            "value": 0.9999993750001065
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": 0.0,
+            "b": -0.001
+          },
+          "before": {
+            "gradient": [
+              0.0002499998645833491,
+              0.0006249997864582875
+            ],
+            "value": 0.9999993750001065
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "left b neighbor of stationary center"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0004999997291666982,
+              0.0012499995729167142
+            ],
+            "value": 0.9999993750001067
+          },
+          "source_closed_form": {
+            "gradient": [
+              0.0004999997291666982,
+              0.0012499995729167142
+            ],
+            "value": 0.9999993750001068
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0004999997291666983,
+              0.001249999572916714
+            ],
+            "value": 0.9999993750001067
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              -0.0004999997291666982,
+              -0.001249999572916575
+            ],
+            "value": 0.9999993750001065
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": 0.0,
+            "b": 0.001
+          },
+          "before": {
+            "gradient": [
+              -0.0002499998645833491,
+              -0.0006249997864582875
+            ],
+            "value": 0.9999993750001065
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "right b neighbor of stationary center"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              -0.0004999997291666982,
+              -0.0012499995729167142
+            ],
+            "value": 0.9999993750001067
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.0004999997291666982,
+              -0.0012499995729167142
+            ],
+            "value": 0.9999993750001068
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              -0.0004999997291666983,
+              -0.001249999572916714
+            ],
+            "value": 0.9999993750001067
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              -0.7071067811865469
+            ],
+            "value": 0.7071067811865472
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": -0.39269908169872414,
+            "b": 0.7853981633974483
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              -0.35355339059327345
+            ],
+            "value": 0.7071067811865472
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "a+b/2=0 isolates b derivative"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0,
+              -0.7071067811865475
+            ],
+            "value": 0.7071067811865476
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.0,
+              -0.7071067811865476
+            ],
+            "value": 0.7071067811865476
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              -0.7071067811865474
+            ],
+            "value": 0.7071067811865474
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.0,
+              0.7071067811865469
+            ],
+            "value": 0.7071067811865472
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": 0.39269908169872414,
+            "b": -0.7853981633974483
+          },
+          "before": {
+            "gradient": [
+              0.0,
+              0.35355339059327345
+            ],
+            "value": 0.7071067811865472
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "opposite point isolates b derivative"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              0.0,
+              0.7071067811865475
+            ],
+            "value": 0.7071067811865476
+          },
+          "source_closed_form": {
+            "gradient": [
+              -0.0,
+              0.7071067811865476
+            ],
+            "value": 0.7071067811865476
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              0.0,
+              0.7071067811865474
+            ],
+            "value": 0.7071067811865474
+          }
+        },
+        {
+          "after": {
+            "gradient": [
+              0.9999999999999997,
+              0.49999999999999983
+            ],
+            "value": 0.0
+          },
+          "after_label": "sampled_agreement",
+          "archived_case_ids": [],
+          "assignment": {
+            "a": -1.5707963267948966,
+            "b": 0.0
+          },
+          "before": {
+            "gradient": [
+              0.49999999999999983,
+              0.24999999999999992
+            ],
+            "value": 0.0
+          },
+          "before_label": "silent_gradient_mismatch",
+          "roles": [
+            "opposite maximum phase slope"
+          ],
+          "source_60_digit_occurrence_shift": {
+            "gradient": [
+              1.0,
+              0.5
+            ],
+            "value": 6.123233995736766e-17
+          },
+          "source_closed_form": {
+            "gradient": [
+              1.0,
+              0.5
+            ],
+            "value": 6.123233995736766e-17
+          },
+          "source_dense_tangent": {
+            "gradient": [
+              1.0,
+              0.5
+            ],
+            "value": 0.0
+          }
+        }
+      ],
+      "closed_form": "cos(a+b/2) cos(b)",
+      "original": {
+        "diff_method": "backprop",
+        "fault": "mapped_scale",
+        "parameter_map": {
+          "angles": [
+            {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            },
+            {
+              "coefficients": {
+                "b": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            }
+          ],
+          "parameters": [
+            "u0",
+            "u1"
+          ]
+        },
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "parameter_map_digest": "863c028909c0c56968ab2491f64164b1b30e42f4c7bb72ccbd567bb4ac75a554",
+      "parent_id": "p-a4bc7f5e61da7cdc",
+      "replacement": {
+        "diff_method": "backprop",
+        "fault": null,
+        "parameter_map": {
+          "angles": [
+            {
+              "coefficients": {
+                "a": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            },
+            {
+              "coefficients": {
+                "b": "2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            }
+          ],
+          "parameters": [
+            "u0",
+            "u1"
+          ]
+        },
+        "transforms": [
+          "merge_rotations",
+          "cancel_inverses"
+        ]
+      },
+      "replacement_hash": "b3d4e2a924a882fd017c0dc08245b46e5dea2c103aae52275bfb962373d6c933",
+      "source_hash": "681f72317b7fbf1e24b82121c99805a6eb6ba4e18eb3ef539600a835d6750ebf",
+      "source_ir": {
+        "domains": {
+          "a": [
+            -6.283185307179586,
+            6.283185307179586
+          ],
+          "b": [
+            -6.283185307179586,
+            6.283185307179586
+          ]
+        },
+        "gates": [
+          {
+            "op": "H",
+            "wires": [
+              0
+            ]
+          },
+          {
+            "op": "CX",
+            "wires": [
+              0,
+              1
+            ]
+          },
+          {
+            "angle": {
+              "coefficients": {
+                "a": "1",
+                "b": "1/2"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            },
+            "op": "RZ",
+            "wires": [
+              0
+            ]
+          },
+          {
+            "angle": {
+              "coefficients": {
+                "b": "1"
+              },
+              "offset_pi": "0",
+              "offset_radians": "0"
+            },
+            "op": "RY",
+            "wires": [
+              1
+            ]
+          }
+        ],
+        "initial_state": "zero",
+        "n_qubits": 2,
+        "observable": "XX",
+        "parameters": [
+          "a",
+          "b"
+        ],
+        "wire_order": "q0_most_significant"
+      }
+    }
+  ],
+  "original_witness_id": "c-0ebc5ad11c6af8dbb657530d",
+  "repair_id": "mapped_scale_original_coordinate_pullback",
+  "replacement_hash": "b3d4e2a924a882fd017c0dc08245b46e5dea2c103aae52275bfb962373d6c933",
+  "source_hash": "681f72317b7fbf1e24b82121c99805a6eb6ba4e18eb3ef539600a835d6750ebf",
+  "source_reference_crosscheck_atol": 1e-11,
+  "status": "verified_on_original_witness_archived_and_fresh_points",
+  "tolerances": {
+    "gradient_atol": 1e-08,
+    "gradient_rtol": 1e-06,
+    "value_atol": 1e-10
+  },
+  "trace_at_original_witness": {
+    "after": {
+      "applied_transforms_in_order": [
+        "merge_rotations",
+        "cancel_inverses"
+      ],
+      "differentiated_coordinates": [
+        -7.63917022095812,
+        12.442079375533613
+      ],
+      "forward_map_matrix": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "mapped_gradient": [
+        0.32493383887867316,
+        0.186035098584534
+      ],
+      "matrix_used_for_pullback": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "returned_original_gradient": [
+        0.6498676777573463,
+        0.372070197169068
+      ]
+    },
+    "before": {
+      "applied_transforms_in_order": [
+        "merge_rotations",
+        "cancel_inverses"
+      ],
+      "differentiated_coordinates": [
+        -7.63917022095812,
+        12.442079375533613
+      ],
+      "forward_map_matrix": [
+        [
+          2.0,
+          0.0
+        ],
+        [
+          0.0,
+          2.0
+        ]
+      ],
+      "mapped_gradient": [
+        0.32493383887867316,
+        0.186035098584534
+      ],
+      "matrix_used_for_pullback": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0
+        ]
+      ],
+      "returned_original_gradient": [
+        0.32493383887867316,
+        0.186035098584534
+      ]
+    }
+  }
+}
